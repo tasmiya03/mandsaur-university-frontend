@@ -1,0 +1,9 @@
+.nav-item { 
+    gap: 15px;  
+}
+.nav-link { 
+    font-size: 12px; 
+}
+.brand img {
+    width: 165px;
+}

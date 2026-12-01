@@ -1,0 +1,74 @@
+
+<div class="mega-menu" [class.mega-three]="item.columns?.length === 3">
+
+  <div class="mega-column" *ngFor="let column of item.columns">
+
+    <h6>{{ column.heading }}</h6>
+
+    <!-- Main menu links -->
+    <ng-container
+      *ngTemplateOutlet="
+        recursiveMenu;
+        context: { $implicit: column.links }
+      ">
+    </ng-container>
+
+  </div>
+
+  <!-- Promo section -->
+  <aside class="mega-promo" *ngIf="item.promo">
+    <a class="promo-apply" [routerLink]="item.promo.path">
+      {{ item.promo.button }}
+    </a>
+
+    <h5>{{ item.promo.title }}</h5>
+
+    <a [routerLink]="item.promo.path">
+      {{ item.promo.text }}
+      <i class="bi bi-arrow-right"></i>
+    </a>
+  </aside>
+
+</div>
+
+
+<!-- Recursive submenu template -->
+<ng-template #recursiveMenu let-links>
+
+  <div class="tree-menu-item" *ngFor="let link of links"  (mouseenter)="setSubmenuDirection($event)"£>
+
+    <!-- Menu link -->
+    <a
+      class="mega-link tree-menu-link"
+      [class.has-children]="link.children?.length"
+      [routerLink]="link.children?.length || link.path?.endsWith('.pdf') ? null : link.path"
+      [href]="link.path?.endsWith('.pdf') ? link.path : null"
+      [attr.target]="link.path?.endsWith('.pdf') ? '_blank' : null"
+      [attr.rel]="link.path?.endsWith('.pdf') ? 'noopener noreferrer' : null">
+
+      <span>{{ link.label }}</span>
+
+      <i
+        *ngIf="link.children?.length"
+        class="bi bi-chevron-right">
+      </i>
+
+    </a>
+
+    <!-- Nested submenu -->
+    <div
+      class="tree-submenu"
+      *ngIf="link.children?.length">
+
+      <ng-container
+        *ngTemplateOutlet="
+          recursiveMenu;
+          context: { $implicit: link.children }
+        ">
+      </ng-container>
+
+    </div>
+
+  </div>
+
+</ng-template>

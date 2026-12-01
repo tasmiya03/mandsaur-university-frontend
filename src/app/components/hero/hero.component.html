@@ -1,0 +1,58 @@
+<section class="hero-slider"  *ngIf="showSlider">
+  <swiper-container
+    class="hero-swiper"
+    slides-per-view="1"
+    speed="1000"
+    loop="true"
+    effect="fade"
+    autoplay-delay="5000"
+    autoplay-disable-on-interaction="false"
+    autoplay-pause-on-mouse-enter="true"
+    navigation="true"
+    pagination-clickable="true"
+    grab-cursor="true">
+
+    <swiper-slide *ngFor="let banner of banners">
+
+      <div
+        class="hero-slide"
+        [style.background-image]="'url(' + banner.image + ')'">
+
+        <div class="hero-overlay"></div>
+
+        <div class="container hero-content">
+
+          <div class="hero-copy">
+
+            <span class="hero-eyebrow">
+              {{ banner.eyebrow }}
+            </span>
+
+            <h1>{{ banner.title }}</h1>
+ 
+
+            <a 
+
+              [routerLink]="banner.link"
+              class="hero-btn">
+
+              {{ banner.button }}
+              <i class="bi bi-arrow-right"></i>
+            </a>
+
+             
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </swiper-slide>
+
+  </swiper-container>
+
+</section>
+
+
+

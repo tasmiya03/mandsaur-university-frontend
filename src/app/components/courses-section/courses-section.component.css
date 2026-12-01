@@ -1,0 +1,161 @@
+
+/* PROGRAMMES */
+
+.mu-programmes {
+  background: #fff;
+}
+
+.mu-heading-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 30px;
+  margin-bottom: 42px;
+}
+
+.mu-heading-row .mu-section-heading {
+  max-width: 700px;
+}
+
+.mu-heading-row .mu-section-heading p {
+  max-width: 560px;
+  margin: 0;
+}
+
+.mu-text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--mu-red);
+  color: var(--mu-red);
+  font-size: 11px;
+  font-weight: 800;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.mu-section-heading h2{
+    font-size: 35px;
+    font-weight: 800;
+    color: #142b4a;
+    margin-bottom: 5px;
+}
+.mu-section-heading h2 em{
+  color: #941323;
+  font-style: normal;
+  font-weight: 600;
+}
+.mu-text-link:hover {
+  color: #4c0711;
+}
+
+.mu-programme-card {
+  height: 100%;
+  background: #fff;
+  border: 1px solid #eee7e7;
+  transition: .35s ease;
+  border-radius: 8px;
+}
+
+.mu-programme-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 18px 38px rgba(80, 0, 15, .10);
+}
+
+.mu-programme-image {
+  position: relative;
+  height: 235px;
+  overflow: hidden;
+  background: #eee;
+  border-radius: 8px 8px 0px 0px;
+}
+
+.mu-programme-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .6s ease;
+}
+
+.mu-programme-card:hover .mu-programme-image img {
+  transform: scale(1.07);
+}
+
+.mu-card-number {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  padding: 8px 11px;
+  color: #fff;
+  background: var(--mu-red);
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.mu-card-overlay-icon {
+  position: absolute;
+  right: 15px;
+  bottom: 15px;
+  width: 39px;
+  height: 39px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #fff;
+  color: var(--mu-red);
+}
+
+.mu-programme-content {
+  padding: 25px 23px 22px;
+}
+
+.mu-card-kicker {
+  color: #a45a62;
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  font-weight: 800;
+}
+
+.mu-programme-content h3 {
+  margin: 11px 0;
+  /* font-family: Georgia, serif; */
+  font-size: 22px;
+  color: var(--mu-dark-red);
+  font-weight: 600;
+}
+
+.mu-programme-content p {
+  min-height: 65px;
+  margin: 0 0 22px;
+  color: var(--mu-muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.mu-card-link {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color:#941323;
+  text-decoration: none;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.mu-programmes{
+    background-image: url("https://ivy-school.thimpress.com/academic-university/wp-content/uploads/sites/32/2026/08/bg-new-programs.webp");
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+    background-size: cover;
+    background-position: center center;
+    background-color: #fff1f1;
+    padding: 50px 0px;
+}
+span.section-kicker{
+  color: #941323;
+}
+.mu-btn-red{
+  background: #941323;
+  border-radius: 25px;
+  padding: 0px 15px;
+}

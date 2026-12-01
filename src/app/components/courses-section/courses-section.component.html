@@ -1,0 +1,45 @@
+<section class="mu-programmes section-space">
+  <div class="container">
+
+    <div class="mu-heading-row text-center w-100 justify-content-center">
+      <div class="mu-section-heading">
+        <span class="section-kicker">FUTURE-READY PROGRAMMES</span>
+        <h2>Find your passion. <em>Shape your future.</em></h2>
+       
+      </div>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4"
+           *ngFor="let programme of programmes; let i = index">
+
+        <article class="mu-programme-card">
+
+          <div class="mu-programme-image">
+            <img [src]="programme.image" [alt]="programme.title">
+          
+          </div>
+
+          <div class="mu-programme-content"> 
+            <h3>{{ programme.title }}</h3>
+            <p>{{ programme.description }}</p>
+
+            <a [routerLink]="programme.link" class="mu-card-link">
+              Discover more
+              <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+
+        </article>
+      </div>
+    </div>
+
+    <div class="text-center mt-5">
+      <a routerLink="/admission/" class="mu-btn mu-btn-red">
+        View all programmes
+        <i class="bi bi-arrow-up-right"></i>
+      </a>
+    </div>
+
+  </div>
+</section>

@@ -1,0 +1,24 @@
+<header class="site-header" (mouseleave)="closeMenu()">
+    <app-top-bar (themeToggle)="toggleTheme()" (searchToggle)="searchOpen = !searchOpen"></app-top-bar>
+    <div class="mainbar">
+        <div class="container header-width d-flex align-items-center justify-content-between">
+            <a class="brand" routerLink="/">
+                <img src="/assets/img/logo-mu.png" alt="">
+            </a>
+            <button class="mobile-toggle" (click)="mobileOpen = !mobileOpen"
+            aria-label="Toggle navigation"><i class="bi bi-list"></i></button>
+            <nav class="main-nav" [class.mobile-visible]="mobileOpen" aria-label="Main navigation">
+                <div class="nav-item" *ngFor="let item of menus" [class.has-mega]="!!item.columns" [class.active]="activeMenu === item.label">
+                    <a *ngIf="!item.columns" class="nav-link" [routerLink]="item.path" (click)="closeMenu()">{{ item.label }}</a>
+                    <button *ngIf="item.columns" class="nav-link" (click)="toggleMenu(item.label)" (mouseenter)="openMenu(item.label)">{{ item.label }} 
+                        <i class="bi bi-chevron-down"></i></button>
+                    <app-mega-menu *ngIf="item.columns && activeMenu === item.label" [item]="item"></app-mega-menu>
+                </div>
+                <a routerLink="/apply" class="apply-header">APPLY NOW</a></nav>
+        </div>
+    </div>
+    <div class="search-panel" *ngIf="searchOpen">
+        <input class="form-control" placeholder="Search programs, admissions, news..." autofocus>
+        <button (click)="searchOpen=false"><i class="bi bi-x-lg"></i></button>
+    </div>
+</header>
