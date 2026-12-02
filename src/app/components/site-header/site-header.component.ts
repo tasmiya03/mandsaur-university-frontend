@@ -13,7 +13,7 @@ import { MegaMenuComponent, MenuItem } from '../mega-menu/mega-menu.component';
 }
 )
 export class SiteHeaderComponent {
-    activeMenu = ' '; mobileOpen = false; searchOpen = false; darkMode = false;
+  activeMenu = ' '; mobileOpen = false; searchOpen = false; darkMode = false;
   menus: MenuItem[] = [
 
     {
@@ -128,149 +128,149 @@ export class SiteHeaderComponent {
                     {
                       label: 'MPPURC, Bhopal',
                       children: [
-                            {
-                              label: 'LOI Mandsaur University',
-                              path: '/assets/pdfs/MU-Annual-Report-2024-2025.pdf'
-                            },
-                            {
-                              label: 'Constituent Unit Letter',
-                              path: '/assets/pdfs/MU-Annual-Report-2023-2024.pdf'
-                            },
-                            {
-                              label: 'Gazette Notification',
-                              path: '/assets/pdfs/MU-Annual-Report-2023-2024.pdf'
-                            },
-                          ]
+                        {
+                          label: 'LOI Mandsaur University',
+                          path: '/assets/pdfs/MU-Annual-Report-2024-2025.pdf'
+                        },
+                        {
+                          label: 'Constituent Unit Letter',
+                          path: '/assets/pdfs/MU-Annual-Report-2023-2024.pdf'
+                        },
+                        {
+                          label: 'Gazette Notification',
+                          path: '/assets/pdfs/MU-Annual-Report-2023-2024.pdf'
+                        },
+                      ]
                     },
                     {
                       label: 'AISHE',
-                     children: [
-                            {
-                              label: '2023-24 AISHE',
-                              path: '/assets/pdfs/MU-Annual-Report-2024-2025.pdf'
-                            },
-                            {
-                              label: '2022-23 AISHE',
-                              path: '/assets/pdfs/MU-Annual-Report-2023-2024.pdf'
-                            },
-                            {
-                              label: '2021-22 AISHE',
-                              path: '/assets/pdfs/MU-Annual-Report-2023-2024.pdf'
-                            },
-                            {
-                              label: '2020-21 AISHE',
-                              path: '/assets/pdfs/MU-Annual-Report-2023-2024.pdf'
-                            },
-                            {
-                              label: '2019-20 AISHE',
-                              path: '/assets/pdfs/MU-Annual-Report-2023-2024.pdf'
-                            },
-                            {
-                              label: '2018-19 AISHE',
-                              path: '/assets/pdfs/MU-Annual-Report-2023-2024.pdf'
-                            },
-                            {
-                              label: '2017-18 AISHE',
-                              path: '/assets/pdfs/MU-Annual-Report-2023-2024.pdf'
-                            },
-                            {
-                              label: '2016-17 AISHE',
-                              path: '/assets/pdfs/MU-Annual-Report-2023-2024.pdf'
-                            },    
-                          ]
+                      children: [
+                        {
+                          label: '2023-24 AISHE',
+                          path: '/assets/pdfs/MU-Annual-Report-2024-2025.pdf'
+                        },
+                        {
+                          label: '2022-23 AISHE',
+                          path: '/assets/pdfs/MU-Annual-Report-2023-2024.pdf'
+                        },
+                        {
+                          label: '2021-22 AISHE',
+                          path: '/assets/pdfs/MU-Annual-Report-2023-2024.pdf'
+                        },
+                        {
+                          label: '2020-21 AISHE',
+                          path: '/assets/pdfs/MU-Annual-Report-2023-2024.pdf'
+                        },
+                        {
+                          label: '2019-20 AISHE',
+                          path: '/assets/pdfs/MU-Annual-Report-2023-2024.pdf'
+                        },
+                        {
+                          label: '2018-19 AISHE',
+                          path: '/assets/pdfs/MU-Annual-Report-2023-2024.pdf'
+                        },
+                        {
+                          label: '2017-18 AISHE',
+                          path: '/assets/pdfs/MU-Annual-Report-2023-2024.pdf'
+                        },
+                        {
+                          label: '2016-17 AISHE',
+                          path: '/assets/pdfs/MU-Annual-Report-2023-2024.pdf'
+                        },
+                      ]
                     },
                     {
                       label: 'PCI',
                       children: [
-                            {
-                              label: 'BRNCOP Decision Letter 2023-24',
-                              path: '/assets/pdfs/MU-Annual-Report-2024-2025.pdf'
-                            },
-                            {
-                              label: 'MIP Decision Letter 2023-24',
-                              path: '/assets/pdfs/MU-Annual-Report-2023-2024.pdf'
-                            },
-                            {
-                              label: 'BRNCOP PCI APPROVAL 2020-2023',
-                              path: '/assets/pdfs/MU-Annual-Report-2023-2024.pdf'
-                            },
+                        {
+                          label: 'BRNCOP Decision Letter 2023-24',
+                          path: '/assets/pdfs/MU-Annual-Report-2024-2025.pdf'
+                        },
+                        {
+                          label: 'MIP Decision Letter 2023-24',
+                          path: '/assets/pdfs/MU-Annual-Report-2023-2024.pdf'
+                        },
+                        {
+                          label: 'BRNCOP PCI APPROVAL 2020-2023',
+                          path: '/assets/pdfs/MU-Annual-Report-2023-2024.pdf'
+                        },
 
-                            {
-                              label: 'PCI APPROVAL 2020-21-2021-22-2022-23',
-                              path: '/assets/pdfs/MU-Annual-Report-2023-2024.pdf'
-                            },
-                            {
-                              label: 'PCI APPRAVAL 2016-17-2017-18-2018-19-2019-2020',
-                              path: '/assets/pdfs/MU-Annual-Report-2023-2024.pdf'
-                            },
-                          ]
+                        {
+                          label: 'PCI APPROVAL 2020-21-2021-22-2022-23',
+                          path: '/assets/pdfs/MU-Annual-Report-2023-2024.pdf'
+                        },
+                        {
+                          label: 'PCI APPRAVAL 2016-17-2017-18-2018-19-2019-2020',
+                          path: '/assets/pdfs/MU-Annual-Report-2023-2024.pdf'
+                        },
+                      ]
                     },
                     {
                       label: 'NCTE',
                       children: [
-                            {
-                              label: 'Approval B.Ed. Court order 2022-23',
-                              path: '/assets/pdfs/MU-Annual-Report-2024-2025.pdf'
-                            },
-                            {
-                              label: 'Approval B.S.Ed. Court Order 2022-23',
-                              path: '/assets/pdfs/MU-Annual-Report-2023-2024.pdf'
-                            },
-                            {
-                              label: 'NCTE Restoration order for B.P.Ed',
-                              path: '/assets/pdfs/MU-Annual-Report-2023-2024.pdf'
-                            },
-                          ]
+                        {
+                          label: 'Approval B.Ed. Court order 2022-23',
+                          path: '/assets/pdfs/MU-Annual-Report-2024-2025.pdf'
+                        },
+                        {
+                          label: 'Approval B.S.Ed. Court Order 2022-23',
+                          path: '/assets/pdfs/MU-Annual-Report-2023-2024.pdf'
+                        },
+                        {
+                          label: 'NCTE Restoration order for B.P.Ed',
+                          path: '/assets/pdfs/MU-Annual-Report-2023-2024.pdf'
+                        },
+                      ]
                     },
                     {
                       label: 'NCISM',
                       children: [
-                            {
-                              label: 'BAMS approval 2024-25',
-                              path: '/assets/pdfs/MU-Annual-Report-2024-2025.pdf'
-                            },
-                            {
-                              label: 'BAMS approval 2023-24',
-                              path: '/assets/pdfs/MU-Annual-Report-2023-2024.pdf'
-                            },
-                            {
-                              label: 'BAMS approval 2022-23',
-                              path: '/assets/pdfs/MU-Annual-Report-2023-2024.pdf'
-                            },
-                            {
-                              label: 'BAMS approval 2021-22',
-                              path: '/assets/pdfs/MU-Annual-Report-2024-2025.pdf'
-                            },
-                            {
-                              label: 'BAMS approval 2020-21',
-                              path: '/assets/pdfs/MU-Annual-Report-2023-2024.pdf'
-                            },
-                            {
-                              label: 'BAMS approval 2019-20',
-                              path: '/assets/pdfs/MU-Annual-Report-2023-2024.pdf'
-                            },
-                            {
-                              label: 'BAMS approval 2018-19',
-                              path: '/assets/pdfs/MU-Annual-Report-2024-2025.pdf'
-                            },
-                            {
-                              label: 'BAMS approval 2017-18',
-                              path: '/assets/pdfs/MU-Annual-Report-2023-2024.pdf'
-                            },
-                            {
-                              label: 'BAMS approval 2016-17',
-                              path: '/assets/pdfs/MU-Annual-Report-2023-2024.pdf'
-                            },
-                          ]
+                        {
+                          label: 'BAMS approval 2024-25',
+                          path: '/assets/pdfs/MU-Annual-Report-2024-2025.pdf'
+                        },
+                        {
+                          label: 'BAMS approval 2023-24',
+                          path: '/assets/pdfs/MU-Annual-Report-2023-2024.pdf'
+                        },
+                        {
+                          label: 'BAMS approval 2022-23',
+                          path: '/assets/pdfs/MU-Annual-Report-2023-2024.pdf'
+                        },
+                        {
+                          label: 'BAMS approval 2021-22',
+                          path: '/assets/pdfs/MU-Annual-Report-2024-2025.pdf'
+                        },
+                        {
+                          label: 'BAMS approval 2020-21',
+                          path: '/assets/pdfs/MU-Annual-Report-2023-2024.pdf'
+                        },
+                        {
+                          label: 'BAMS approval 2019-20',
+                          path: '/assets/pdfs/MU-Annual-Report-2023-2024.pdf'
+                        },
+                        {
+                          label: 'BAMS approval 2018-19',
+                          path: '/assets/pdfs/MU-Annual-Report-2024-2025.pdf'
+                        },
+                        {
+                          label: 'BAMS approval 2017-18',
+                          path: '/assets/pdfs/MU-Annual-Report-2023-2024.pdf'
+                        },
+                        {
+                          label: 'BAMS approval 2016-17',
+                          path: '/assets/pdfs/MU-Annual-Report-2023-2024.pdf'
+                        },
+                      ]
                     },
                     {
                       label: 'Nursing',
-                       children: [
-                            {
-                              label: 'MPNRC Affiliation 2025-26',
-                              path: '/assets/pdfs/MU-Annual-Report-2024-2025.pdf'
-                            },
-                          ]
+                      children: [
+                        {
+                          label: 'MPNRC Affiliation 2025-26',
+                          path: '/assets/pdfs/MU-Annual-Report-2024-2025.pdf'
+                        },
+                      ]
                     }
                   ]
                 },
@@ -287,38 +287,38 @@ export class SiteHeaderComponent {
             },
             {
               label: 'Policies',
-               children: [ 
-                    {
-                      label: 'IIC Booklet',
-                      path: '/assets/pdfs/MU-Annual-Report-2024-2025.pdf'
-                    },
-                    {
-                      label: 'Internship Policy Booklet',
-                      path: '/assets/pdfs/MU-Annual-Report-2023-2024.pdf'
-                    },
-                    {
-                      label: 'Mentoring Importance Booklet',
-                      path: '/assets/pdfs/MU-Annual-Report-2022-2023.pdf'
-                    },
-                    {
-                      label: 'Research & Development Policy',
-                      path: '/assets/pdfs/MU-Annual-Report-2022-2023.pdf'
-                    } ,
-                    {
-                      label: 'SOP for Educational & Industrial Visit 2026',
-                      path: '/assets/pdfs/MU-Annual-Report-2022-2023.pdf'
-                    } ,
-                    {
-                      label: 'Student Handbook',
-                      path: '/assets/pdfs/MU-Annual-Report-2022-2023.pdf'
-                    } ,
-                    {
-                      label: 'Service Hanbook',
-                      path: '/assets/pdfs/MU-Annual-Report-2022-2023.pdf'
-                    }  
-                
+              children: [
+                {
+                  label: 'IIC Booklet',
+                  path: '/assets/pdfs/MU-Annual-Report-2024-2025.pdf'
+                },
+                {
+                  label: 'Internship Policy Booklet',
+                  path: '/assets/pdfs/MU-Annual-Report-2023-2024.pdf'
+                },
+                {
+                  label: 'Mentoring Importance Booklet',
+                  path: '/assets/pdfs/MU-Annual-Report-2022-2023.pdf'
+                },
+                {
+                  label: 'Research & Development Policy',
+                  path: '/assets/pdfs/MU-Annual-Report-2022-2023.pdf'
+                },
+                {
+                  label: 'SOP for Educational & Industrial Visit 2026',
+                  path: '/assets/pdfs/MU-Annual-Report-2022-2023.pdf'
+                },
+                {
+                  label: 'Student Handbook',
+                  path: '/assets/pdfs/MU-Annual-Report-2022-2023.pdf'
+                },
+                {
+                  label: 'Service Hanbook',
+                  path: '/assets/pdfs/MU-Annual-Report-2022-2023.pdf'
+                }
 
-               ]
+
+              ]
             },
           ]
         }
@@ -332,59 +332,108 @@ export class SiteHeaderComponent {
           heading: 'FACULTIES & DEPARTMENTS',
           links: [
             {
-              label: 'Faculty of Engineering & Technology',
+              label: 'FACULTIES & DEPARTMENTS',
               path: '/academics/engineering-technology',
               children: [
                 {
-                  label: 'Computer Science & Applications',
-                  path: '/academics/computer-science'
+                  label: 'Faculty of Engineering & Technology',
+                  path: '/academics/computer-science',
+                  children: [
+                    {
+                      label: 'Department of Computer Science and Engineering',
+                      path: '/academics/computer-science'
+                    },
+                    {
+                      label: 'Department of Electrical and Electronics Engineering',
+                      path: '/academics/engineering-departments'
+                    },
+
+                  ]
                 },
                 {
-                  label: 'Engineering Departments',
+                  label: 'Faculty of Computer Science and Application',
                   path: '/academics/engineering-departments'
-                }
+                },
+                {
+                  label: 'Faculty of Business Administration & Commerce',
+                  path: '/academics/business-commerce'
+                },
+                {
+                  label: 'Faculty of Life Sciences',
+                  path: '/academics/life-sciences',
+                  children: [
+                    {
+                      label: 'Department of Life Sciences',
+                      path: '/academics/computer-science'
+                    },
+                    {
+                      label: 'Department of Forensic Science',
+                      path: '/academics/engineering-departments'
+                    },
+
+                  ],
+                },
+                {
+                  label: 'Faculty of Agriculture Sciences',
+                  path: '/academics/agriculture'
+                },
+                {
+                  label: 'Faculty of Pharmacy',
+                  path: '/academics/pharmacy',
+                  children: [
+                    {
+                      label: 'MIP',
+                      path: '/academics/computer-science'
+                    },
+                    {
+                      label: 'BRNCOP',
+                      path: '/academics/engineering-departments'
+                    },
+
+                  ],
+                },
+                {
+                  label: 'Faculty of Nursing',
+                  path: '/academics/nursing'
+                },
+                {
+                  label: 'Faculty of Education',
+                  path: '/academics/education'
+                },
+                {
+                  label: 'Mandsaur Institute of Physical Education',
+                  path: '/academics/physical-education'
+                },
+                {
+                  label: 'Faculty of Art & Social Science',
+                  path: '/academics/arts-social-science',
+                  children: [
+                    {
+                      label: 'Department of Journalism and Mass Communication',
+                      path: '/academics/computer-science'
+                    },
+                    {
+                      label: 'Department of Fashion Design',
+                      path: '/academics/engineering-departments'
+                    },
+                    {
+                      label: 'Department of English & Communication Skills',
+                      path: '/academics/engineering-departments'
+                    },
+
+                  ],
+                },
+                {
+                  label: 'Faculty of Library & Information Sciences',
+                  path: '/academics/library-information-sciences'
+                },
+                {
+                  label: 'Faculty of Ayurveda',
+                  path: '/academics/law'
+                },
               ]
             },
-            {
-              label: 'Faculty of Business Administration & Commerce',
-              path: '/academics/business-commerce'
-            },
-            {
-              label: 'Faculty of Life Sciences',
-              path: '/academics/life-sciences'
-            },
-            {
-              label: 'Faculty of Agriculture Sciences',
-              path: '/academics/agriculture'
-            },
-            {
-              label: 'Faculty of Pharmacy',
-              path: '/academics/pharmacy'
-            },
-            {
-              label: 'Faculty of Nursing',
-              path: '/academics/nursing'
-            },
-            {
-              label: 'Faculty of Education',
-              path: '/academics/education'
-            },
-            {
-              label: 'Manipal Institute of Physical Education',
-              path: '/academics/physical-education'
-            },
-            {
-              label: 'Faculty of Art & Social Science',
-              path: '/academics/arts-social-science'
-            },
-            {
-              label: 'Faculty of Library & Information Sciences',
-              path: '/academics/library-information-sciences'
-            },
-            {
-              label: 'Faculty of Law',
-              path: '/academics/law'
-            }
+
           ]
         }
       ]
@@ -415,7 +464,29 @@ export class SiteHeaderComponent {
         {
           heading: 'CAMPUS LIFE',
           links: [
-            { label: 'Events', path: '/life/events' },
+            {
+              label: 'Events', path: '/life/events',
+              children: [
+                {
+                  label: 'Spandan',
+                  path: '/academics/computer-science'
+                },
+                {
+                  label: 'Maharass',
+                  path: '/academics/engineering-departments'
+                },
+                {
+                  label: 'Rivalry',
+                  path: '/academics/engineering-departments'
+                },
+                {
+                  label: 'Freshers',
+                  path: '/academics/engineering-departments'
+                },
+
+              ],
+
+            },
             { label: 'Central Library', path: '/life/library' },
             { label: 'Hostel', path: '/life/hostel' },
             { label: 'Sports', path: '/life/sports' },
@@ -424,14 +495,6 @@ export class SiteHeaderComponent {
             { label: 'Newsletter', path: '/life/newsletter' }
           ]
         },
-        // {
-        //   heading: 'STUDENT ACTIVITIES',
-        //   links: [
-        //     { label: 'Spartans', path: '/life/spartans' },
-        //     { label: 'Maharaja', path: '/life/maharaja' },
-        //     { label: 'Rivalry', path: '/life/rivalry' },
-        //     { label: 'Freshers', path: '/life/freshers' }
-        //   ]
         // }
       ]
     },
@@ -457,12 +520,18 @@ export class SiteHeaderComponent {
         {
           heading: 'RESEARCH',
           links: [
-            { label: 'Research Achievements', path: '/research/achievements' },
+            {
+              label: 'Research Achievements', path: '/research/achievements',
+              children: [
+                { label: 'Patents', path: '/research/scholars' },
+                { label: 'Book Publications', path: '/research/book-publications' },
+                { label: 'Paper Published', path: '/research/paper-publications' }
+
+              ],
+            },
             { label: 'Ph.D. Programs', path: '/research/phd-programs' },
             { label: 'Research Facilities', path: '/research/facilities' },
-            { label: 'Scholars', path: '/research/scholars' },
-            { label: 'Book Publications', path: '/research/book-publications' },
-            { label: 'Paper Published', path: '/research/paper-publications' }
+
           ]
         }
       ]
@@ -470,8 +539,7 @@ export class SiteHeaderComponent {
 
   ];
 
-  toggleMenu(label: string) { this.activeMenu = this.activeMenu === label ? '' : label; } openMenu(label: string) 
-  { this.activeMenu = label; } closeMenu() { this.activeMenu = ''; } 
+  toggleMenu(label: string) { this.activeMenu = this.activeMenu === label ? '' : label; } openMenu(label: string) { this.activeMenu = label; } closeMenu() { this.activeMenu = ''; }
   toggleTheme() { this.darkMode = !this.darkMode; document.body.classList.toggle('dark-site', this.darkMode); }
-   @HostListener('document:keydown.escape') onEscape() { this.closeMenu(); this.searchOpen = false; }
+  @HostListener('document:keydown.escape') onEscape() { this.closeMenu(); this.searchOpen = false; }
 }

@@ -313,9 +313,10 @@ a {
   font-size: 10px;
   color: #252b3c;
   text-decoration: none;
-  white-space: nowrap;
+  /* white-space: nowrp; */
   cursor: pointer;
   padding: 5px 0;
+
 }
 
 /* Arrow */
