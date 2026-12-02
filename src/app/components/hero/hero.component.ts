@@ -43,7 +43,7 @@ export class HeroComponent {
     },
     {
       eyebrow: 'DREAMING. LEARNING. LEADING.',
-      title: 'OUR DREAMERS NOW LEADING THEIR FUTURE AT -  ', 
+      title: 'OUR DREAMERS NOW LEADING THEIR FUTURE AT - MU ', 
       button: 'Discover MU',
       link: '/about-us/',
       image: 'https://meu.edu.in/wp-content/uploads/elementor/thumbs/DSC_3308-scaled-qxdlsevx6f0u9ly7kj63vg6k0od5ewbmbrx94mx85k.jpg'
