@@ -1,0 +1,21 @@
+<section class="section-pad bg-soft">
+    <div class="container">
+        <div class="eyebrow">Our Philosophy</div>
+        <h2 class="section-title">Knowledge. Innovation. Leadership.</h2>
+        <p class="lead-sm">At Mandsaur University, our philosophy is rooted in holistic education, ethical leadership,
+            and innovation-led learning. Through research-driven programs and practical application, we develop
+            future-ready graduates who are equipped to lead, adapt, and succeed in a dynamic global environment. </p>
+
+        <div class="row g-4 mt-3">
+            @for (item of items; track item.no) {
+            <div class="col-md-4">
+                <article class="mu-card h-100">
+                    <div class="num">{{ item.no }}</div>
+                    <h3>{{ item.title }}</h3>
+                    <p>{{ item.text }}</p>
+                </article>
+            </div>
+            }
+        </div>
+    </div>
+</section>

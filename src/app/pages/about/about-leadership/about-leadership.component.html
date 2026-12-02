@@ -1,0 +1,18 @@
+<section class="section-pad">
+  <div class="container">
+    <div class="eyebrow">Leadership</div>
+    <h2 class="section-title mb-4">Messages from Our Leadership</h2>
+
+    <div class="row g-4">
+      @for (l of leaders; track l.role) {
+        <div class="col-md-4">
+          <article class="leader-card h-100">
+            <h3>{{ l.role }}</h3>
+            <h4>{{ l.headline }}</h4>
+            <p>{{ l.text }}</p>
+          </article>
+        </div>
+      }
+    </div>
+  </div>
+</section>

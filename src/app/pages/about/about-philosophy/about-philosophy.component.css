@@ -1,0 +1,10 @@
+.lead-sm { color: var(--mu-muted); font-size: .95rem; }
+.mu-card {
+  background: #fff;
+  border: 1px solid var(--mu-border);
+  border-radius: 4px;
+  padding: 28px 24px 34px;
+}
+.num { color: var(--mu-red); font-size: 1.8rem; font-weight: 800; margin-bottom: 14px; }
+.mu-card h3 { font-size: 1.15rem; font-weight: 700; margin-bottom: 14px; }
+.mu-card p { margin: 0; line-height: 1.7; }

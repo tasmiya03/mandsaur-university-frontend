@@ -1,0 +1,112 @@
+.intro-text { font-size: 1rem; line-height: 1.8; 
+    /* max-width: 520px; */
+ }
+.img-box {
+  position: relative;
+  min-height: 340px;
+  border-radius: 6px;
+  background: linear-gradient(135deg, #f6e3e6, #ead0d4);
+  overflow: hidden;
+}
+.img-box img { width: 100%; height: 100%; object-fit: cover; }
+.img-tag {
+  position: absolute; left: 0; bottom: 0;
+  background: #a2414f; color: #fff;
+  font-size: .55rem; letter-spacing: .1em; text-transform: uppercase;
+  padding: 6px 10px;
+}
+
+
+
+/* ABOUT IMAGE SLIDER */
+
+.mu-about-slider {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #f2eeee;
+  box-shadow: 0 18px 45px rgba(50, 0, 10, .12);
+}
+
+.mu-about-swiper {
+  display: block;
+  width: 100%;
+}
+
+.mu-about-slide {
+  position: relative;
+  width: 100%;
+  height: 420px;
+  overflow: hidden;
+}
+
+.mu-about-slide img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform .7s ease;
+}
+
+.mu-about-slide:hover img {
+  transform: scale(1.04);
+}
+
+.mu-about-slide::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(30, 0, 10, .65),
+    transparent 45%
+  );
+  pointer-events: none;
+}
+
+.mu-about-image-label {
+  position: absolute;
+  z-index: 2;
+  left: 25px;
+  bottom: 30px;
+  color: #fff;
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: .5px;
+}
+
+.mu-about-swiper::part(button-prev),
+.mu-about-swiper::part(button-next) {
+  width: 15px;
+  height: 15px;
+  padding: 10px;
+  border-radius: 50%;
+  background: #fff;
+  color: var(--mu-red);
+}
+
+.mu-about-swiper::part(button-prev):after,
+.mu-about-swiper::part(button-next):after {
+  font-size: 14px;
+}
+
+.mu-about-swiper::part(pagination) {
+  bottom: 12px;
+}
+
+.mu-about-swiper::part(bullet-active) {
+  background: #fff;
+}
+
+@media (max-width: 991px) {
+  .mu-about-slide {
+    height: 350px;
+  }
+}
+
+@media (max-width: 575px) {
+  .mu-about-slide {
+    height: 280px;
+  }
+}

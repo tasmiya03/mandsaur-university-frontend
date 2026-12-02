@@ -1,0 +1,94 @@
+
+:host {
+  --nl-ink: #0e1725;
+  --nl-text: #383838;
+  --nl-brand: #a00518;
+  --nl-brand-dark: #830413;
+  --nl-border: #f2b8c0;
+  display: block;
+}
+
+.newsletter {
+  background: #fff;
+  padding: 2.25rem 0 1.75rem;
+  font-family: 'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+}
+
+.newsletter__title {
+  margin: 0 0 0.9rem;
+  font-size: 1.4rem;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--nl-ink);
+}
+
+.newsletter__text {
+  margin: 0;
+  max-width: 31rem;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: var(--nl-text);
+}
+
+/* ---------- pill form ---------- */
+.newsletter__form {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 3px;
+  border: 1px solid var(--nl-border);
+  border-radius: 999px;
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(242, 184, 192, 0.25);
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+.newsletter__form:focus-within {
+  border-color: var(--nl-brand);
+  box-shadow: 0 0 0 3px rgba(160, 5, 24, 0.18);
+}
+
+.newsletter__input {
+  flex: 1;
+  min-width: 0;
+  padding: 0.4rem 0.5rem 0.4rem 0.9rem;
+  border: 0;
+  background: transparent;
+  font: inherit;
+  font-size: 0.8125rem;
+  color: var(--nl-ink);
+}
+.newsletter__input::placeholder { color: #8a8a8a; }
+.newsletter__input:focus { outline: none; }   /* focus ring is shown on the pill via :focus-within */
+
+.newsletter__btn {
+  padding: 0.45rem 1.35rem;
+  border: 0;
+  border-radius: 999px;
+  background: var(--nl-brand);
+  color: #fff;
+  font: inherit;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+.newsletter__btn:hover { background: var(--nl-brand-dark); }
+.newsletter__btn:focus-visible { outline: 2px solid var(--nl-ink); outline-offset: 2px; }
+
+/* ---------- status message ---------- */
+.newsletter__msg {
+  min-height: 1.25rem;
+  margin: 0.5rem 0 0 1rem;
+  font-size: 0.78rem;
+}
+.newsletter__msg.is-error   { color: #b00020; }
+.newsletter__msg.is-success { color: #1b6e3a; }
+
+@media (max-width: 575.98px) {
+  .newsletter__btn { padding: 0.55rem 1rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .newsletter__form, .newsletter__btn { transition: none; }
+}

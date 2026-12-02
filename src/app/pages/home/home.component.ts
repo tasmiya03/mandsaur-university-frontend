@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-import { SiteHeaderComponent } from '../../components/site-header/site-header.component';
+// import { SiteHeaderComponent } from '../../components/site-header/site-header.component';
 import { HeroComponent } from '../../components/hero/hero.component';
 import { AboutSectionComponent } from '../../components/about-section/about-section.component';
 import { UniversityStatisticsComponent } from '../../components/university-statistics/university-statistics.component';
@@ -7,11 +7,12 @@ import { CoursesSectionComponent } from '../../components/courses-section/course
 import { CampusSectionComponent } from '../../components/campus-section/campus-section.component';
 import { TopRecruitersSectionComponent } from '../../components/top-recruiters-section/top-recruiters-section.component';
 import { NewsEventSectionComponent } from '../../components/news-event-section/news-event-section.component';
-import { FooterComponent } from '../../components/footer/footer.component';
+import { NewsletterSectionComponent } from '../../components/newsletter-section/newsletter-section.component';
+// import { FooterComponent } from '../../components/footer/footer.component';
 @Component({
   selector: 'app-home',
-  imports: [SiteHeaderComponent, HeroComponent, AboutSectionComponent,UniversityStatisticsComponent, CoursesSectionComponent, 
-      CampusSectionComponent, TopRecruitersSectionComponent, NewsEventSectionComponent, FooterComponent   
+  imports: [  HeroComponent, AboutSectionComponent,UniversityStatisticsComponent, CoursesSectionComponent, 
+      CampusSectionComponent, TopRecruitersSectionComponent, NewsEventSectionComponent,NewsletterSectionComponent   
   ],
   templateUrl: './home.component.html',
   styleUrl: './home.component.css'

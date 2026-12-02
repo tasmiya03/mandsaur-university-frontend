@@ -4,11 +4,10 @@ import {
   CUSTOM_ELEMENTS_SCHEMA
 } from '@angular/core';
 import { CommonModule } from '@angular/common'; 
-import { FormsModule } from '@angular/forms';
 @Component({
   selector: 'app-news-event-section',
    standalone: true,
-  imports: [CommonModule, FormsModule],
+  imports: [CommonModule],
   schemas: [CUSTOM_ELEMENTS_SCHEMA],
   templateUrl: './news-event-section.component.html',
   styleUrl: './news-event-section.component.css'
@@ -47,18 +46,5 @@ export class NewsEventSectionComponent {
     }
   ];
 
-    email = '';
-  status: 'idle' | 'success' | 'error' = 'idle';
-
-  subscribe(event: Event): void {
-    event.preventDefault();
-    if (!this.email || !/^\S+@\S+\.\S+$/.test(this.email)) {
-      this.status = 'error';
-      return;
-    }
-    // TODO: connect to your newsletter API here
-    console.log('Subscribe:', this.email);
-    this.status = 'success';
-    this.email = '';
-  }
+ 
 }

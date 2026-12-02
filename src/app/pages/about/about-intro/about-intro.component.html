@@ -1,0 +1,53 @@
+<section class="section-pad">
+    <div class="container">
+        <div class="row align-items-center g-5">
+
+            <!-- LEFT CONTENT -->
+            <div class="col-lg-6">
+                <div class="eyebrow">One Universe. Many Futures.</div>
+
+                <h2 class="section-title">
+                    Prepare for the World at MU
+                </h2>
+
+                <p class="intro-text">
+                    The overall campus life is very exciting and vibrant where students are involved in various
+                    activities which provide them a host of opportunities to constantly reinvent themselves, handling
+                    new situations & technology, understanding people management skills and experimenting new things
+                    which prepare them to become not only accomplished professionals but also a good human beings.
+                </p>
+                <p class="intro-text">The campus provides a multicultural environment with the presence of students from across India
+                    sharing diversity of regions, ethnicities, flavours and cuisines giving the campuses a diverse
+                    outlook.</p>
+
+                <a [href]="applyUrl" class="btn btn-mu mt-3">
+                    Apply Now
+                </a>
+            </div>
+
+            <!-- RIGHT IMAGE SLIDER -->
+            <div class="col-lg-6">
+
+                <div class="mu-about-slider">
+
+                    <swiper-container *ngIf="showSlider" class="mu-about-swiper" slides-per-view="1" speed="900"
+                        effect="fade" fade-effect-cross-fade="true" loop="true" autoplay-delay="3500"
+                        autoplay-disable-on-interaction="false" pagination="true" pagination-clickable="true"
+                        navigation="false">
+
+                        <swiper-slide *ngFor="let image of aboutImages">
+                            <div class="mu-about-slide">
+                                <img [src]="image.src" [alt]="image.alt">
+
+                            </div>
+                        </swiper-slide>
+
+                    </swiper-container>
+
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</section>

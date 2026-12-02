@@ -1,0 +1,17 @@
+.link-item {
+  display: block;
+  background: #fff;
+  border: 1px solid var(--mu-border);
+  border-radius: 3px;
+  padding: 17px 15px;
+  color: var(--mu-text);
+  text-decoration: none;
+  font-size: .95rem;
+  transition: border-color .2s, color .2s, box-shadow .2s;
+}
+.link-item:hover {
+  border-color: var(--mu-red);
+  color: var(--mu-red);
+  box-shadow: 0 4px 12px rgba(200, 16, 46, .1);
+}
+.arrow { font-size: .8rem; margin-left: 4px; }

@@ -1,0 +1,16 @@
+<section class="section-pad bg-soft">
+  <div class="container">
+    <div class="eyebrow">Important Links</div>
+    <h2 class="section-title mb-4">University Information &amp; Disclosures</h2>
+
+    <div class="row g-3">
+      @for (link of links; track link.label) {
+        <div class="col-md-6">
+          <a [href]="link.url" target="_blank" rel="noopener" class="link-item">
+            {{ link.label }} <span class="arrow">↗</span>
+          </a>
+        </div>
+      }
+    </div>
+  </div>
+</section>
