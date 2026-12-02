@@ -39,7 +39,7 @@ export class HeroComponent {
       title: 'A UNIVERSE OF POSSIBILITIES - DESIGNED FOR YOU  ', 
       button: 'Take a campus tour',
       // link: this.virtualTourUrl,
-      image: 'https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=2000&q=85'
+      image: 'assets/img/about.jpg'
     },
     {
       eyebrow: 'DREAMING. LEARNING. LEADING.',

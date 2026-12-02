@@ -7,3 +7,47 @@
 .brand img {
     width: 165px;
 }
+
+
+ 
+
+.latest-updates {
+  flex: 1;                  
+  min-width: 0;        
+  margin-right: 24px;
+}
+
+.lu-label {
+  font-weight: 700;
+  font-size: 13px;
+  white-space: nowrap;
+  margin-right: 14px;
+  text-transform: uppercase;
+}
+
+.lu-marquee {
+  flex: 1;
+  overflow: hidden;
+  white-space: nowrap;
+  position: relative;
+}
+
+.lu-text {
+  display: inline-block;
+  color: #fff;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-size: 12px;
+  font-weight: 600;
+  padding-left: 100%;                    
+  animation: lu-scroll 18s linear infinite;  
+
+  &:hover {
+    animation-play-state: paused;        
+  }
+}
+
+@keyframes lu-scroll {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-100%); }
+}

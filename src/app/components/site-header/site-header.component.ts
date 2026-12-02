@@ -267,16 +267,8 @@ export class SiteHeaderComponent {
                       label: 'Nursing',
                        children: [
                             {
-                              label: 'LOI Mandsaur University',
+                              label: 'MPNRC Affiliation 2025-26',
                               path: '/assets/pdfs/MU-Annual-Report-2024-2025.pdf'
-                            },
-                            {
-                              label: 'Constituent Unit Letter',
-                              path: '/assets/pdfs/MU-Annual-Report-2023-2024.pdf'
-                            },
-                            {
-                              label: 'Gazette Notification',
-                              path: '/assets/pdfs/MU-Annual-Report-2023-2024.pdf'
                             },
                           ]
                     }

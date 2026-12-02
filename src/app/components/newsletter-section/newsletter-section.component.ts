@@ -1,9 +1,9 @@
 import { Component } from '@angular/core';
-
+import {CommonModule} from '@angular/common'
 import { FormsModule } from '@angular/forms';
 @Component({
   selector: 'app-newsletter-section',
-  imports: [FormsModule],
+  imports: [FormsModule, CommonModule],
   templateUrl: './newsletter-section.component.html',
   styleUrl: './newsletter-section.component.css'
 })
