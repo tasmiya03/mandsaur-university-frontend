@@ -1,0 +1,89 @@
+<!-- PLACEMENTS & RECRUITERS -->
+<!-- <section class="mu-placement section-space">
+  <div class="container">
+
+    <div class="row align-items-center g-5">
+      <div class="col-lg-5">
+        <span class="section-kicker">CAREERS & OPPORTUNITIES</span>
+        <h2>Prepare for the world. <em>Make your mark.</em></h2>
+
+        <p class="mu-body-copy">
+          At Mandsaur University, industry connections, practical
+          learning and career preparation help students move towards
+          their professional goals.
+        </p>
+
+        <a routerLink="/admission/" class="mu-btn mu-btn-red">
+          Explore opportunities
+          <i class="bi bi-arrow-up-right"></i>
+        </a>
+      </div>
+
+      <div class="col-lg-7">
+        <div class="mu-recruiter-panel">
+          <span class="section-kicker">INDUSTRY CONNECTIONS</span>
+          <h3>Our recruiting partners</h3>
+
+          <div class="mu-recruiter-grid">
+            <div *ngFor="let recruiter of recruiters">
+              {{ recruiter }}
+            </div>
+          </div>
+
+           
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section> -->
+
+<section class="recruiters" aria-labelledby="recruiters-title">
+  <div class="container">
+    <div class="row g-4 g-xl-5">
+
+      <!-- Left: intro, numbers, sector filter -->
+      <div class="col-lg-4">
+        <div class="recruiters__intro">
+          <h2 id="recruiters-title" class="recruiters__title">Where our graduates go to work</h2>
+          <p class="recruiters__lead">
+            Companies from IT, pharma, finance and manufacturing hire from our campus every year.
+            Pick a sector to see who recruits there.
+          </p>
+
+        
+
+          <div class="recruiters__filters" role="group" aria-label="Filter recruiters by sector">
+            <button *ngFor="let s of sectors"
+                    type="button"
+                    class="recruiters__filter"
+                    [class.is-active]="s.name === activeSector"
+                    [attr.aria-pressed]="s.name === activeSector"
+                    (click)="select(s.name)">
+              <span>{{ s.name }}</span>
+              <span class="recruiters__count">{{ s.count }}</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: logo grid -->
+      <div class="col-lg-8">
+        <ul class="recruiters__grid row row-cols-2 row-cols-sm-3 row-cols-xl-6 g-3 list-unstyled mb-0"
+            aria-live="polite">
+          <li *ngFor="let r of visible; trackBy: trackByName" class="col">
+            <div class="recruiters__card" [attr.title]="r.name + ' · ' + r.sector">
+              <img *ngIf="!r.broken"
+                   [src]="'assets/img/' + r.logo"
+                   [alt]="r.name"
+                   loading="lazy"
+                   (error)="r.broken = true" />
+              <span *ngIf="r.broken" class="recruiters__fallback">{{ r.name }}</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>

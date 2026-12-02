@@ -6,7 +6,7 @@ import {
 } from '@angular/core';
 
 import { CommonModule } from '@angular/common';
-import { RouterLink } from '@angular/router';
+// import { RouterLink } from '@angular/router';
 
 interface CampusFeature {
   title: string;
@@ -18,8 +18,7 @@ interface CampusFeature {
   selector: 'app-campus-section',
   standalone: true,
   imports: [
-    CommonModule,
-    RouterLink
+    CommonModule
   ],
   schemas: [CUSTOM_ELEMENTS_SCHEMA],
   templateUrl: './campus-section.component.html',
@@ -40,91 +39,92 @@ showSlider = false;
     {
       title: 'Campus Activities',
       description: 'Students enjoying campus activities.',
-      image: 'assets/images/campus-gallery/campus-01.jpg'
+      image: 'assets/img/campus5.jpg'
     },
 
     {
       title: 'Student Interaction',
       description: 'Learning and interaction beyond classrooms.',
-      image: 'assets/images/campus-gallery/campus-02.jpg'
+      // image: 'assets/images/campus-gallery/campus-02.jpg'
+      image: 'assets/img/campus2.jpg'
     },
 
     {
       title: 'Campus Life',
       description: 'Memorable moments with the university community.',
-      image: 'assets/images/campus-gallery/campus-03.jpg'
+      image: 'assets/img/campus3.jpg'
     },
 
     {
       title: 'Student Engagement',
       description: 'Collaborative learning and student engagement.',
-      image: 'assets/images/campus-gallery/campus-04.jpg'
+      image: 'assets/img/campus6.jpg'
     },
 
     {
       title: 'Cultural Activities',
       description: 'Celebrating talent and creativity.',
-      image: 'assets/images/campus-gallery/campus-05.jpg'
+      image: 'assets/img/campus4.jpg'
     },
 
     {
       title: 'University Events',
       description: 'Special events and celebrations at MU.',
-      image: 'assets/images/campus-gallery/campus-06.jpg'
+      image: 'assets/img/campus5.jpg'
     },
 
     {
       title: 'Campus Celebrations',
       description: 'Celebrating achievements and togetherness.',
-      image: 'assets/images/campus-gallery/campus-07.jpg'
+      image: 'assets/img/campus6.jpg'
     },
 
     {
       title: 'Student Performances',
       description: 'Showcasing student talent and creativity.',
-      image: 'assets/images/campus-gallery/campus-08.jpg'
+      image: 'assets/img/campus.jpg'
     },
 
     {
       title: 'Campus Fest',
       description: 'A vibrant university festival experience.',
-      image: 'assets/images/campus-gallery/campus-09.jpg'
+      image: 'assets/img/campus2.jpg'
     },
 
     {
       title: 'Student Activities',
       description: 'Experiences and memories from campus life.',
-      image: 'assets/images/campus-gallery/campus-10.jpg'
+      image: 'assets/img/campus3.jpg'
     },
 
     {
       title: 'Annual Convocation',
       description: 'Celebrating academic achievements.',
-      image: 'assets/images/campus-gallery/campus-11.jpg'
+      image: 'assets/img/campus4.jpg'
     },
 
     {
       title: 'Graduation Ceremony',
       description: 'Honouring the success of our graduates.',
-      image: 'assets/images/campus-gallery/campus-12.jpg'
+      image: 'assets/img/campus5.jpg'
     },
 
     {
       title: 'Campus Events',
       description: 'Engaging events and university activities.',
-      image: 'assets/images/campus-gallery/campus-13.jpg'
+      image: 'assets/img/campus6.jpg'
     },
 
     {
       title: 'Student Gatherings',
       description: 'Building friendships and lifelong memories.',
-      image: 'assets/images/campus-gallery/campus-14.jpg'
+      image: 'assets/img/campus.jpg'
     },
 
     {
       title: 'Live Performances',
       description: 'Music, entertainment and campus celebrations.',
-      image: 'assets/images/campus-gallery/campus-15.jpg'
+      image: 'assets/img/campus2.jpg'
     }
 
   ];

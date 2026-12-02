@@ -2,13 +2,13 @@
 /* CAMPUS EXPERIENCE */
 
 .mu-experience {
-  padding: 100px 0;
+  padding: 80px 0;
   color: #fff;
-  background: #800f20;
+  background: #fff;
 }
 
 .mu-experience-heading {
-  max-width: 650px;
+  /* max-width: 650px; */
   margin-bottom: 45px;
 }
 
@@ -19,13 +19,14 @@
 }
 
 .mu-experience-heading h2 {
-  color: #fff;
+  color: #000;
+  font-weight: 600;
 }
 
 .mu-experience-heading p {
-  max-width: 500px;
+  /* max-width: 500px; */
   margin: 0 0 28px;
-  color: rgba(255,255,255,.78);
+  color: #000;
   font-size: 14px;
   line-height: 1.9;
 }
@@ -34,9 +35,12 @@
   position: relative;
   height: 360px;
   overflow: hidden;
-  background: #390914;
+  background: #941323;
 }
-
+.mu-experience-heading h2 em{
+  color: #941323;
+  font-weight: 600;
+}
 .mu-experience-card img {
   width: 100%;
   height: 100%;
@@ -84,4 +88,93 @@
   bottom: 27px;
   font-size: 20px;
   color: #f2c978;
+}
+.mu-gallery-image img {
+    width: 100%;
+}
+.mu-btn-light {
+    color: #fff;
+    background: #941323;
+    border: 1px solid #fff;
+    border-radius: 25px;
+}
+/* IMAGE SLIDER */
+
+.mu-experience-slider {
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  padding: 5px 3px 45px;
+}
+
+.mu-experience-swiper {
+  display: block;
+  width: 100%;
+  overflow: hidden;
+}
+
+.mu-experience-swiper swiper-slide {
+  height: auto;
+}
+
+.mu-gallery-image {
+  width: 100%;
+  height: 280px;
+  overflow: hidden;
+  border: 2px solid rgba(255, 255, 255, .35);
+  border-radius: 5px;
+  background: #eee;
+}
+
+.mu-gallery-image img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform .6s ease;
+}
+
+.mu-gallery-image:hover img {
+  transform: scale(1.07);
+}
+
+/* SWIPER CONTROLS */
+
+.mu-experience-swiper::part(button-prev),
+.mu-experience-swiper::part(button-next) {
+  width: 10px;
+  height: 10px;
+  padding: 5px;
+  border-radius: 50%;
+  background: #fff;
+  color: #720e20;
+}
+
+.mu-experience-swiper::part(button-prev):after,
+.mu-experience-swiper::part(button-next):after {
+  font-size: 15px;
+}
+
+.mu-experience-swiper::part(pagination) {
+  bottom: 5px;
+}
+
+.mu-experience-swiper::part(bullet) {
+  background: #fff;
+  opacity: .5;
+}
+
+.mu-experience-swiper::part(bullet-active) {
+  background: #e5bd8a;
+  opacity: 1;
+}
+
+@media (max-width: 767px) {
+  .mu-experience {
+    padding: 60px 0;
+  }
+
+  .mu-gallery-image {
+    height: 240px;
+  }
 }

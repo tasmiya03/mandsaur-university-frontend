@@ -34,7 +34,7 @@
   font-size: clamp(32px, 4vw, 49px);
   line-height: 1.13;
   font-weight: 700;
-  color: var(--mu-dark-red);
+  color: #000;
   margin: 0 0 20px;
 }
 
@@ -45,8 +45,9 @@
 .mu-research h2 em,
 .mu-alumni h2 em,
 .mu-final-cta h2 em {
-  color: #b55a64;
-  font-weight: 400;
+  color:  var(--mu-dark-red);
+  font-weight: 600;
+  font-style: normal;
 }
 
 .mu-body-copy,

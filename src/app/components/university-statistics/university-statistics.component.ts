@@ -123,40 +123,8 @@ export class UniversityStatisticsComponent implements AfterViewInit, OnDestroy {
     }
   ];
 
-  news = [
-    {
-      category: 'Campus News',
-      title: 'Mandsaur University celebrates student achievements and campus milestones.',
-      date: 'Latest Updates',
-      image: 'https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=900&q=80',
-      link: 'https://meu.edu.in/'
-    },
-    {
-      category: 'Sports',
-      title: 'Mandsaur University sports achievements and inter-university participation.',
-      date: 'University News',
-      image: 'https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=900&q=80',
-      link: 'https://meu.edu.in/'
-    },
-    {
-      category: 'Research & Innovation',
-      title: 'Discover research, academic collaborations and innovation at MU.',
-      date: 'Research',
-      image: 'https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=900&q=80',
-      link: 'https://meu.edu.in/'
-    }
-  ];
 
-  recruiters = [
-    'Amazon',
-    'Accenture',
-    'Sun Pharma',
-    'Wipro',
-    'Microsoft',
-    'IBM',
-    'Capgemini',
-    'HSBC'
-  ];
 
+  
 
 }

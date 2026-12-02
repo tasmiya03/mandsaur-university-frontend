@@ -1,73 +1,65 @@
-
 <!-- CAMPUS EXPERIENCE -->
 <section class="mu-experience">
-  <div class="container">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12">
+                <div class="mu-experience-heading text-center w-100">
+                    <!-- <span class="section-kicker">THE MU EXPERIENCE</span> -->
 
-    <div class="mu-experience-heading">
-      <span class="section-kicker">THE MU EXPERIENCE</span>
+                    <h2 class="text-center">
+                        Learn beyond classrooms.<br>
+                        <em>Grow beyond boundaries.</em>
+                    </h2>
 
-      <h2>
-        Learn beyond classrooms.<br>
-        <em>Grow beyond boundaries.</em>
-      </h2>
+                    <p>
+                        Discover a campus experience where learning, friendships,
+                        sports and opportunities come together.
+                    </p>
 
-      <p>
-        Discover a campus experience where learning, friendships,
-        sports and opportunities come together.
-      </p>
+                    <!-- <a routerLink="/facilites/" class="mu-btn mu-btn-light">
+                        Explore campus life
+                        <i class="bi bi-arrow-up-right"></i>
+                    </a> -->
+                </div>
+            </div>
+            <div class="col-md-12">
+                <!-- Campus Image Slider -->
+                <div class="mu-experience-slider">
 
-      <a routerLink="/facilites/" class="mu-btn mu-btn-light">
-        Explore campus life
-        <i class="bi bi-arrow-up-right"></i>
-      </a>
-    </div>
+                    <swiper-container *ngIf="showSlider" class="mu-experience-swiper" slides-per-view="3"
+                        space-between="15" speed="800" loop="true" autoplay-delay="2500"
+                        autoplay-disable-on-interaction="false" navigation="true" pagination="false"
+                        pagination-clickable="true" breakpoints='{
+                        "0": {
+                            "slidesPerView": 1,
+                            "spaceBetween": 12
+                        },
+                        "576": {
+                            "slidesPerView": 2,
+                            "spaceBetween": 15
+                        },
+                        "992": {
+                            "slidesPerView": 4,
+                            "spaceBetween": 18
+                        }
+                        }'>
 
-    <!-- Campus Image Slider -->
-    <div class="mu-experience-slider">
+                        <swiper-slide *ngFor="let feature of campusFeatures">
 
-      <swiper-container
-        *ngIf="showSlider"
-        class="mu-experience-swiper"
-        slides-per-view="3"
-        space-between="15"
-        speed="800"
-        loop="true"
-        autoplay-delay="2500"
-        autoplay-disable-on-interaction="false"
-        navigation="true"
-        pagination="true"
-        pagination-clickable="true"
-        breakpoints='{
-          "0": {
-            "slidesPerView": 1,
-            "spaceBetween": 12
-          },
-          "576": {
-            "slidesPerView": 2,
-            "spaceBetween": 15
-          },
-          "992": {
-            "slidesPerView": 3,
-            "spaceBetween": 18
-          }
-        }'
-      >
+                            <div class="mu-gallery-image">
+                                <img [src]="feature.image" [alt]="feature.title" loading="lazy">
+                            </div>
 
-        <swiper-slide *ngFor="let feature of campusFeatures">
+                        </swiper-slide>
 
-          <div class="mu-gallery-image">
-            <img
-              [src]="feature.image"
-              [alt]="feature.title"
-              loading="lazy"
-            >
-          </div>
+                    </swiper-container>
 
-        </swiper-slide>
+                </div>
+            </div>
+        </div>
 
-      </swiper-container>
+
+
 
     </div>
-
-  </div>
 </section>

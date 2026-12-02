@@ -5,10 +5,13 @@ import { AboutSectionComponent } from '../../components/about-section/about-sect
 import { UniversityStatisticsComponent } from '../../components/university-statistics/university-statistics.component';
 import { CoursesSectionComponent } from '../../components/courses-section/courses-section.component';
 import { CampusSectionComponent } from '../../components/campus-section/campus-section.component';
+import { TopRecruitersSectionComponent } from '../../components/top-recruiters-section/top-recruiters-section.component';
+import { NewsEventSectionComponent } from '../../components/news-event-section/news-event-section.component';
+import { FooterComponent } from '../../components/footer/footer.component';
 @Component({
   selector: 'app-home',
   imports: [SiteHeaderComponent, HeroComponent, AboutSectionComponent,UniversityStatisticsComponent, CoursesSectionComponent, 
-      CampusSectionComponent
+      CampusSectionComponent, TopRecruitersSectionComponent, NewsEventSectionComponent, FooterComponent   
   ],
   templateUrl: './home.component.html',
   styleUrl: './home.component.css'

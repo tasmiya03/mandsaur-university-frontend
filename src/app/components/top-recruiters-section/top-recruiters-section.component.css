@@ -1,0 +1,208 @@
+/* PLACEMENTS */
+
+.mu-placement {
+  background: #fff;
+  padding-bottom: 80px;
+}
+
+.mu-recruiter-panel {
+  padding: 38px;
+  background: #fff5f5;
+  border: 1px solid #f0e1e2;
+}
+
+.mu-recruiter-panel h3 {
+  /* font-family: Georgia, serif; */
+  color: var(--mu-dark-red);
+  font-size: 27px;
+  margin: 0 0 25px;
+}
+
+.mu-recruiter-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.mu-recruiter-grid div {
+  min-height: 70px;
+  display: grid;
+  place-items: center;
+  padding: 10px;
+  background: #fff;
+  border: 1px solid #eee3e4;
+  color: #54484b;
+  font-size: 12px;
+  font-weight: 800;
+  text-align: center;
+}
+
+.mu-recruiter-note {
+  margin: 20px 0 0;
+  color: #8a777b;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+:host {
+  --ink: #12233f;
+  --muted: #5b6980;
+  --accent: #941323;       /* matches the orange-red heading on meu.edu.in */
+  --accent-soft: #fdeee8;
+  --surface: #ffffff;
+  --page: #fff5f5;
+  --line: #e1e7f0;
+  display: block;
+}
+
+.recruiters {
+  background: var(--page);
+  padding: 4.5rem 0;
+  color: var(--ink);
+}
+
+/* ---------- intro column ---------- */
+.recruiters__intro {
+  position: sticky;
+  top: 1.5rem;
+}
+
+.recruiters__title {
+  font-size: 33px;
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  margin: 0 0 1rem; 
+}
+
+.recruiters__lead {
+  color: var(--muted);
+  line-height: 1.65;
+  max-width: 40ch;
+  margin: 0 0 1.75rem;
+}
+
+.recruiters__stats {
+  display: flex;
+  gap: 1.75rem;
+  margin: 0 0 2rem;
+  padding: 0 0 1.5rem;
+  border-bottom: 1px solid var(--line);
+}
+.recruiters__stat { margin: 0; }
+.recruiters__stat dd {
+  order: -1;
+  margin: 0;
+  font-size: 1.6rem;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--accent);
+}
+.recruiters__stat dt {
+  font-size: 0.8rem;
+  font-weight: 400;
+  color: var(--muted);
+  margin-top: 0.25rem;
+  max-width: 11ch;
+}
+.recruiters__stat { display: flex; flex-direction: column; }
+
+/* ---------- sector filter ---------- */
+.recruiters__filters {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.recruiters__filter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 0.65rem 0.9rem;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.95rem;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 0.15s, border-color 0.15s;
+}
+.recruiters__filter:hover { background: var(--surface); }
+.recruiters__filter.is-active {
+  background: var(--surface);
+  border-color: var(--accent);
+  font-weight: 600;
+}
+.recruiters__count {
+  min-width: 1.75rem;
+  padding: 0.1rem 0.5rem;
+  border-radius: 999px;
+  background: var(--line);
+  font-size: 0.75rem;
+  text-align: center;
+}
+.recruiters__filter.is-active .recruiters__count {
+  background: var(--accent);
+  color: #fff;
+}
+
+/* ---------- logo cards ---------- */
+.recruiters__card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 96px;
+  padding: 0px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  transition: border-color 0.15s;
+}
+.recruiters__card:hover { border-color: var(--accent); }
+
+.recruiters__card img {
+  max-width: 85px;
+  max-height: 50px;
+  object-fit: contain;
+  /* filter: grayscale(1); */
+  opacity: 0.8;
+  transition: filter 0.2s, opacity 0.2s;
+}
+.recruiters__card:hover img { filter: none; opacity: 1; }
+
+.recruiters__fallback {
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-align: center;
+  color: var(--muted);
+}
+
+/* ---------- focus + motion ---------- */
+.recruiters__filter:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+@media (max-width: 991.98px) {
+  .recruiters { padding: 3rem 0; }
+  .recruiters__intro { position: static; }
+  .recruiters__title, .recruiters__lead { max-width: none; }
+  .recruiters__filters {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+  .recruiters__filter {
+    width: auto;
+    gap: 0.6rem;
+    border-color: var(--line);
+    background: var(--surface);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+}
+
