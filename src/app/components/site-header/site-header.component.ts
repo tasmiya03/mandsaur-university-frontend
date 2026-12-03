@@ -333,15 +333,15 @@ export class SiteHeaderComponent {
           links: [
             {
               label: 'FACULTIES & DEPARTMENTS',
-              path: 'faculties',
+              path: 'department',
               children: [
                 {
                   label: 'Faculty of Engineering & Technology',
-                  path: 'faculties',
+                  path: 'department',
                   children: [
                     {
                       label: 'Department of Computer Science and Engineering',
-                      path: 'faculties'
+                      path: 'department'
                     },
                     {
                       label: 'Department of Electrical and Electronics Engineering',

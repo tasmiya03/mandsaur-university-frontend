@@ -6,6 +6,6 @@ import { DepartmentComponent } from './pages/department/department/department.co
 export const routes: Routes = [
   { path: '', component: HomeComponent, pathMatch: 'full' },
   { path: 'about', component: AboutUsComponent, pathMatch: 'full' },
-  { path: 'faculties', component: DepartmentComponent, pathMatch: 'full' },
+  { path: 'department', component: DepartmentComponent, pathMatch: 'full' },
 
 ];
