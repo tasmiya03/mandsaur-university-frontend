@@ -1,0 +1,22 @@
+<section class="py-5">
+  <div class="container">
+    <div class="row g-5 align-items-center">
+      <div class="col-lg-7">
+        <div class="eyebrow">Admission Procedure</div>
+        <h2 class="section-title">How admissions work at Mandsaur University</h2>
+        <p>Mandsaur University (MU) in Mandsaur, M.P. is a private university offering undergraduate, postgraduate and diploma programmes across Engineering, Management, Computer Applications, Ayurveda, Pharmacy, Nursing, Agriculture, Law and more.</p>
+        <p class="mb-0">The admission process is simple: apply, appear for the relevant entrance exam where applicable, receive your seat allotment, then verify documents and pay the admission fee to confirm your seat.</p>
+      </div>
+      <div class="col-lg-5">
+        <div class="row g-3">
+          <div class="col-12" *ngFor="let f of facts">
+            <div class="info-tile d-flex align-items-center gap-3">
+              <div class="stat-num" style="min-width:150px">{{ f.value }}</div>
+              <div class="small text-muted">{{ f.label }}</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

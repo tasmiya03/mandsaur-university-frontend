@@ -1,0 +1,12 @@
+<div class="adm-hero">
+  <div class="container">
+    <div class="crumb">Home / Admissions<span *ngIf="page"> /  Admission Procedure</span></div>
+    <h1>{{ title }}</h1>
+    <p>{{ subtitle }}</p>
+    <ng-container *ngIf="showApply">
+      <a class="btn btn-light fw-bold me-2" [href]="cfg.applyUrl">Apply Now</a>
+      <a class="btn btn-outline-light fw-bold" [href]="cfg.brochureUrl">Download Brochure</a>
+      <div><span class="adm-pill">Applications for {{ cfg.session }} are open</span></div>
+    </ng-container>
+  </div>
+</div>

@@ -1,0 +1,188 @@
+<form [formGroup]="form" (ngSubmit)="onSubmit()" novalidate>
+
+  <div class="alert alert-success" *ngIf="success">
+    <strong>Application received.</strong> Preview only: data is not connected to a server yet.
+  </div>
+
+  <!-- 1. Programme -->
+  <div class="form-card">
+    <div class="form-head"><span class="form-no">1</span><div><h3>Programme</h3><small>Choose what you are applying for</small></div></div>
+    <div class="form-body row g-3">
+      <div class="col-md-6">
+        <label class="form-label">Level <span class="req">*</span></label>
+        <select class="form-select" formControlName="level" (change)="onLevelChange()" [class.is-invalid]="bad('level')">
+          <option value="">Select level</option>
+          <option *ngFor="let l of levels" [value]="l">{{ l }}</option>
+        </select>
+        <div class="invalid-feedback">Select a level.</div>
+      </div>
+      <div class="col-md-6">
+        <label class="form-label">Programme <span class="req">*</span></label>
+        <select class="form-select" formControlName="programme" [class.is-invalid]="bad('programme')">
+          <option value="">{{ form.value.level ? 'Select programme' : 'Select level first' }}</option>
+          <option *ngFor="let p of filteredProgrammes" [value]="p.name">{{ p.name }}</option>
+        </select>
+        <div class="invalid-feedback">Select a programme.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. Personal -->
+  <div class="form-card">
+    <div class="form-head"><span class="form-no">2</span><div><h3>Personal Details</h3><small>As per your academic records</small></div></div>
+    <div class="form-body row g-3">
+      <div class="col-md-6">
+        <label class="form-label">First name <span class="req">*</span></label>
+        <input class="form-control" formControlName="firstName" [class.is-invalid]="bad('firstName')">
+        <div class="invalid-feedback">Enter your first name.</div>
+      </div>
+      <div class="col-md-6">
+        <label class="form-label">Last name <span class="req">*</span></label>
+        <input class="form-control" formControlName="lastName" [class.is-invalid]="bad('lastName')">
+        <div class="invalid-feedback">Enter your last name.</div>
+      </div>
+      <div class="col-md-6">
+        <label class="form-label">Father's name <span class="req">*</span></label>
+        <input class="form-control" formControlName="fatherName" [class.is-invalid]="bad('fatherName')">
+        <div class="invalid-feedback">Enter father's name.</div>
+      </div>
+      <div class="col-md-6">
+        <label class="form-label">Date of birth <span class="req">*</span></label>
+        <input type="date" class="form-control" formControlName="dob" [class.is-invalid]="bad('dob')">
+        <div class="invalid-feedback">Select your date of birth.</div>
+      </div>
+      <div class="col-md-6">
+        <label class="form-label">Gender <span class="req">*</span></label>
+        <select class="form-select" formControlName="gender" [class.is-invalid]="bad('gender')">
+          <option value="">Select</option>
+          <option *ngFor="let g of genders" [value]="g">{{ g }}</option>
+        </select>
+        <div class="invalid-feedback">Select gender.</div>
+      </div>
+      <div class="col-md-6">
+        <label class="form-label">Category <span class="req">*</span></label>
+        <select class="form-select" formControlName="category" [class.is-invalid]="bad('category')">
+          <option value="">Select</option>
+          <option *ngFor="let c of categories" [value]="c">{{ c }}</option>
+        </select>
+        <div class="invalid-feedback">Select category.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. Contact -->
+  <div class="form-card">
+    <div class="form-head"><span class="form-no">3</span><div><h3>Contact Details</h3><small>We will use these to reach you</small></div></div>
+    <div class="form-body row g-3">
+      <div class="col-md-6">
+        <label class="form-label">Email <span class="req">*</span></label>
+        <input type="email" class="form-control" formControlName="email" placeholder="name@example.com" [class.is-invalid]="bad('email')">
+        <div class="invalid-feedback">Enter a valid email address.</div>
+      </div>
+      <div class="col-md-6">
+        <label class="form-label">Mobile number <span class="req">*</span></label>
+        <input class="form-control" formControlName="mobile" maxlength="10" inputmode="numeric" placeholder="10-digit number" [class.is-invalid]="bad('mobile')">
+        <div class="invalid-feedback">Enter a valid 10-digit mobile number.</div>
+      </div>
+      <div class="col-12">
+        <label class="form-label">Address <span class="req">*</span></label>
+        <textarea class="form-control" rows="2" formControlName="address" [class.is-invalid]="bad('address')"></textarea>
+        <div class="invalid-feedback">Enter your address.</div>
+      </div>
+      <div class="col-md-4">
+        <label class="form-label">City <span class="req">*</span></label>
+        <input class="form-control" formControlName="city" [class.is-invalid]="bad('city')">
+        <div class="invalid-feedback">Enter your city.</div>
+      </div>
+      <div class="col-md-4">
+        <label class="form-label">State <span class="req">*</span></label>
+        <input class="form-control" formControlName="state" [class.is-invalid]="bad('state')">
+        <div class="invalid-feedback">Enter your state.</div>
+      </div>
+      <div class="col-md-4">
+        <label class="form-label">PIN code <span class="req">*</span></label>
+        <input class="form-control" formControlName="pincode" maxlength="6" inputmode="numeric" [class.is-invalid]="bad('pincode')">
+        <div class="invalid-feedback">Enter a 6-digit PIN code.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4. Academic -->
+  <div class="form-card">
+    <div class="form-head"><span class="form-no">4</span><div><h3>Academic Details</h3><small>Your last completed qualification</small></div></div>
+    <div class="form-body row g-3">
+      <div class="col-md-6">
+        <label class="form-label">Last qualification <span class="req">*</span></label>
+        <select class="form-select" formControlName="qualification" [class.is-invalid]="bad('qualification')">
+          <option value="">Select</option>
+          <option *ngFor="let q of qualifications" [value]="q">{{ q }}</option>
+        </select>
+        <div class="invalid-feedback">Select a qualification.</div>
+      </div>
+      <div class="col-md-6">
+        <label class="form-label">Board / University <span class="req">*</span></label>
+        <input class="form-control" formControlName="institute" [class.is-invalid]="bad('institute')">
+        <div class="invalid-feedback">Enter board or university.</div>
+      </div>
+      <div class="col-md-6">
+        <label class="form-label">Year of passing <span class="req">*</span></label>
+        <input class="form-control" formControlName="year" maxlength="4" inputmode="numeric" placeholder="e.g. 2025" [class.is-invalid]="bad('year')">
+        <div class="invalid-feedback">Enter a valid year.</div>
+      </div>
+      <div class="col-md-6">
+        <label class="form-label">Percentage / CGPA <span class="req">*</span></label>
+        <input class="form-control" formControlName="percentage" inputmode="decimal" [class.is-invalid]="bad('percentage')">
+        <div class="invalid-feedback">Enter a valid value.</div>
+      </div>
+      <div class="col-md-6">
+        <label class="form-label">Entrance exam (if any)</label>
+        <select class="form-select" formControlName="exam">
+          <option *ngFor="let x of exams" [value]="x">{{ x }}</option>
+        </select>
+      </div>
+      <div class="col-md-6">
+        <label class="form-label">Entrance exam score</label>
+        <input class="form-control" formControlName="examScore">
+      </div>
+    </div>
+  </div>
+
+  <!-- 5. Documents -->
+  <div class="form-card">
+    <div class="form-head"><span class="form-no">5</span><div><h3>Documents</h3><small>JPG, PNG or PDF</small></div></div>
+    <div class="form-body row g-3">
+      <div class="col-md-6">
+        <label class="form-label">Passport-size photo <span class="req">*</span></label>
+        <input type="file" class="form-control" accept="image/*" (change)="onFile($event, 'photo')" [class.is-invalid]="badFile('photo')">
+        <div class="invalid-feedback">Upload your photo.</div>
+      </div>
+      <div class="col-md-6">
+        <label class="form-label">ID proof <span class="req">*</span></label>
+        <input type="file" class="form-control" accept="image/*,.pdf" (change)="onFile($event, 'idProof')" [class.is-invalid]="badFile('idProof')">
+        <div class="invalid-feedback">Upload an ID proof.</div>
+      </div>
+      <div class="col-12">
+        <label class="form-label">Last mark sheet <span class="req">*</span></label>
+        <input type="file" class="form-control" accept="image/*,.pdf" (change)="onFile($event, 'marksheet')" [class.is-invalid]="badFile('marksheet')">
+        <div class="invalid-feedback">Upload your mark sheet.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Declaration + submit -->
+  <div class="form-card">
+    <div class="form-body">
+      <div class="form-check mb-3">
+        <input type="checkbox" class="form-check-input" id="decl" formControlName="declaration" [class.is-invalid]="bad('declaration')">
+        <label class="form-check-label small" for="decl">
+          I declare that the information given above is true and correct. I understand that wrong information may lead to cancellation of my application.
+        </label>
+        <div class="invalid-feedback">Please accept the declaration.</div>
+      </div>
+      <button type="submit" class="btn btn-danger fw-bold px-4">Submit Application</button>
+      <button type="button" class="btn btn-outline-secondary ms-2" (click)="onReset()">Reset</button>
+      <div class="small text-muted mt-3">Application fee {{ cfg.applicationFee }}. Payment mode to be confirmed.</div>
+    </div>
+  </div>
+
+</form>

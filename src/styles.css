@@ -1,4 +1,5 @@
  @import 'app/pages/department/shared/department.css';
+ @import 'app/pages/admission/shared/admission.css';
 :root {
     --ivy: #9e2830;
     --ivy-dark: #8e0e12;

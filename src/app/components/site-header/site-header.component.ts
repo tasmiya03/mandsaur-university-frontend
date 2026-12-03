@@ -445,8 +445,8 @@ export class SiteHeaderComponent {
         {
           heading: 'ADMISSIONS',
           links: [
-            { label: 'Admission Procedure', path: '/admissions/procedure' },
-            { label: 'Application Form', path: '/admissions/application-form' },
+            { label: 'Admission Procedure', path: 'admission/admission-procedure' },
+            { label: 'Application Form', path: 'admission/application-form' },
             { label: 'Eligibility & Entrance Exams', path: '/admissions/eligibility' },
             { label: 'Scholarships & Financial Aid', path: '/admissions/scholarships' },
             { label: 'Fees', path: '/admissions/fees' },
@@ -459,7 +459,7 @@ export class SiteHeaderComponent {
     },
 
     {
-      label: 'Life at MUJ',
+      label: 'Life at MU',
       columns: [
         {
           heading: 'CAMPUS LIFE',

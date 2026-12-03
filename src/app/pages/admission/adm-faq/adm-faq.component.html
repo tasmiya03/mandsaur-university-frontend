@@ -1,0 +1,24 @@
+<section class="py-5" id="faq">
+  <div class="container" style="max-width:860px">
+    <div class="eyebrow">Admission Questions</div>
+    <h2 class="section-title mb-4">Frequently asked questions</h2>
+
+    <div class="faq-item" *ngFor="let f of faqs; let i = index" [class.open]="open === i">
+      <button type="button" class="faq-q" (click)="toggle(i)" [attr.aria-expanded]="open === i">
+        <span>{{ f.q }}</span>
+        <span class="faq-icon">{{ open === i ? '−' : '+' }}</span>
+      </button>
+      <div class="faq-a" *ngIf="open === i"><p class="mb-0">{{ f.a }}</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="adm-cta">
+  <div class="container">
+    <h2>Ready to join MU?</h2>
+    <p>Apply now, enquire today or visit our campus. Our admission team will guide you at every step.</p>
+    <a class="btn btn-light fw-bold me-2 mb-2">Apply Now</a>
+    <a class="btn btn-outline-light fw-bold me-2 mb-2" >Enquire Today</a>
+    <a class="btn btn-outline-light fw-bold mb-2" >Visit Campus</a>
+  </div>
+</section>
