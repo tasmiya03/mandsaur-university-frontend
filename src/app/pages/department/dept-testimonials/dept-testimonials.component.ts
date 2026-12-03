@@ -22,27 +22,27 @@ export class DeptTestimonialsComponent {
   testimonials: Testimonial[] = [
     {
       quote: 'Student testimonial to be supplied by the department.',
-      name: 'Student Name',
+      name: 'Sneha Solanki',
       course: 'BCA · 2024'
     },
     {
       quote: 'Student testimonial to be supplied by the department.',
-      name: 'Student Name',
+      name: 'Jayant Jat',
       course: 'MCA · 2023'
     },
     {
       quote: 'Student testimonial to be supplied by the department.',
-      name: 'Student Name',
+      name: 'Sneha Solanki',
       course: 'BCA · 2022'
     },
     {
       quote: 'Student testimonial to be supplied by the department.',
-      name: 'Student Name',
+      name: 'Soumya Dungarwal',
       course: 'MBA · 2024'
     },
     {
       quote: 'Student testimonial to be supplied by the department.',
-      name: 'Student Name',
+      name: 'Vishakha Parmar',
       course: 'B.Tech · 2023'
     }
   ];
