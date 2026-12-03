@@ -1,0 +1,16 @@
+<section id="career" class="py-5">
+  <div class="container">
+    <div class="eyebrow">05 · Career Pathways / Scope</div>
+    <h2 class="section-title">Where this department can take you</h2>
+    <p class="text-muted mb-4">Graduates build careers across IT firms, government agencies and startups.</p>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4" *ngFor="let c of careers; let i = index">
+        <div class="card h-100 p-4">
+          <div class="stat-num">{{ pad(i) }}</div>
+          <h3 class="h5">{{ c.title }}</h3>
+          <p class="small text-muted mb-0">{{ c.text }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

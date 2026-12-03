@@ -139,8 +139,8 @@
 
   .hero-swiper::part(button-prev),
   .hero-swiper::part(button-next) {
-    width: 34px;
-    height: 34px;
+    width: 15px;
+    height: 15px;
     padding: 9px;
   }
 }

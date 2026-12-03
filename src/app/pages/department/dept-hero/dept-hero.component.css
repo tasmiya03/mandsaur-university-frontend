@@ -1,0 +1,8 @@
+.dept-hero { background: linear-gradient(120deg, #8c1020, #c8606c); padding: 56px 0 64px; }
+.btn { cursor: pointer; }
+a.btn.btn-light.fw-bold.me-2 {
+    font-weight: 400;
+    font-size: 15px;
+    padding: 10px 18px;
+    color: #901725;
+}

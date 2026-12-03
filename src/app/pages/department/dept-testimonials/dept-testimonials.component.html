@@ -1,0 +1,76 @@
+<section class="testimonials-section" id="stories">
+  <div class="container">
+
+    <!-- Heading -->
+    <div class="testimonial-heading">
+
+      <div>
+        <span class="testimonial-eyebrow">
+          08 · STUDENT TESTIMONIALS
+        </span>
+
+        <h2>Hear from our students</h2>
+      </div>
+
+      <div class="testimonial-controls">
+
+        <div class="testimonial-count">
+          <strong>{{ pad(current) }}</strong>
+          <span>/ {{ pad(testimonials.length) }}</span>
+        </div>
+
+        <button
+          type="button"
+          class="testimonial-arrow"
+          aria-label="Previous testimonials"
+          (click)="prev()">
+          <i class="bi bi-arrow-left"></i>
+        </button>
+
+        <button
+          type="button"
+          class="testimonial-arrow"
+          aria-label="Next testimonials"
+          (click)="next()">
+          <i class="bi bi-arrow-right"></i>
+        </button>
+
+      </div>
+    </div>
+
+    <!-- Testimonial Cards -->
+    <div class="testimonial-grid">
+
+      <div
+        class="testimonial-card"
+        *ngFor="let item of visibleTestimonials; let i = index">
+
+        <div class="quote-icon">
+          “
+        </div>
+
+        <p class="testimonial-quote">
+          {{ item.quote }}
+        </p>
+
+        <div class="testimonial-divider"></div>
+
+        <div class="student-info">
+
+          <div class="student-avatar">
+            {{ initials(item.name) }}
+          </div>
+
+          <div class="student-details">
+            <h4>{{ item.name }}</h4>
+            <span>{{ item.course }}</span>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>

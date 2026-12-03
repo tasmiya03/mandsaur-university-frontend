@@ -1,0 +1,63 @@
+<section id="about" class="py-5">
+  <div class="container">
+    <div class="row g-5 align-items-start">
+      <div class="col-lg-7">
+        <div class="eyebrow">01 · About the Faculty</div>
+        <h2 class="section-title">A progressive, industry-aligned department</h2>
+        <p>The Department of Computer Science and Applications delivers high-quality education, practical skills and research opportunities. Programmes include BCA, BCA (Cloud Computing), BCA (Cyber Security &amp; System Administration), MCA and Ph.D., covering AI, data analytics, cloud infrastructure, network security and emerging digital technologies.</p>
+        <p>The curriculum is updated regularly and delivered through theory, lab work, live projects and internships by a blend of seasoned academicians and industry experts.</p>
+        <div class="row g-3 mt-2">
+          <div class="col-sm-4" *ngFor="let s of stats">
+            <div class="card h-100 text-center p-3"><div class="stat-num">{{ s.value }}</div><div class="small text-muted">{{ s.label }}</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-5">
+        <div class="img-ph tall"> 
+            <img src="assets/img/dep3.jpeg" alt="">
+        </div>
+        <div class="row g-2 mt-1">
+          <div class="col-4" *ngFor="let g of gallery"><div class="img-ph short">
+             <img src="assets/img/dep.jpg" alt="">
+          </div></div>
+        </div>
+      </div>
+    </div>
+
+  <div class="card hod-card mt-5 p-4 p-lg-5">
+  <div class="row g-4 g-lg-5">
+
+    <!-- Left: photo + identity -->
+    <div class="col-md-4 col-lg-3">
+      <img *ngIf="hod.photo" [src]="hod.photo" [alt]="hod.name" class="hod-photo">
+      <div *ngIf="!hod.photo" class="hod-photo hod-photo-ph">{{ hod.initials }}</div>
+
+      <div class="mt-3">
+        <strong class="d-block">{{ hod.name }}</strong>
+        <div class="small text-muted mb-2">{{ hod.role }}</div>
+        <a class="small d-block text-decoration-none hod-link" [href]="'mailto:' + hod.email">✉ {{ hod.email }}</a>
+        <a class="small d-block text-decoration-none hod-link" [href]="'tel:' + hod.mobile">☎ {{ hod.mobile }}</a>
+      </div>
+    </div>
+
+    <!-- Right: message -->
+    <div class="col-md-8 col-lg-9">
+      <div class="eyebrow">HOD's Message</div>
+
+      <blockquote class="hod-quote">“{{ hod.highlight }}”</blockquote>
+
+      <div class="hod-message" [class.collapsed]="!hodExpanded" id="hodMessage">
+        <p *ngFor="let p of hod.paragraphs">{{ p }}</p>
+      </div>
+
+      <button type="button" class="btn btn-sm btn-outline-danger fw-bold mt-2"
+              (click)="hodExpanded = !hodExpanded"
+              [attr.aria-expanded]="hodExpanded" aria-controls="hodMessage">
+        {{ hodExpanded ? 'Read less ↑' : 'Read full message ↓' }}
+      </button>
+    </div>
+
+  </div>
+</div>
+  </div>
+</section>

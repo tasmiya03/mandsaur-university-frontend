@@ -1,0 +1,5 @@
+<nav class="sub-nav bg-white border-bottom">
+  <div class="container d-flex overflow-auto">
+    <a *ngFor="let l of links" class="nav-link text-nowrap fw-semibold" role="button" (click)="go(l.id)">{{ l.label }}</a>
+  </div>
+</nav>

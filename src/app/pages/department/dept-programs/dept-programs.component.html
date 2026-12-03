@@ -1,0 +1,18 @@
+<section id="programs" class="py-5 bg-soft">
+  <div class="container">
+    <div class="eyebrow">02 · Programmes Offered (UG / PG / PhD)</div>
+    <h2 class="section-title">Find the programme that matches your ambition</h2>
+    <p class="text-muted mb-4">Admission through the university portal. Constituent College of Mandsaur University · Semester system.</p>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4" *ngFor="let p of programs">
+        <div class="card h-100 p-4">
+          <span class="badge-level align-self-start">{{ p.level }}</span>
+          <h3 class="h5 mt-3">{{ p.name }}</h3>
+          <p class="small text-muted mb-1">{{ p.info }}</p>
+          <p class="small text-muted">Eligibility: {{ p.elig }}</p>
+          <a class="more-link mt-auto" role="button" (click)="go('admission')">Enquire →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

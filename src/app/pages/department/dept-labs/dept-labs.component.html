@@ -1,0 +1,17 @@
+<section id="labs" class="py-5">
+  <div class="container">
+    <div class="eyebrow">03 · Infrastructure &amp; Labs</div>
+    <h2 class="section-title">Modern labs for active learning</h2>
+    <p class="text-muted mb-4">Fifteen computer laboratories designed to give students vital practical training and room to experiment.</p>
+    <div class="row g-4">
+      <div class="col-md-4" *ngFor="let l of labs">
+        <div class="card p-3">
+          <img *ngIf="l.img" [src]="l.img" [alt]="l.name" class="img-fluid rounded">
+          <div *ngIf="!l.img" class="img-ph medium">Lab photo</div>
+          <h3 class="h5 mt-3">{{ l.name }}</h3>
+          <p class="small text-muted mb-0">{{ l.text }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

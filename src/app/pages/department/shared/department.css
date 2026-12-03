@@ -1,0 +1,37 @@
+:root {
+  --mu-brand: #8c1020;
+  --mu-accent: #c8102e;
+  --mu-soft: #fff3f3;
+  --mu-chip: #fde6e8;
+  --mu-line: #eadcdc;
+}
+.bg-soft { background: var(--mu-soft); }
+.eyebrow { color: var(--mu-accent); font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+.section-title { color: var(--mu-brand); 
+  font-family:    /* Georgia, 'Times New Roman',  */ sans-serif; font-weight: 700; font-size: clamp(26px, 4vw, 35px); margin: .2em 0 .5em; }
+.card { border: 1px solid var(--mu-line); border-radius: 8px; }
+.stat-num { font: 700 30px Georgia, serif; color: var(--mu-brand); }
+.badge-level { background: var(--mu-chip); color: var(--mu-brand); font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 3px 10px; border-radius: 99px; }
+.more-link { color: var(--mu-accent); font-weight: 700; font-size: 14px; cursor: pointer; text-decoration: none; }
+
+.img-ph {
+  display: flex; align-items: center; justify-content: center; text-align: center;
+  border: 1px dashed var(--mu-accent); border-radius: 8px; color: var(--mu-brand);
+  font-size: 12px; font-weight: 600; padding: 10px;
+  background: repeating-linear-gradient(45deg, var(--mu-chip), var(--mu-chip) 12px, var(--mu-soft) 12px, var(--mu-soft) 24px);
+}
+.img-ph.tall { min-height: 260px; }
+.img-ph.medium { min-height: 160px; }
+.img-ph.short { min-height: 80px; }
+
+.avatar {
+  width: 80px; height: 80px; border-radius: 50%; object-fit: cover;
+  background: var(--mu-chip); color: var(--mu-brand);
+  display: flex; align-items: center; justify-content: center; font: 700 24px Georgia, serif;
+}
+.avatar.sm { width: 52px; height: 52px; font-size: 17px; flex-shrink: 0; }
+
+.logo-box { min-height: 72px; }
+/* .recruiters {
+    background: #f5f4f438 !important;
+}  */

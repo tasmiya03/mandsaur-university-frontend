@@ -1,0 +1,17 @@
+<section id="alumni" class="py-5  ">
+  <div class="container">
+    <div class="eyebrow">07 · Alumni</div>
+    <h2 class="section-title">Proud alumni across the industry</h2>
+    <p class="text-muted mb-4">Many alumni hold positions in top IT firms, government agencies and startups.</p>
+    <div class="row g-4">
+      <div class="col-md-4" *ngFor="let a of alumni">
+        <div class="card h-100 p-3">
+          <img *ngIf="a.photo" [src]="a.photo" [alt]="a.name" class="img-fluid rounded">
+          <div *ngIf="!a.photo" class="img-ph medium">Alumni photo</div>
+          <h3 class="h5 mt-3 mb-1">{{ a.name }}</h3>
+          <p class="small text-muted mb-0">{{ a.role }} · {{ a.batch }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

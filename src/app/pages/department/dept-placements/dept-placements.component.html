@@ -1,0 +1,20 @@
+<section id="placements" class="py-5">
+  <div class="container">
+    <div class="eyebrow">07 · Placement Info / Recruiter Logos</div>
+    <h2 class="section-title">Our recruiters</h2>
+    <p class="text-muted mb-4">Industry partnerships give students exposure to current tools, platforms and workplace practices.</p>
+    <div class="row g-3 mb-4">
+      <div class="col-sm-4" *ngFor="let s of stats">
+        <div class="card text-center p-3"><div class="stat-num">{{ s.value }}</div><div class="small text-muted">{{ s.label }}</div></div>
+      </div>
+    </div>
+    <div class="row g-3">
+      <div class="col-6 col-md-4 col-lg-2" *ngFor="let r of recruiters">
+        <div class="card logo-box d-flex align-items-center justify-content-center p-2">
+          <img *ngIf="r.logo" [src]="r.logo" [alt]="r.name" class="img-fluid">
+          <span *ngIf="!r.logo" class="small text-muted">Recruiter logo</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

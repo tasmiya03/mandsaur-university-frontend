@@ -1,0 +1,17 @@
+<section id="faculty" class="py-5 bg-soft">
+  <div class="container">
+    <div class="eyebrow">04 · Faculty Highlights</div>
+    <h2 class="section-title">Learn from experienced mentors</h2>
+    <p class="text-muted mb-4">Seasoned academicians and industry experts guiding projects, innovation challenges and professional growth.</p>
+    <div class="row g-4">
+      <div class="col-6 col-md-4 col-lg-3" *ngFor="let f of faculty">
+        <div class="card h-100 text-center p-3">
+          <img *ngIf="f.photo" [src]="f.photo" [alt]="f.name" class="avatar mx-auto mb-3">
+          <div *ngIf="!f.photo" class="avatar mx-auto mb-3">{{ initials(f.name) }}</div>
+          <h3 class="h6 mb-1">{{ f.name }}</h3>
+          <div class="small text-muted">{{ f.role }}</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

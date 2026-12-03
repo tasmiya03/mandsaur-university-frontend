@@ -1,0 +1,46 @@
+.img-ph img{
+    width: 100%;
+    height: 100%;
+    border-radius: 8px;
+}
+.img-ph{
+    padding: 0px;
+}
+.img-ph.tall {
+    height: 250px;
+}
+.hod-card { border-left: 4px solid var(--mu-accent); }
+
+/* Photo: rectangular, maroon border (current site jaisa) */
+.hod-photo {
+  width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block;
+  border: 3px solid var(--mu-brand); border-radius: 4px;
+}
+.hod-photo-ph {
+  display: flex; align-items: center; justify-content: center;
+  background: var(--mu-chip); color: var(--mu-brand);
+  font: 700 54px Georgia, serif;
+}
+.hod-link { color: var(--mu-brand); word-break: break-all; }
+.hod-link:hover { color: var(--mu-accent); }
+
+/* Pull quote */
+.hod-quote {
+  margin: .5rem 0 1.25rem; padding-left: 1rem;
+  border-left: 3px solid var(--mu-accent);
+  font: italic 600 clamp(18px, 2.4vw, 24px)/1.4 Georgia, serif;
+  color: var(--mu-brand);
+}
+
+/* Collapsible message */
+.hod-message { text-align: justify; line-height: 1.7; position: relative; }
+.hod-message.collapsed { max-height: 9.5rem; overflow: hidden; }
+.hod-message.collapsed::after {
+  content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 4rem;
+  background: linear-gradient(to bottom, rgba(255,255,255,0), #fff);
+}
+
+@media (max-width: 767px) {
+  .hod-photo { max-width: 240px; margin: 0 auto; }
+  .hod-message { text-align: left; }
+}

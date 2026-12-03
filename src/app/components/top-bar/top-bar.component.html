@@ -1,27 +1,27 @@
 <div class="topbar">
-    <div class="container header-width d-flex align-items-center justify-content-between">
+  <div class="container header-width topbar-inner">
 
-        <!-- LEFT: Latest Updates marquee -->
-     <div class="latest-updates d-flex align-items-center">
-        <span class="lu-label">LATEST UPDATES :</span>
-        <div class="lu-marquee">
-            @for (n of [currentNews]; track n.title) {
-            <a class="lu-text" [routerLink]="['/routePath']">{{ n.title }}</a>
-            }
-        </div>
-        </div>
-
-        <!-- RIGHT: existing links -->
-        <div class="top-contact">
-            <ul class="nav-item mb-0 ps-0">
-                <li class="nav-link"><a [routerLink]="['/routePath']">University Notifications</a></li>
-                <li class="nav-link"><a [routerLink]="['/routePath']">Login Hub</a></li>
-                <li class="nav-link"><a [routerLink]="['/routePath']">Enquire</a></li>
-                <li class="nav-link"><a [routerLink]="['/routePath']">Download Brochure</a></li>
-                <li class="nav-link"><a [routerLink]="['/routePath']">Career</a></li>
-                <li class="nav-link"><a [routerLink]="['/routePath']">Alumni Connect</a></li>
-            </ul>
-        </div>
-
+    <!-- LEFT: Latest Updates marquee -->
+    <div class="latest-updates">
+      <span class="lu-label">LATEST UPDATES :</span>
+      <div class="lu-marquee">
+        @for (n of [currentNews]; track n.title) {
+          <a class="lu-text" [routerLink]="['/routePath']">{{ n.title }}</a>
+        }
+      </div>
     </div>
+
+    <!-- RIGHT: links -->
+    <nav class="top-contact" aria-label="Top links">
+      <ul class="top-links">
+        <li class="top-link"><a [routerLink]="['/routePath']">University Notifications</a></li>
+        <li class="top-link"><a [routerLink]="['/routePath']">Login Hub</a></li>
+        <li class="top-link"><a [routerLink]="['/routePath']">Enquire</a></li>
+        <li class="top-link"><a [routerLink]="['/routePath']">Download Brochure</a></li>
+        <li class="top-link"><a [routerLink]="['/routePath']">Career</a></li>
+        <li class="top-link"><a [routerLink]="['/routePath']">Alumni Connect</a></li>
+      </ul>
+    </nav>
+
+  </div>
 </div>

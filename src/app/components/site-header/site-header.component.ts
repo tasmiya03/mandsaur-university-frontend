@@ -333,15 +333,15 @@ export class SiteHeaderComponent {
           links: [
             {
               label: 'FACULTIES & DEPARTMENTS',
-              path: '/academics/engineering-technology',
+              path: 'faculties',
               children: [
                 {
                   label: 'Faculty of Engineering & Technology',
-                  path: '/academics/computer-science',
+                  path: 'faculties',
                   children: [
                     {
                       label: 'Department of Computer Science and Engineering',
-                      path: '/academics/computer-science'
+                      path: 'faculties'
                     },
                     {
                       label: 'Department of Electrical and Electronics Engineering',
@@ -531,7 +531,6 @@ export class SiteHeaderComponent {
             },
             { label: 'Ph.D. Programs', path: '/research/phd-programs' },
             { label: 'Research Facilities', path: '/research/facilities' },
-
           ]
         }
       ]
