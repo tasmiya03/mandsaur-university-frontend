@@ -8,11 +8,12 @@ import { CampusSectionComponent } from '../../components/campus-section/campus-s
 import { TopRecruitersSectionComponent } from '../../components/top-recruiters-section/top-recruiters-section.component';
 import { NewsEventSectionComponent } from '../../components/news-event-section/news-event-section.component';
 import { NewsletterSectionComponent } from '../../components/newsletter-section/newsletter-section.component';
+import { FinalCtaComponent } from '../../components/final-cta/final-cta.component';
 // import { FooterComponent } from '../../components/footer/footer.component';
 @Component({
   selector: 'app-home',
   imports: [  HeroComponent, AboutSectionComponent,UniversityStatisticsComponent, CoursesSectionComponent, 
-      CampusSectionComponent, TopRecruitersSectionComponent, NewsEventSectionComponent,NewsletterSectionComponent   
+      CampusSectionComponent, TopRecruitersSectionComponent, NewsEventSectionComponent,NewsletterSectionComponent, FinalCtaComponent
   ],
   templateUrl: './home.component.html',
   styleUrl: './home.component.css'

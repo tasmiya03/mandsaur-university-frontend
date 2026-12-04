@@ -10,6 +10,7 @@ import {
 import { CommonModule } from '@angular/common';
 import { RouterLink } from '@angular/router';
 import { NewsEventSectionComponent } from '../../components/news-event-section/news-event-section.component';
+import { NewsletterSectionComponent } from '../../components/newsletter-section/newsletter-section.component';
 
 interface CampusEvent {
   title: string;
@@ -32,7 +33,7 @@ interface EventVideo {
   imports: [
     CommonModule,
     RouterLink,
-    NewsEventSectionComponent
+    NewsEventSectionComponent,NewsletterSectionComponent
   ],
   schemas: [CUSTOM_ELEMENTS_SCHEMA],
   templateUrl: './life-at-mu.component.html',

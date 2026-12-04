@@ -11,7 +11,7 @@
 }
 
 .section-space {
-  padding: 90px 0;
+  padding: 60px 0;
 }
 
 .section-label {
@@ -46,6 +46,7 @@ p {
   color: var(--mu-muted);
   font-size: 14px;
   line-height: 1.9;
+  margin: 0px;
 }
 
 .btn-mu {
@@ -113,7 +114,7 @@ p {
 
 .hero-content {
   max-width: 720px;
-  padding: 80px 0 100px;
+  padding: 60px 0 60px;
 }
 
 .breadcrumb-text {
@@ -259,7 +260,8 @@ p {
 }
 
 .section-heading > div {
-  max-width: 650px;
+  /* max-width: 650px; */
+  /* text-align: center; */
 }
 
 .event-feature-grid {
@@ -752,9 +754,13 @@ p {
 }
 
 .celebrations-heading {
-  max-width: 760px;
+  /* max-width: 7px; */
+  justify-content: center;
 }
-
+.celebrations-heading  p{
+    margin: auto;
+    max-width: 600px;
+}
 .celebration-list {
   display: flex;
   flex-direction: column;
@@ -784,7 +790,7 @@ p {
 }
 
 .celebration-media {
-  min-height: 330px;
+  min-height: 330x;
   position: relative;
   overflow: hidden;
   background: #211c1e;
@@ -871,9 +877,7 @@ p {
 
 /* EXPLORE CAMPUS LIFE SLIDER */
 
-.campus-events-section {
-  /* background: #fff3f5; */
-}
+ 
 
 .campus-slider-controls {
   display: flex;

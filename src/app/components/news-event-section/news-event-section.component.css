@@ -295,40 +295,6 @@
 }
 
 
-.mu-final-cta {
-    padding: 120px 0;
-    color: #fff;
-    background-image: url(https://ivy-school.thimpress.com/academic-university/wp-content/uploads/sites/32/2026/08/bg11.webp);
-    background-size: cover;
-    background-position: center;
-
-
-}
-
-.mu-final-cta-inner {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 30px;
-}
-
-.mu-final-cta h2 {
-  color: #fff;
-  /* font-family: Georgia, serif; */
-  font-size: clamp(35px, 4vw, 48px);
-  margin: 0 0 10px;
-  font-style: normal;
-}
-
-.mu-final-cta h2 em {
-  color: #f6d89d;
-}
-
-.mu-final-cta p {
-  margin: 0;
-  color: rgba(255,255,255,.82);
-  font-size: 13px;
-}
 .mu-btn-light {
     color: #af4f5c;
     background: #fff;
