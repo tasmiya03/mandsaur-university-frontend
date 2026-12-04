@@ -89,15 +89,19 @@ p {
 
 /* HERO */
 
-.life-hero {
-  position: relative;
-  min-height: 540px;
-  display: flex;
-  align-items: center;
-  overflow: hidden;
-  background:
-    linear-gradient(100deg, #74243a 0%, #a84f68 55%, #c27e8e 100%);
-  color: white;
+.life-hero[_ngcontent-ng-c343599433] {
+    position: relative;
+    min-height: 540px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    background: linear-gradient(
+      90deg,
+      #5b081b61,
+      #7d0f273a,
+      #6e0f2438),
+    url(https://meu.edu.in/wp-content/uploads/2025/02/IMG_30381-scaled.jpg) center / cover no-repeat;
+    color: white;
 }
 
 .hero-overlay {
@@ -590,10 +594,10 @@ p {
 }
 
 .cta-content h2 {
-  font-size: clamp(40px, 6vw, 65px);
+  font-size: 50px;
   font-weight: 750;
   line-height: 1.1;
-  margin: 22px 0 35px;
+  margin: 15px 0 35px;
 }
 
 .cta-content h2 strong {
