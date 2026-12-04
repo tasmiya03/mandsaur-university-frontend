@@ -1,0 +1,653 @@
+:host {
+  display: block;
+  --mu-red: #941329;
+  --mu-dark: #720d20;
+  --mu-pink: #c87986;
+  --mu-light: #fff4f5;
+  --mu-text: #252525;
+  --mu-muted: #777;
+}
+
+.section-space {
+  padding: 50px 0;
+}
+
+/* ================= HERO ================= */
+
+.placement-hero {
+  min-height: 480px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  color: #fff;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(91, 8, 27, .88),
+      rgba(125, 15, 39, .66),
+      rgba(110, 15, 36, .25)
+    ),
+    url('https://meu.edu.in/wp-content/uploads/2026/06/Placement-Banner-2-2.jpeg')
+    center / cover no-repeat;
+}
+
+.placement-hero-inner {
+  max-width: 760px;
+  padding: 75px 0 90px;
+}
+
+.placement-breadcrumb {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 32px;
+  color: rgba(255,255,255,.75);
+  font-size: 10px;
+  letter-spacing: .7px;
+}
+
+.placement-breadcrumb a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.placement-kicker,
+.cta-label {
+  display: inline-block;
+  margin-bottom: 17px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2.5px;
+}
+
+.placement-hero h1 {
+  color: #fff;
+  font-size: clamp(40px, 5.5vw, 66px);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -2px;
+  margin: 0 0 18px;
+}
+
+.placement-hero h1 span {
+  display: block;
+  color: #ffdce2;
+}
+
+.placement-hero-inner > p {
+  color: rgba(255,255,255,.88);
+  font-size: 16px;
+  margin-bottom: 28px;
+}
+
+.btn-mu-light {
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+  padding: 14px 22px;
+  border: 0;
+  border-radius: 3px;
+  background: #fff;
+  color: var(--mu-red);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .4px;
+  transition: .3s ease;
+}
+
+.btn-mu-light:hover {
+  background: var(--mu-red);
+  color: #fff;
+  transform: translateY(-3px);
+}
+
+.hero-bottom {
+  position: absolute;
+  right: 12px;
+  bottom: 22px;
+  left: 12px;
+  display: flex;
+  justify-content: space-between;
+  color: rgba(255,255,255,.8);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+
+/* ================= SECTION HEADING ================= */
+
+.section-heading {
+  max-width: 760px;
+  margin-bottom: 38px;
+}
+
+.section-label {
+  display: inline-block;
+  margin-bottom: 13px;
+  color: var(--mu-red);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2.3px;
+}
+
+.section-heading h2 {
+  color: var(--mu-dark);
+  font-size: clamp(29px, 3.4vw, 43px);
+  font-weight: 800;
+  line-height: 1.18;
+  letter-spacing: -1.2px;
+  margin: 0 0 15px;
+}
+
+.section-heading h2 span {
+  display: block;
+  color: #bd344d;
+}
+
+.section-heading p {
+  max-width: 650px;
+  color: var(--mu-muted);
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+
+/* ================= INTRO ================= */
+
+.placement-intro {
+  padding-bottom: 0px;
+  background: #fff;
+}
+
+
+/* ================= PACKAGE HIGHLIGHTS ================= */
+
+.package-section {
+  padding: 0 0 85px;
+  background: #fff;
+}
+
+.package-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.package-card {
+  min-height: 265px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  padding: 35px;
+  background: #fff4f5;
+  border: 1px solid #f0dfe2;
+  border-left: 5px solid var(--mu-red);
+}
+
+.package-card-dark {
+  color: #fff;
+  background: linear-gradient(120deg, #791024, #b84b60);
+  border: 0;
+}
+
+.package-card-content {
+  position: relative;
+  z-index: 2;
+}
+
+.package-index {
+  display: block;
+  margin-bottom: 22px;
+  color: #c18a94;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.package-label {
+  display: block;
+  max-width: 350px;
+  color: var(--mu-red);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.package-card-dark .package-label {
+  color: #ffe0e5;
+}
+
+.package-card h3 {
+  color: var(--mu-dark);
+  font-size: clamp(38px, 4vw, 54px);
+  font-weight: 800;
+  margin: 13px 0 8px;
+}
+
+.package-card-dark h3 {
+  color: #fff;
+}
+
+.package-card p {
+  color: #806a6e;
+  font-size: 12px;
+  margin: 0;
+}
+
+.package-card-dark p {
+  color: rgba(255,255,255,.78);
+}
+
+.package-decoration {
+  position: absolute;
+  right: 25px;
+  bottom: -20px;
+  color: rgba(148,19,41,.07);
+  font-size: 135px;
+}
+
+.package-card-dark .package-decoration {
+  color: rgba(255,255,255,.10);
+}
+
+.package-note {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 17px 0 0;
+  color: #92777c;
+  font-size: 11px;
+}
+
+
+/* ================= TESTIMONIALS ================= */
+
+.placement-testimonials {
+  background: #fff4f5;
+}
+
+.testimonial-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 25px;
+  margin-bottom: 35px;
+}
+
+.testimonial-controls {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  flex-shrink: 0;
+}
+
+.testimonial-count {
+  margin-right: 8px;
+  color: var(--mu-red);
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.testimonial-count small {
+  color: #9b8589;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.story-arrow {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--mu-red);
+  border-radius: 3px;
+  background: transparent;
+  color: var(--mu-red);
+  font-size: 17px;
+  transition: .3s ease;
+}
+
+.story-arrow:hover {
+  color: #fff;
+  background: var(--mu-red);
+}
+
+.student-story-card {
+  height: 100%;
+  min-height: 360px;
+  display: flex;
+  flex-direction: column;
+  padding: 25px;
+  background: #fff;
+  border: 1px solid #f0e4e6;
+  border-top: 4px solid var(--mu-red);
+  transition: .3s ease;
+  animation: storyFade .35s ease;
+}
+
+.student-story-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 32px rgba(90,15,35,.08);
+}
+
+.story-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.story-quote-icon {
+  color: #d18b98;
+  font-size: 31px;
+}
+
+.story-tag {
+  color: #a68c91;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+}
+
+.story-quote {
+  flex: 1;
+  color: #666;
+  font-size: 13px;
+  line-height: 1.85;
+  margin: 0 0 22px;
+}
+
+.story-card-bottom {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-top: 17px;
+  border-top: 1px solid #eee5e7;
+}
+
+.student-avatar {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #f8e7ea;
+  color: var(--mu-red);
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.student-detail h4 {
+  color: #222;
+  font-size: 13px;
+  font-weight: 800;
+  margin: 0 0 5px;
+}
+
+.student-detail span {
+  color: #888;
+  font-size: 10px;
+}
+
+.student-placement {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+  padding-top: 14px;
+  margin-top: 14px;
+  border-top: 1px dashed #eadfe1;
+}
+
+.student-placement span {
+  color: #999;
+  font-size: 10px;
+}
+
+.student-placement strong {
+  max-width: 65%;
+  color: var(--mu-red);
+  font-size: 11px;
+  text-align: right;
+}
+
+.testimonial-swiper {
+  display: block;
+  width: 100%;
+  overflow: hidden;
+  padding: 5px 2px 20px;
+}
+
+.testimonial-swiper swiper-slide {
+  height: auto;
+  display: flex;
+}
+
+.testimonial-swiper .student-story-card {
+  width: 100%;
+  min-height: 360px;
+}
+
+.testimonial-controls {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.story-arrow {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--mu-red);
+  border-radius: 3px;
+  background: transparent;
+  color: var(--mu-red);
+  transition: .3s ease;
+}
+
+.story-arrow:hover {
+  background: var(--mu-red);
+  color: #fff;
+}
+/* ================= RECRUITERS ================= */
+
+.recruiter-section {
+  background: #fff;
+}
+
+.recruiter-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.recruiter-card {
+  min-height: 110px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: #fff;
+  border: 1px solid #eee5e7;
+  transition: .3s ease;
+}
+
+.recruiter-card:hover {
+  border-color: #d6a4ad;
+  box-shadow: 0 10px 25px rgba(90,15,35,.06);
+  transform: translateY(-4px);
+}
+
+.recruiter-card img {
+  display: block;
+  max-width: 100%;
+  max-height: 55px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+
+/* ================= CTA ================= */
+
+.placement-cta {
+  position: relative;
+  overflow: hidden;
+  padding: 85px 0;
+  color: #fff;
+  background:
+    linear-gradient(
+      100deg,
+      rgba(105, 9, 30, .96),
+      rgba(188, 65, 86, .88)
+    ),
+    url('https://meu.edu.in/wp-content/uploads/2026/06/Placement-Banner-2-2.jpeg')
+    center / cover no-repeat;
+}
+
+.placement-cta-content {
+  position: relative;
+  z-index: 2;
+}
+
+.placement-cta .cta-label {
+  color: #ffdce2;
+}
+
+.placement-cta h2 {
+  color: #fff;
+  font-size: clamp(35px, 4.5vw, 54px);
+  font-weight: 800;
+  line-height: 1.17;
+  letter-spacing: -1.5px;
+  margin: 0 0 28px;
+}
+
+.cta-decoration {
+  position: absolute;
+  right: 40px;
+  bottom: -65px;
+  color: rgba(255,255,255,.10);
+  font-size: 230px;
+}
+
+
+/* ================= ANIMATION ================= */
+
+@keyframes storyFade {
+  from {
+    opacity: .45;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 991px) {
+  .section-space {
+    padding: 70px 0;
+  }
+
+  .package-card {
+    padding: 25px;
+  }
+
+  .recruiter-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 767px) {
+  .section-space {
+    padding: 55px 0;
+  }
+
+  .placement-hero {
+    min-height: 410px;
+    background-position: 60% center;
+  }
+
+  .placement-hero-inner {
+    padding: 65px 0 80px;
+  }
+
+  .placement-hero h1 {
+    font-size: 40px;
+    letter-spacing: -1.3px;
+  }
+
+  .hero-bottom {
+    font-size: 8px;
+    letter-spacing: .8px;
+  }
+
+  .package-section {
+    padding-bottom: 55px;
+  }
+
+  .package-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .package-card {
+    min-height: 220px;
+  }
+
+  .testimonial-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .student-story-card {
+    min-height: 320px;
+  }
+
+  .recruiter-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .recruiter-card {
+    min-height: 85px;
+    padding: 14px;
+  }
+
+  .placement-cta {
+    padding: 65px 0;
+  }
+
+  .cta-decoration {
+    right: -25px;
+    font-size: 150px;
+  }
+}
+
+@media (max-width: 400px) {
+  .placement-hero h1 {
+    font-size: 34px;
+  }
+
+  .section-heading h2 {
+    font-size: 28px;
+  }
+
+  .student-story-card {
+    padding: 20px;
+  }
+}

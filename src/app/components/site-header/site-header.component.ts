@@ -501,17 +501,18 @@ export class SiteHeaderComponent {
 
     {
       label: 'Placements',
-      columns: [
-        {
-          heading: 'PLACEMENTS',
-          links: [
-            { label: 'Placement Statistics', path: '/placements/statistics' },
-            { label: 'Average & Highest Package', path: '/placements/packages' },
-            { label: 'Student Testimonials', path: '/placements/testimonials' },
-            { label: 'Recruiter Logos', path: '/placements/recruiters' }
-          ]
-        }
-      ]
+      path: 'placements'
+      // columns: [
+      //   {
+      //     heading: 'PLACEMENTS',
+      //     links: [
+      //       { label: 'Placement Statistics', path: '/placements/statistics' },
+      //       { label: 'Average & Highest Package', path: '/placements/packages' },
+      //       { label: 'Student Testimonials', path: '/placements/testimonials' },
+      //       { label: 'Recruiter Logos', path: '/placements/recruiters' }
+      //     ]
+      //   }
+      // ]
     },
 
     {

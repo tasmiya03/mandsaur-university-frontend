@@ -1,0 +1,131 @@
+<!-- ================= HERO BANNER ================= -->
+<section class="placement-hero">
+  <div class="container">
+    <div class="placement-hero-inner">
+
+      <div class="placement-breadcrumb">
+        <a href="/">HOME</a>
+        <span>/</span>
+        <span>PLACEMENTS & CAREER SUCCESS</span>
+      </div>
+
+      <span class="placement-kicker">MANDSAUR UNIVERSITY</span>
+
+      <h1>
+        OUR DREAMERS –
+        <span>LEADING THE WAY</span>
+      </h1>
+
+      <p>
+        Where learners lead and dreams come true.
+      </p>
+
+      <a routerLink="/admission/application-form" routerLinkActive="router-link-active"  class="btn btn-mu-light">
+        Explore Your Future
+        <i class="bi bi-arrow-up-right"></i>
+      </a>
+
+    </div>
+
+    
+  </div>
+</section>
+
+
+<!-- ================= SUCCESS INTRO ================= -->
+<section class="placement-intro section-space">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="section-label">CAREER OUTCOMES</span>
+
+      <h2>
+        WHERE LEARNERS LEAD
+        <span>AND DREAMS COME TRUE</span>
+      </h2>
+
+      <p>
+        At Mandsaur University, every achievement reflects
+        learning, dedication and the pursuit of new possibilities.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ================= PACKAGE HIGHLIGHTS ================= -->
+<section class="package-section">
+  <div class="container">
+
+    <div class="package-grid">
+
+      <article
+        class="package-card"
+        *ngFor="let item of packageHighlights; let i = index"
+        [class.package-card-dark]="i === 1">
+
+        <div class="package-card-content">
+          <span class="package-index">0{{ i + 1 }}</span>
+
+          <span class="package-label">
+            {{ item.label }}
+          </span>
+
+          <h3>{{ item.value }}</h3>
+
+          <p>{{ item.description }}</p>
+        </div>
+
+        <div class="package-decoration">
+          <i class="bi bi-trophy"></i>
+        </div>
+
+      </article>
+
+    </div>
+
+  
+    
+
+  </div>
+</section>
+
+
+<!-- ================= TESTIMONIALS ================= -->
+<app-students-testimonials></app-students-testimonials>
+
+<app-students-placement-gallery></app-students-placement-gallery>
+
+<!-- ================= RECRUITERS ================= -->
+ <app-top-recruiters-section></app-top-recruiters-section>
+
+
+<!-- ================= FOOTER CTA ================= -->
+<section class="placement-cta">
+  <div class="container">
+
+    <div class="placement-cta-content">
+
+      <span class="cta-label">YOUR FUTURE STARTS HERE</span>
+
+      <h2>
+        COME AS A DREAMER.<br>
+        STEP OUT AS A LEADER.
+      </h2>
+
+      <a routerLink="/admission/application-form" routerLinkActive="router-link-active"  class="btn btn-mu-light">
+        APPLY NOW
+        <i class="bi bi-arrow-up-right"></i>
+      </a>
+
+    </div>
+
+    <div class="cta-decoration">
+      <i class="bi bi-mortarboard"></i>
+    </div>
+
+  </div>
+</section>
+
+<app-newsletter-section></app-newsletter-section>

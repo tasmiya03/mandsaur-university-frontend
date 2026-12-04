@@ -27,8 +27,7 @@ interface CampusFeature {
 export class CampusSectionComponent {
 showSlider = false;
 
-  constructor() {
-    // Render Swiper only after Angular's initial browser render.
+  constructor() { 
     afterNextRender(() => {
       this.showSlider = true;
     });
