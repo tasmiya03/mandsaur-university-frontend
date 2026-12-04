@@ -24,7 +24,7 @@
 }
 
 .section-title {
-  font-size: clamp(32px, 4vw, 48px);
+  font-size: 40px;
   font-weight: 750;
   color: var(--mu-dark);
   line-height: 1.16;
@@ -140,7 +140,7 @@ p {
 }
 
 .hero-content h1 {
-  font-size: 70px;
+  font-size: 65px;
   font-weight: 800;
   line-height: .99;
   letter-spacing: -3px;
