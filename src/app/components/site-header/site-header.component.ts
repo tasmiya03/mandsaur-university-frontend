@@ -460,6 +460,7 @@ export class SiteHeaderComponent {
 
     {
       label: 'Life at MU',
+      path: '/life-at-mu',
       columns: [
         {
           heading: 'CAMPUS LIFE',
@@ -501,7 +502,7 @@ export class SiteHeaderComponent {
 
     {
       label: 'Placements',
-      path: 'placements'
+      path: 'placements',
       // columns: [
       //   {
       //     heading: 'PLACEMENTS',

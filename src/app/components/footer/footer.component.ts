@@ -1,13 +1,14 @@
 import { Component, Input } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
+import { RouterLink } from '@angular/router';
 
-interface FooterLink { label: string; href: string; }
+interface FooterLink { label: string; routerLink: string; }
 
 @Component({
   selector: 'app-footer',
   standalone: true,            // Angular 14+. For NgModule apps remove this + `imports`, and declare in your module.
-  imports: [CommonModule, FormsModule],
+  imports: [CommonModule, FormsModule,RouterLink],
   templateUrl: './footer.component.html',
   styleUrls: ['./footer.component.css'],
 })
@@ -24,18 +25,18 @@ export class FooterComponent {
   };
 
   explore: FooterLink[] = [
-    { label: 'About Us',            href: '/about' },
-    { label: 'Academics',           href: '/academics' },
-    { label: 'Life at MU',          href: '/life-at-mu' },
-    { label: 'Research & Innovation', href: '/research' },
+    { label: 'About Us',            routerLink: '/about' },
+    { label: 'Academics',           routerLink: '/academics' },
+    { label: 'Life at MU',          routerLink: '/life-at-mu' },
+    { label: 'Research & Innovation', routerLink: '/research' },
   ];
 
   quickLinks: FooterLink[] = [
-    { label: 'Admissions',               href: '/admissions' },
-    { label: 'Placements',               href: '/placements' },
-    { label: 'Examination Notifications', href: '/examinations' },
-    { label: 'RTI',                      href: '/rti' },
-    { label: 'Privacy Policy',           href: '/privacy-policy' },
+    { label: 'Admissions',               routerLink: '/admissions' },
+    { label: 'Placements',               routerLink: '/placements' },
+    { label: 'Examination Notifications', routerLink: '/examinations' },
+    { label: 'RTI',                      routerLink: '/rti' },
+    { label: 'Privacy Policy',           routerLink: '/privacy-policy' },
   ];
 
   contact = {

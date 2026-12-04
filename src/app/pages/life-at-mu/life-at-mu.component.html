@@ -1,0 +1,525 @@
+<!-- HERO SECTION -->
+<section class="life-hero">
+    <div class="hero-overlay"></div>
+
+    <div class="container hero-container">
+        <div class="hero-content">
+
+            <!-- <div class="breadcrumb-text">
+        <a routerLink="/">HOME</a>
+        <span>/</span>
+        <span>LIFE AT MU</span>
+      </div> -->
+
+            <span class="hero-eyebrow">
+                LIFE AT MANSAUR UNIVERSITY
+            </span>
+
+            <h1>
+                MU – It's<br>
+                <span>Made for You.</span>
+            </h1>
+
+            <h2>
+                YOUR STAGE TO<br>
+                DREAM. LEARN. LEAD.
+            </h2>
+
+            <p>
+                At Mandsaur University, life moves beyond lectures.
+                Come, explore, express, and evolve.
+            </p>
+
+            <a routerLink="/life/events" class="btn-mu">
+                EXPERIENCE MU
+                <i class="bi bi-arrow-up-right"></i>
+            </a>
+
+        </div>
+
+
+    </div>
+</section>
+
+
+<!-- INTRODUCTION -->
+<section class="intro-section section-space">
+    <div class="container">
+
+        <div class="row align-items-center g-5">
+
+            <div class="col-lg-5">
+                <span class="section-label">
+                    THE MU EXPERIENCE
+                </span>
+
+                <h2 class="section-title">
+                    Beyond Classrooms.
+                    <span>Beyond Limits.</span>
+                </h2>
+
+                <p>
+                    At Mandsaur University, life moves beyond lectures.
+                    Come, explore, express, and evolve.
+                </p>
+
+                <p>
+                    Experience a vibrant campus filled with opportunities
+                    to discover your interests, connect with people,
+                    develop new skills and create memories.
+                </p>
+
+            </div>
+
+            <div class="col-lg-7">
+                <div class="intro-visual">
+                    <div class="visual-caption">
+                        <img src="https://meu.edu.in/wp-content/uploads/2024/12/IMG-20240824-WA0001-1024x768.jpg"
+                            alt="">
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- CHANCELLOR BRIGADE -->
+<section class="brigade-section section-space">
+    <div class="container">
+
+        <div class="row align-items-center g-5">
+
+            <div class="col-lg-6 order-lg-2">
+                <div class="brigade-visual">
+                    <div class="brigade-image-placeholder">
+                        <i class="bi bi-people"></i>
+                        <span>CHANCELLOR BRIGADE</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-6 order-lg-1">
+
+                <span class="section-label">
+                    STUDENT LEADERSHIP
+                </span>
+
+                <h2 class="section-title">
+                    The Chancellor
+                    <span>Brigade.</span>
+                </h2>
+
+                <h3 class="section-subtitle">
+                    For the ones who want to lead from the front.
+                </h3>
+
+                <p>
+                    The Chancellor Brigade empowers students to organise
+                    events, represent MU and build real leadership experience.
+                </p>
+
+                <a [href]=" " class="btn-mu" target="_blank" rel="noopener">
+
+                    DISCOVER THE BRIGADE
+                    <i class="bi bi-arrow-up-right"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- CAMPUS CELEBRATIONS -->
+<section class="celebrations-section section-space">
+
+    <div class="container">
+
+        <div class="section-heading celebrations-heading">
+            <div>
+
+                <span class="section-label">CAMPUS CELEBRATIONS</span>
+
+                <h2 class="section-title">
+                    Moments That Make
+                    <span>MU Unforgettable.</span>
+                </h2>
+
+                <p>
+                    From cultural festivals and musical nights to sports
+                    competitions and fresh beginnings, every event at MU
+                    brings students together to celebrate their talents
+                    and create lasting memories.
+                </p>
+
+            </div>
+        </div>
+
+
+        <div class="celebration-list">
+
+            <div class="celebration-row"
+                *ngFor="let event of celebrationVideos; let i = index; trackBy: trackCelebration"
+                [class.reverse-row]="i % 2 !== 0">
+
+                <!-- EVENT VIDEO -->
+                <div class="celebration-media">
+
+                    <video *ngIf="event.videoUrl" controls playsinline preload="metadata" [poster]="event.image">
+
+                        <source [src]="event.videoUrl" type="video/mp4">
+
+                        Your browser does not support video.
+                    </video>
+
+
+                    <!-- IMAGE FALLBACK -->
+                    <img *ngIf="!event.videoUrl && event.image" [src]="event.image" loading="lazy">
+
+
+                    <!-- EMPTY MEDIA PLACEHOLDER -->
+                    <div *ngIf="!event.videoUrl && !event.image" class="media-empty">
+
+                        <i class="bi bi-camera-video"></i>
+
+
+                    </div>
+
+                </div>
+
+
+                <!-- EVENT DETAILS -->
+                <div class="celebration-content">
+
+                    <span class="event-number">
+                        0{{ i + 1 }} / CAMPUS EVENT
+                    </span>
+
+
+                    <h4>{{ event.subtitle }}</h4>
+
+                    <p>
+                        {{ event.description }}
+                    </p>
+
+                    <span class="event-bottom-line">
+                        DREAM. LEARN. LEAD.
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CLUBS AND COMMITTEES -->
+<section class="clubs-section section-space">
+    <div class="container">
+
+        <div class="row align-items-center g-5">
+
+            <div class="col-lg-5">
+                <span class="section-label">
+                    FIND YOUR PEOPLE
+                </span>
+
+                <h2 class="section-title">
+                    Clubs and
+                    <span>Committees.</span>
+                </h2>
+
+                <h3 class="section-subtitle">
+                    Your tribe. Your vibe. Your space.
+                </h3>
+
+                <p>
+                    Music. Debate. Innovation. Sports. There's space for
+                    every passion at MU. This is where learning goes beyond
+                    classrooms and university life becomes truly fun and memorable.
+                </p>
+
+                <a routerLink="/life/clubs" class="text-link">
+                    EXPLORE CLUBS
+                    <i class="bi bi-arrow-up-right"></i>
+                </a>
+            </div>
+
+            <div class="col-lg-7">
+                <div class="clubs-visual">
+                    <div class="video-placeholder">
+                        <i class="bi bi-play-circle"></i>
+                        <span>CAMPUS VIDEO HIGHLIGHTS</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+
+
+<!-- EXPLORE CAMPUS LIFE SLIDER -->
+<section class="campus-events-section section-space">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <div>
+
+                <h2 class="section-title">
+                    Where every moment <span>matters.</span>
+                </h2>
+
+                <p class="m-0">
+                    From cultural festivals to management conclaves, MU hosts experiences that build confidence and
+                    community. Come explore MU’s campus life.
+                </p>
+            </div>
+
+
+            <!-- SLIDER CONTROLS -->
+            <div class="campus-slider-controls">
+
+                <button type="button" class="campus-arrow" aria-label="Previous events" (click)="prevSlide()">
+
+                    <i class="bi bi-arrow-left"></i>
+
+                </button>
+
+
+                <button type="button" class="campus-arrow" aria-label="Next events" (click)="nextSlide()">
+
+                    <i class="bi bi-arrow-right"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- SWIPER -->
+        <swiper-container #campusSwiper *ngIf="showSlider" class="campus-events-swiper" slides-per-view="3"
+            space-between="24" speed="800" loop="true" autoplay-delay="3000" autoplay-disable-on-interaction="false"
+            navigation="false" pagination="false" breakpoints='{
+        "0": {
+          "slidesPerView": 1,
+          "spaceBetween": 15
+        },
+        "576": {
+          "slidesPerView": 2,
+          "spaceBetween": 18
+        },
+        "992": {
+          "slidesPerView": 3,
+          "spaceBetween": 24
+        }
+      }'>
+
+
+            <swiper-slide *ngFor="let event of campusEvents; trackBy: trackCampusEvent">
+
+                <a [routerLink]="" class="campus-event-card">
+
+                    <!-- CARD IMAGE -->
+                    <div class="campus-event-image">
+
+                        <img *ngIf="event.image" [src]="event.image" loading="lazy">
+                    </div>
+
+
+
+                </a>
+
+            </swiper-slide>
+
+        </swiper-container>
+
+    </div>
+
+</section>
+
+
+<!-- HOSTEL -->
+<section class="hostel-section section-space">
+    <div class="container">
+
+        <div class="row align-items-center g-5">
+
+            <div class="col-lg-6">
+                <div class="hostel-visual">
+                    <span>YOUR HOME AT MU</span>
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+
+                <span class="section-label">A HOME WHERE YOU BELONG</span>
+
+                <h2 class="section-title">
+                    Safe. Supportive.
+                    <span>Spacious.</span>
+                </h2>
+
+                <p>
+                    Walk into a hostel and find a community life
+                    that makes you feel at home.
+                </p>
+
+                <ul class="facility-list">
+                    <li>Comfortable separate hostels for boys and girls</li>
+                    <li>Well-furnished rooms</li>
+                    <li>Modern amenities</li>
+                    <li>Round-the-clock security</li>
+                    <li>Uninterrupted power supply</li>
+                    <li>High-speed Wi-Fi</li>
+                </ul>
+
+                <a routerLink="/life/hostel" class="btn-mu">
+                    EXPLORE HOSTEL
+                    <i class="bi bi-arrow-up-right"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- MESS -->
+<section class="mess-section section-space">
+    <div class="container">
+
+        <div class="row align-items-center g-5">
+
+            <div class="col-lg-6">
+                <span class="section-label">CAMPUS DINING</span>
+
+                <h2 class="section-title">
+                    The Mess.
+                    <span>Enjoy the Taste of University Life.</span>
+                </h2>
+
+                <p>
+                    Good food is an essential part of campus life at MU.
+                    Our clean and hygienic mess facilities serve balanced
+                    daily meals, with a variety of snacks and multi-cuisine
+                    options throughout the day.
+                </p>
+
+                <p>
+                    More than just a dining space, this is a lively social
+                    hub that transforms your moments, the MU way.
+                </p>
+
+                <a routerLink="/life/mess-canteen" class="text-link">
+                    EXPLORE DINING
+                    <i class="bi bi-arrow-up-right"></i>
+                </a>
+            </div>
+
+            <div class="col-lg-6">
+                <div class="mess-visual">
+                    <span>THE MU DINING EXPERIENCE</span>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- SPORTS -->
+<section class="sports-section section-space">
+    <div class="container">
+
+        <div class="row align-items-center g-5">
+
+            <div class="col-lg-7">
+                <div class="sports-visual">
+                    <div class="video-placeholder">
+                        <i class="bi bi-play-circle"></i>
+                        <span>SPORTS VIDEO HIGHLIGHTS</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-5">
+                <span class="section-label">SPORTS AND WELLNESS</span>
+
+                <h2 class="section-title">
+                    Stay Active.
+                    <span>Stay Balanced.</span>
+                </h2>
+
+                <p>
+                    MU's indoor games, outdoor tournaments and fitness
+                    spaces are designed to keep you strong, healthy,
+                    and energized.
+                </p>
+
+                <a routerLink="/life/sports" class="btn-mu">
+                    EXPLORE SPORTS
+                    <i class="bi bi-arrow-up-right"></i>
+                </a>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- IN THE NEWS -->
+<app-news-event-section></app-news-event-section>
+
+
+<!-- FINAL CTA -->
+<section class="life-cta">
+    <div class="container">
+
+        <div class="cta-content">
+            <span>YOUR JOURNEY STARTS HERE</span>
+
+            <h2>
+                Ready to live
+                <br>
+                the <strong>MU life?</strong>
+            </h2>
+
+            <div class="cta-actions">
+                <a routerLink="/contact" class="btn-cta-outline">
+                    VISIT CAMPUS
+                </a>
+
+                <a routerLink="/academics" class="btn-cta-outline">
+                    EXPLORE PROGRAMMES
+                </a>
+
+                <a routerLink="/admission" class="btn-cta-white">
+                    APPLY TODAY
+                    <i class="bi bi-arrow-up-right"></i>
+                </a>
+            </div>
+        </div>
+
+    </div>
+</section>
