@@ -1,12 +1,13 @@
 import { Component } from '@angular/core';
 import { CommonModule } from '@angular/common';
-
+import { NewsletterSectionComponent } from '../../components/newsletter-section/newsletter-section.component';
 interface LinkItem { label: string; url: string; }
+
 
 @Component({
   selector: 'app-phd-entrance-exam',
   standalone: true, // remove this line + the imports line if your project uses NgModules, and declare it in the module instead
-  imports: [CommonModule],
+  imports: [CommonModule,NewsletterSectionComponent],
   templateUrl: './phd-entrance-exam.component.html',
   styleUrls: ['./phd-entrance-exam.component.css']
 })
