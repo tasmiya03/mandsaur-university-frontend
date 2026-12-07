@@ -410,7 +410,7 @@
 .al-pl-text small { font-size: 12px; opacity: .8; }
 /* CTA */
 .al-cta {
-  padding: 90px 0;
+  padding: 50px 0;
   background: linear-gradient(135deg, var(--al-primary), var(--al-dark));
   color: #fff;
 }

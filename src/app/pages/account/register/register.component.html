@@ -1,0 +1,72 @@
+<section class="au-banner">
+  <div class="container">
+    <nav class="au-crumb" aria-label="breadcrumb">
+      <a routerLink="/">Home</a> /   <span>Register</span>
+    </nav>
+    <h1 class="au-banner-title">Register</h1>
+  </div>
+</section>
+
+<section class="au-wrap">
+  <div class="container">
+    <div class="au-card">
+
+      <aside class="au-side">
+        <span class="au-eyebrow">Stay Connected</span>
+        <h2>Create your account</h2>
+        <p>Join to get updates, events and reminders in one place.</p>
+        <ul>
+          <li><i class="bi bi-check-lg"></i>Institute news</li>
+          <li><i class="bi bi-check-lg"></i>Upcoming events</li>
+          <li><i class="bi bi-check-lg"></i>Program updates</li>
+          <li><i class="bi bi-check-lg"></i>Application reminders</li>
+        </ul>
+      </aside>
+
+      <div class="au-form">
+        <form [formGroup]="form" (ngSubmit)="submit()" novalidate>
+          <h2 class="au-title">Register</h2>
+
+          <div class="mb-3">
+            <label for="rgEmail" class="au-label">Email</label>
+            <input id="rgEmail" type="email" class="form-control" formControlName="email"
+                   placeholder="you@example.com" autocomplete="email"
+                   [class.is-invalid]="invalid('email')">
+            <div class="invalid-feedback">Enter a valid email address.</div>
+          </div>
+
+          <div class="mb-3">
+            <label for="rgUser" class="au-label">Username</label>
+            <input id="rgUser" type="text" class="form-control" formControlName="username"
+                   placeholder="Choose a username" autocomplete="username"
+                   [class.is-invalid]="invalid('username')">
+            <div class="invalid-feedback">Username must be at least 3 characters.</div>
+          </div>
+
+          <div class="mb-3">
+            <label for="rgPass" class="au-label">Password</label>
+            <div class="au-pass">
+              <input id="rgPass" [type]="showPassword ? 'text' : 'password'" class="form-control"
+                     formControlName="password" placeholder="At least 8 characters" autocomplete="new-password"
+                     [class.is-invalid]="invalid('password')">
+              <button type="button" (click)="showPassword = !showPassword">{{ showPassword ? 'Hide' : 'Show' }}</button>
+            </div>
+            <div class="invalid-feedback d-block" *ngIf="invalid('password')">Password must be at least 8 characters.</div>
+          </div>
+
+          <div class="mb-4">
+            <label for="rgConf" class="au-label">Confirm password</label>
+            <input id="rgConf" [type]="showPassword ? 'text' : 'password'" class="form-control"
+                   formControlName="confirm" placeholder="Re-enter password" autocomplete="new-password"
+                   [class.is-invalid]="confirmInvalid">
+            <div class="invalid-feedback">Passwords do not match.</div>
+          </div>
+
+          <button type="submit" class="btn au-btn">Register</button>
+          <p class="au-alt">Are you a member? <a routerLink="/login">Login now</a></p>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>

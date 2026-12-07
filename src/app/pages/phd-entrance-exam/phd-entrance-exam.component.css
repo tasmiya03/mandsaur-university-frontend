@@ -10,7 +10,7 @@
 }
 
 /* Banner */
-.phd-banner { position: relative; background: var(--maroon-dark) center/cover no-repeat; min-height: 440px; display: flex; align-items: center; }
+.phd-banner { position: relative; background: var(--maroon-dark) center/cover no-repeat; min-height: 500px; display: flex; align-items: center; }
 .phd-banner__overlay { position: absolute; inset: 0; background: linear-gradient(120deg, rgba(127,26,40,.93), rgba(189,103,112,.6)); }
 .phd-badge { display: inline-block; background: rgba(255,255,255,.15); border: 1px solid rgba(255,255,255,.4); padding: 6px 16px; border-radius: 50px; font-size: .85rem; letter-spacing: .5px; }
 .phd-banner__title { font-size: clamp(1.9rem, 4.5vw, 3.2rem); font-weight: 700; line-height: 1.2; }

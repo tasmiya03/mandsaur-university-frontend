@@ -1,0 +1,61 @@
+<section class="au-banner">
+  <div class="container">
+    <nav class="au-crumb" aria-label="breadcrumb">
+      <a routerLink="/">Home</a>  / <span>Login</span>
+    </nav>
+    <h1 class="au-banner-title">Login</h1>
+  </div>
+</section>
+
+<section class="au-wrap">
+  <div class="container">
+    <div class="au-card">
+
+      <aside class="au-side">
+        <span class="au-eyebrow">Stay Connected</span>
+        <h2>Welcome back</h2>
+        <p>Sign in to continue to your account.</p>
+        <ul>
+          <li><i class="bi bi-check-lg"></i>Institute news</li>
+          <li><i class="bi bi-check-lg"></i>Upcoming events</li>
+          <li><i class="bi bi-check-lg"></i>Program updates</li>
+          <li><i class="bi bi-check-lg"></i>Application reminders</li>
+        </ul>
+      </aside>
+
+      <div class="au-form">
+        <form [formGroup]="form" (ngSubmit)="submit()" novalidate>
+          <h2 class="au-title">Login</h2>
+
+          <div class="mb-3">
+            <label for="lgUser" class="au-label">Username or email address</label>
+            <input id="lgUser" type="text" class="form-control" formControlName="username"
+                   placeholder="Enter username or email" autocomplete="username"
+                   [class.is-invalid]="invalid('username')">
+            <div class="invalid-feedback">Please enter your username or email.</div>
+          </div>
+
+          <div class="mb-3">
+            <label for="lgPass" class="au-label">Password</label>
+            <div class="au-pass">
+              <input id="lgPass" [type]="showPassword ? 'text' : 'password'" class="form-control"
+                     formControlName="password" placeholder="Enter password" autocomplete="current-password"
+                     [class.is-invalid]="invalid('password')">
+              <button type="button" (click)="showPassword = !showPassword">{{ showPassword ? 'Hide' : 'Show' }}</button>
+            </div>
+            <div class="invalid-feedback d-block" *ngIf="invalid('password')">Please enter your password.</div>
+          </div>
+
+          <div class="au-row">
+            <label class="au-check"><input type="checkbox" formControlName="remember"> Remember Me</label>
+            <a routerLink="/forgot-password">Forgot Password?</a>
+          </div>
+
+          <button type="submit" class="btn au-btn">Login</button>
+          <p class="au-alt">Not a member yet? <a routerLink="/register">Register now</a></p>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>

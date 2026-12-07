@@ -6,7 +6,7 @@ import { RouterLink } from '@angular/router';
 
 @Component({
   selector: 'app-phd-entrance-exam',
-  standalone: true, // remove this line + the imports line if your project uses NgModules, and declare it in the module instead
+  standalone: true,  
   imports: [CommonModule,NewsletterSectionComponent,RouterLink],
   templateUrl: './phd-entrance-exam.component.html',
   styleUrls: ['./phd-entrance-exam.component.css']
@@ -15,7 +15,7 @@ export class PhdEntranceExamComponent {
   banner = {
     title: 'Take the first step towards doctoral research',
     subtitle: 'Applications are invited for admission in the Ph.D. program in the following departments for the session July 2026.',
-    image: 'assets/images/phd-banner.jpg' // replace with a real image from the live site
+    image: 'assets/img/research-intro.jpg' // replace with a real image from the live site
   };
 
   // "Link course wise" -> The Syllabus

@@ -25,14 +25,15 @@ export class FooterComponent {
   };
 
   explore: FooterLink[] = [
-    { label: 'About Us',            routerLink: '/about' },
-    { label: 'Academics',           routerLink: '/academics' },
+    { label: 'About Us',            routerLink: '/about' }, 
     { label: 'Life at MU',          routerLink: '/life-at-mu' },
-    { label: 'Research & Innovation', routerLink: '/research' },
+    { label: 'Research & Innovation', routerLink: 'research/phd-programs' }, 
+    { label: 'Why Choose MU', routerLink: '/why-choose' },
+    { label: 'Contact Us', routerLink: '/contact' },
   ];
 
   quickLinks: FooterLink[] = [
-    { label: 'Admissions',               routerLink: '/admissions' },
+    { label: 'Admissions',               routerLink: '/admission/admission-procedure' },
     { label: 'Placements',               routerLink: '/placements' },
     { label: 'Examination Notifications', routerLink: '/examinations' },
     { label: 'RTI',                      routerLink: '/rti' },

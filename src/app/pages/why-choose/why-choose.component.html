@@ -1,0 +1,68 @@
+<!-- BANNER -->
+<section class="wc-banner">
+  <div class="container">
+    <nav class="wc-crumb" aria-label="breadcrumb"><a href="/">Home</a> / <span>Why Choose MU</span></nav>
+    <h1 class="wc-banner-title">Why Choose MU?</h1>
+    <p class="wc-banner-sub">
+      Empowering students through academic excellence, innovation, industry collaborations, and
+      research-driven learning.
+    </p>
+  </div>
+</section>
+
+<!-- HIGHLIGHTS -->
+<section class="wc-section wc-light">
+  <div class="container">
+    <div class="wc-head">
+      <span class="wc-eyebrow">Why Choose MU</span>
+      <h2 class="wc-title">University Highlights</h2>
+    </div>
+
+    <div class="row row-cols-2 row-cols-md-3 row-cols-lg-5 g-3 g-lg-4">
+      <div class="col" *ngFor="let s of stats">
+        <div class="wc-stat">
+          <b class="wc-stat-value">
+            <span #counterEl [attr.data-target]="s.target">0</span>+
+          </b>
+          <span class="wc-stat-label">{{ s.label }}</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="wc-rec">
+      <div *ngFor="let r of recognitions"><i class="bi bi-check-lg"></i>{{ r }}</div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="wc-section">
+  <div class="container">
+    <div class="wc-head">
+      <span class="wc-eyebrow">What Sets Us Apart</span>
+      <h2 class="wc-title">Built on Research, Industry and Infrastructure</h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4" *ngFor="let f of features">
+        <div class="wc-feature">
+          <em>{{ f.no }}</em>
+          <h4>{{ f.title }}</h4>
+          <p>{{ f.text }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="wc-cta">
+  <div class="container text-center">
+    <h2 class="wc-cta-title">Shape Your Future with MU</h2>
+    <p class="wc-cta-text">
+      Join a university focused on academic excellence, innovation, research, and industry-ready education.
+    </p>
+    <a [href]="applyUrl" class="btn wc-btn-light">Apply Now</a>
+  </div>
+</section>
+
+<app-newsletter-section></app-newsletter-section>

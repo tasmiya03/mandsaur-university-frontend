@@ -9,6 +9,13 @@ import { LifeAtMuComponent } from './pages/life-at-mu/life-at-mu.component';
 import { PhdEntranceExamComponent } from './pages/phd-entrance-exam/phd-entrance-exam.component';
 import { AlumniComponent } from './pages/alumni/alumni.component';
 import { CareerComponent } from './pages/career/career.component';
+import { ContactComponent } from './pages/contact/contact.component';
+import { WhyChooseComponent } from './pages/why-choose/why-choose.component';
+import { LoginComponent } from './pages/account/login/login.component';
+import { RegisterComponent } from './pages/account/register/register.component';
+import { ForgotPasswordComponent } from './pages/account/forgot-password/forgot-password.component';
+
+
 
 export const routes: Routes = [
   { path: '', component: HomeComponent, pathMatch: 'full' },
@@ -21,5 +28,9 @@ export const routes: Routes = [
   { path: 'research/phd-programs', component: PhdEntranceExamComponent, pathMatch: 'full' },
   { path: 'alumni', component: AlumniComponent, pathMatch: 'full' },
   { path: 'career', component: CareerComponent, pathMatch: 'full' },
+  { path: 'why-choose', component: WhyChooseComponent, pathMatch: 'full' },
+  { path: 'login', component: LoginComponent, pathMatch: 'full' },
+  { path: 'register', component: RegisterComponent, pathMatch: 'full' },
+  { path: 'forgot-password', component: ForgotPasswordComponent, pathMatch: 'full' },
 
 ];
