@@ -29,6 +29,7 @@ export const routes: Routes = [
   { path: 'alumni', component: AlumniComponent, pathMatch: 'full' },
   { path: 'career', component: CareerComponent, pathMatch: 'full' },
   { path: 'why-choose', component: WhyChooseComponent, pathMatch: 'full' },
+  { path: 'contact', component: ContactComponent, pathMatch: 'full' },
   { path: 'login', component: LoginComponent, pathMatch: 'full' },
   { path: 'register', component: RegisterComponent, pathMatch: 'full' },
   { path: 'forgot-password', component: ForgotPasswordComponent, pathMatch: 'full' },
