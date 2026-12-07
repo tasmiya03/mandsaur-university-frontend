@@ -6,7 +6,7 @@
     <h1 class="phd-banner__title">{{ banner.title }}</h1>
     <p class="lead mx-auto phd-banner__sub">{{ banner.subtitle }}</p>
     <div class="d-flex flex-wrap justify-content-center gap-3 mt-4">
-      <a [href]="applyUrl" class="btn btn-phd-primary btn-lg px-4">Apply Now</a>
+      <a routerLink="/admission/application-form"  class="btn btn-phd-primary btn-lg px-4">Apply Now</a>
       <a [href]="resultUrl" class="btn btn-outline-light btn-lg px-4">Results – 2026-27</a>
     </div>
   </div>
@@ -57,7 +57,7 @@
           <i class="bi bi-pencil-square"></i>
           <h3>Online Application Form</h3>
           <p>July 2026 session. Fill in the form and submit your application.</p>
-          <a [href]="applyUrl" class="btn btn-light fw-semibold px-4">Apply now</a>
+          <a routerLink="/admission/application-form" class="btn btn-light fw-semibold px-4">Apply now</a>
         </div>
       </div>
       <div class="col-md-6 col-lg-5">

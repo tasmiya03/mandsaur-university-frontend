@@ -49,7 +49,10 @@
 .research-card i.bi:first-child { font-size: 2.6rem; color: #ffb3bd; }
 .research-card h4 { margin: 14px 0 8px; font-weight: 600; }
 .research-card p { font-size: .9rem; opacity: .85; }
-.research-card .more { color: #ffb3bd; font-weight: 500; }
+.research-card .more { color: #ffb3bd; font-weight: 500;     display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;}
 .research-card:hover { background: #fff; color: var(--maroon); transform: translateY(-6px); }
 .research-card:hover i.bi:first-child,
 .research-card:hover .more { color: var(--crimson); }

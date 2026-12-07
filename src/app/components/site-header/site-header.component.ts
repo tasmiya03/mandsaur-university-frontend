@@ -470,7 +470,7 @@ export class SiteHeaderComponent {
               children: [
                 {
                   label: 'Spandan',
-                  path: '/academics/computer-science'
+                  path: '/life-at-mu'
                 },
                 {
                   label: 'Maharass',
