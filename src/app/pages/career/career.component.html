@@ -1,0 +1,407 @@
+<!-- HERO -->
+<!-- BANNER -->
+<section class="cr-banner">
+  <div class="container">
+    <nav class="cr-crumb" aria-label="breadcrumb">
+      <a href="/">Home</a> / <span>Career</span>
+    </nav>
+    <h1 class="cr-banner-title">Careers at Mandsaur University</h1>
+    <p class="cr-banner-sub">Shape Minds. Advance Knowledge. Create Impact.</p>
+  </div>
+</section>
+
+<!-- JOIN OUR COMMUNITY -->
+<section class="cr-section">
+  <div class="container">
+    <div class="row g-5 align-items-start">
+      <div class="col-lg-5">
+        <span class="cr-eyebrow">Join Our Community</span>
+        <h2 class="cr-title">A Vibrant Academic Community United by Excellence</h2>
+      </div>
+    <div class="col-lg-7">
+  <p class="cr-lead">
+    At Mandsaur University, education is more than the transmission of knowledge, it is the
+    pursuit of discovery, the cultivation of talent and the creation of meaningful change.
+  </p>
+  <p>
+    Our faculty, researchers and professional staff form a vibrant academic community united by
+    a shared commitment to excellence. Together, they challenge ideas, expand understanding and
+    prepare learners to thrive in an increasingly complex world.
+  </p>
+  <p>
+    If you are driven by curiosity, inspired by purpose and committed to making a lasting
+    contribution through education, research and innovation, we invite you to join us.
+  </p>
+</div>
+    </div>
+  </div>
+</section>
+
+<!-- OPEN POSITIONS -->
+
+<!-- CAREER OPEN POSITIONS -->
+<section class="cr-section cr-light" id="positions">
+
+  <div class="container">
+
+    <!-- SECTION HEADING -->
+    <div class="text-center cr-heading">
+      <span class="cr-eyebrow">OPENINGS</span>
+      <h2 class="cr-title">Current Open Positions</h2>
+      <p class="cr-subtitle">
+        Explore exciting career opportunities and become a part
+        of the Mandsaur University community.
+      </p>
+    </div>
+
+    <div class="row g-4 align-items-start">
+
+      <!-- LEFT: JOB LISTING -->
+      <div class="col-lg-8">
+
+        <!-- CATEGORY FILTERS -->
+        <div class="cr-tabs" role="tablist">
+
+          <button
+            *ngFor="let tab of tabs"
+            type="button"
+            role="tab"
+            class="cr-tab"
+            [class.active]="activeTab === tab"
+            [attr.aria-selected]="activeTab === tab"
+            (click)="changeTab(tab)">
+
+            {{ tab }}
+
+            <span>{{ count(tab) }}</span>
+
+          </button>
+
+        </div>
+
+        <!-- SEARCH BAR -->
+        <div class="cr-search-box">
+
+          <i class="bi bi-search"></i>
+
+          <input
+            type="text"
+            placeholder="Search job title or department..."
+            [(ngModel)]="searchTerm"
+            (ngModelChange)="onSearchChange()"
+            aria-label="Search open positions">
+
+          <button
+            *ngIf="searchTerm"
+            type="button"
+            class="cr-search-clear"
+            aria-label="Clear search"
+            (click)="clearSearch()">
+
+            <i class="bi bi-x-lg"></i>
+
+          </button>
+
+        </div>
+
+        <!-- RESULTS HEADER -->
+        <div class="cr-results-header">
+
+          <div>
+            <h3>Available Opportunities</h3>
+            <p>Find the right opportunity for your career.</p>
+          </div>
+
+          <span class="cr-total-count">
+            {{ filtered.length }} Positions
+          </span>
+
+        </div>
+
+        <!-- JOB CARDS -->
+        <div class="cr-position-grid">
+
+          <div
+            class="cr-row"
+            *ngFor="let p of paginatedPositions">
+
+            <!-- JOB INFORMATION -->
+            <div class="cr-job-info">
+
+              <div class="cr-job-icon">
+
+                <i
+                  class="bi"
+                  [ngClass]="{
+                    'bi-award': p.category === 'Leadership',
+                    'bi-mortarboard': p.category === 'Teaching',
+                    'bi-briefcase': p.category === 'Non-Teaching'
+                  }">
+                </i>
+
+              </div>
+
+              <div class="cr-job-content">
+
+                <h4>{{ p.title }}</h4>
+
+                <span class="cr-chip">
+                  {{ p.label }}
+                </span>
+
+              </div>
+
+            </div>
+
+            <!-- APPLY BUTTON -->
+            <a
+              [href]="applyLink(p.title)"
+              class="cr-row-link">
+
+              Apply Now
+              <i class="bi bi-arrow-up-right"></i>
+
+            </a>
+
+          </div>
+
+          <!-- NO RESULTS -->
+          <div
+            class="cr-empty"
+            *ngIf="filtered.length === 0">
+
+            <div class="cr-empty-icon">
+              <i class="bi bi-search"></i>
+            </div>
+
+            <h4>No positions found</h4>
+
+            <p>
+              We couldn't find any matching positions.
+              Try another keyword or category.
+            </p>
+
+            <button
+              type="button"
+              class="cr-reset-btn"
+              (click)="clearSearch(); changeTab('All')">
+
+              View All Positions
+              <i class="bi bi-arrow-right"></i>
+
+            </button>
+
+          </div>
+
+        </div>
+
+        <!-- PAGINATION -->
+        <div
+          class="cr-pagination"
+          *ngIf="filtered.length > 0">
+
+          <!-- PAGINATION INFO -->
+          <div class="cr-page-info">
+
+            Showing
+            <strong>{{ startItem }}–{{ endItem }}</strong>
+            of
+            <strong>{{ filtered.length }}</strong>
+            positions
+
+          </div>
+
+          <!-- PAGE CONTROLS -->
+          <div class="cr-page-controls">
+
+            <!-- PREVIOUS -->
+            <button
+              type="button"
+              class="cr-page-btn"
+              [disabled]="currentPage === 1"
+              (click)="goToPage(currentPage - 1)">
+
+              <i class="bi bi-chevron-left"></i>
+              <span>Previous</span>
+
+            </button>
+
+            <!-- PAGE NUMBERS -->
+            <button
+              *ngFor="let page of pageNumbers"
+              type="button"
+              class="cr-page-number"
+              [class.active]="currentPage === page"
+              [attr.aria-current]="currentPage === page ? 'page' : null"
+              (click)="goToPage(page)">
+
+              {{ page }}
+
+            </button>
+
+            <!-- NEXT -->
+            <button
+              type="button"
+              class="cr-page-btn"
+              [disabled]="currentPage === totalPages"
+              (click)="goToPage(currentPage + 1)">
+
+              <span>Next</span>
+              <i class="bi bi-chevron-right"></i>
+
+            </button>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- RIGHT: APPLY SIDEBAR -->
+      <div class="col-lg-4">
+
+        <aside class="cr-apply">
+
+          <span class="cr-badge">
+            <i class="bi bi-clock"></i>
+            Apply within 7 days
+          </span>
+
+          <h3>How to Apply</h3>
+
+          <p>
+            For detailed eligibility criteria, courses and
+            application process, visit www.meu.edu.in or scan
+            the QR code on the hiring poster.
+          </p>
+
+          <div class="cr-qualification">
+
+            <strong>Qualification & Experience</strong>
+
+            <p>
+              As per UGC and applicable regulatory body norms.
+            </p>
+
+          </div>
+
+          <a
+            [href]="applyUrl"
+            target="_blank"
+            rel="noopener"
+            class="btn cr-btn-white">
+
+            Apply Now
+            <i class="bi bi-arrow-up-right"></i>
+
+          </a>
+
+          <hr>
+
+          <div class="cr-contact-info">
+
+            <div class="cr-contact-item">
+
+              <i class="bi bi-envelope"></i>
+
+              <div>
+                <strong>Submit your CV to:</strong>
+                <a [href]="'mailto:' + careerEmail">
+                  {{ careerEmail }}
+                </a>
+              </div>
+
+            </div>
+
+            <div class="cr-contact-item">
+
+              <i class="bi bi-telephone"></i>
+
+              <div>
+                <strong>Contact No.:</strong>
+                <a [href]="'tel:' + careerPhone">
+                  {{ careerPhone }}
+                </a>
+              </div>
+
+            </div>
+
+          </div>
+
+          <hr>
+
+          
+
+        </aside>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- WHY MU -->
+<section class="cr-section">
+  <div class="container">
+    <div class="row justify-content-center text-center mb-5">
+      <div class="col-lg-8">
+        <span class="cr-eyebrow">Why Mandsaur University</span>
+        <h2 class="cr-title">A Growing Academic Community With a Common Purpose</h2>
+        <p>
+          Mandsaur University is a growing academic community committed to advancing teaching,
+          research and societal impact. As part of this community, you get to contribute to new
+          knowledge, engage with emerging challenges, collaborate across disciplines and help shape
+          the future of higher education.
+        </p>
+      </div>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-3" *ngFor="let r of reasons">
+        <div class="cr-card">
+          <div class="cr-card-icon"><i class="bi" [ngClass]="r.icon"></i></div>
+          <h4>{{ r.title }}</h4>
+          <p>{{ r.text }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BENEFITS -->
+<section class="cr-section cr-light">
+  <div class="container">
+    <div class="text-center">
+      <span class="cr-eyebrow  ">Faculty &amp; Staff Benefits</span>
+      <h2 class="cr-title cr-white">What You Get When You Join Us</h2>
+      <!-- <p class="cr-dark-text text-dark">Faculty and staff have access to:</p> -->
+    </div>
+    <div class="row g-3 mt-3">
+      <div class="col-md-6 col-lg-4" *ngFor="let b of benefits">
+        <div class="cr-perk"><i class="bi bi-check-lg"></i><span>{{ b }}</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- JOIN US -->
+<section class="cr-cta" id="join">
+  <div class="container text-center">
+    <span class="cr-eyebrow cr-eyebrow-light">Join Us</span>
+    <h2 class="cr-cta-title">Advance Your Expertise. Create Lasting Impact.</h2>
+    <p class="cr-cta-text">
+      Mandsaur University offers you a vibrant, supportive and enriching ecosystem to advance your
+      expertise, shape knowledge and create lasting impact. If you are an educator, researcher,
+      academic leader or professional who is passionate about shaping the future through
+      education, we would love to meet you.
+    </p>
+    <div class="d-flex flex-wrap justify-content-center gap-3">
+      <a [href]="'mailto:' + careerEmail" class="btn cr-btn-light">Email Your Profile</a>
+      <a [href]="'tel:' + careerPhone" class="btn cr-btn-ghost">Call: {{ careerPhone }}</a>
+    </div>
+  </div>
+</section>
+
+<app-newsletter-section></app-newsletter-section>
