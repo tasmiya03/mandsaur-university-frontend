@@ -1,7 +1,8 @@
 <!-- BANNER -->
-<section class="wc-banner">
-  <div class="container">
-    <nav class="wc-crumb" aria-label="breadcrumb"><a href="/">Home</a> / <span>Why Choose MU</span></nav>
+<section class="wc-banner"
+         [style.backgroundImage]="bg('linear-gradient(135deg, rgba(128,30,42,.94), rgba(192,107,117,.8))', img.banner)">
+  <div class="container position-relative">
+    <nav class="wc-crumb" aria-label="breadcrumb"><a routerLink="/">Home</a> / <span>Why Choose MU</span></nav>
     <h1 class="wc-banner-title">Why Choose MU?</h1>
     <p class="wc-banner-sub">
       Empowering students through academic excellence, innovation, industry collaborations, and
@@ -10,20 +11,47 @@
   </div>
 </section>
 
-<!-- HIGHLIGHTS -->
-<section class="wc-section wc-light">
+<!-- INTRO SPLIT -->
+<section class="wc-section">
   <div class="container">
+    <div class="row g-5 align-items-center">
+      <div class="col-lg-6">
+        <div class="wc-collage">
+          <div class="wc-photo wc-photo-big" role="img" aria-label="Mandsaur University campus"
+               [style.backgroundImage]="'url(' + img.campus + ')'"></div>
+          <div class="wc-photo wc-photo-small" role="img" aria-label="Students at Mandsaur University"
+               [style.backgroundImage]="'url(' + img.students + ')'"></div>
+          <div class="wc-badge"><b>{{ stats[0].target }}+</b><span>Years of legacy</span></div>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <span class="wc-eyebrow">Why Choose MU</span>
+        <h2 class="wc-title">A Legacy of Quality Education, Built for the Future</h2>
+        <p>
+          Empowering students through academic excellence, innovation, industry collaborations, and
+          research-driven learning.
+        </p>
+        <ul class="wc-points">
+          <li *ngFor="let p of intro"><i class="bi bi-check-lg"></i>{{ p }}</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HIGHLIGHTS -->
+<section class="wc-section wc-stats"
+         [style.backgroundImage]="bg('linear-gradient(rgba(143,16,27,.94), rgba(110,10,22,.96))', img.statsBg)">
+  <div class="container position-relative">
     <div class="wc-head">
-      <span class="wc-eyebrow">Why Choose MU</span>
-      <h2 class="wc-title">University Highlights</h2>
+      <span class="wc-eyebrow wc-eyebrow-light">Why Choose MU</span>
+      <h2 class="wc-title wc-white">University Highlights</h2>
     </div>
 
-    <div class="row row-cols-2 row-cols-md-3 row-cols-lg-5 g-3 g-lg-4">
+    <div class="row row-cols-2 row-cols-md-3 row-cols-lg-5 g-3">
       <div class="col" *ngFor="let s of stats">
         <div class="wc-stat">
-          <b class="wc-stat-value">
-            <span #counterEl [attr.data-target]="s.target">0</span>+
-          </b>
+          <b class="wc-stat-value"><span #counterEl [attr.data-target]="s.target">0</span>+</b>
           <span class="wc-stat-label">{{ s.label }}</span>
         </div>
       </div>
@@ -44,24 +72,30 @@
     </div>
     <div class="row g-4">
       <div class="col-md-6 col-lg-4" *ngFor="let f of features">
-        <div class="wc-feature">
-          <em>{{ f.no }}</em>
-          <h4>{{ f.title }}</h4>
-          <p>{{ f.text }}</p>
-        </div>
+        <article class="wc-feature">
+          <div class="wc-feature-img" role="img" [attr.aria-label]="f.title"
+               [style.backgroundImage]="'url(' + f.image + ')'">
+            <em>{{ f.no }}</em>
+          </div>
+          <div class="wc-feature-body">
+            <h4>{{ f.title }}</h4>
+            <p>{{ f.text }}</p>
+          </div>
+        </article>
       </div>
     </div>
   </div>
 </section>
 
 <!-- CTA -->
-<section class="wc-cta">
-  <div class="container text-center">
+<section class="wc-cta"
+         [style.backgroundImage]="bg('linear-gradient(135deg, rgb(143 16 27 / 51%), rgb(184 40 58 / 58%))', img.cta)">
+  <div class="container text-center position-relative">
     <h2 class="wc-cta-title">Shape Your Future with MU</h2>
     <p class="wc-cta-text">
       Join a university focused on academic excellence, innovation, research, and industry-ready education.
     </p>
-    <a [href]="applyUrl" class="btn wc-btn-light">Apply Now</a>
+    <a [routerLink]="applyUrl" class="btn wc-btn-light">Apply Now</a>
   </div>
 </section>
 

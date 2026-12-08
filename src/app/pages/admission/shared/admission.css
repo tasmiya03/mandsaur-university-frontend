@@ -1,5 +1,17 @@
 /* ---------- Hero ---------- */
-.adm-hero { background: linear-gradient(120deg, #8c1020, #c8606c); padding: 64px 0 72px; color: #fff; }
+.adm-hero { 
+     background: linear-gradient(90deg, #5b081bbd, #7d0f2799, #6e0f2438),url('/assets/img/banner3.jpeg') center / cover no-repeat;
+  /* padding: 100px 0 100px; */
+   color: #fff;
+min-height: 350px; 
+display: flex;
+justify-content: center;
+align-items: center;
+}
+.adm-pro-hero{
+  background: linear-gradient(90deg, #5b081bbd, #7d0f2799, #6e0f2438),url('/assets/img/banner4.jpg') center / cover no-repeat;
+min-height: 400px; 
+}
 .adm-hero .crumb { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; opacity: .85; }
 .adm-hero h1 { font-size:  55px; font-weight: 700; margin: .3em 0; }
 .adm-hero p { max-width: 560px; opacity: .92; margin-bottom: 22px; }

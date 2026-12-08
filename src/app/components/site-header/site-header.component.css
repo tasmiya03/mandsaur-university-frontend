@@ -4,7 +4,52 @@
 .nav-link { 
     color: #9e2730 !important;
 }
+/* ===== STICKY HEADER ===== */
 
+/* host element sticky hoga (parent = app-root / body) */
+.scrolled {
+  display: block;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* pehle ye relative tha, ab host sambhal raha hai */
+.site-header {
+  position: relative;
+  z-index: auto;
+}
+
+/* app-root block hona chahiye, warna sticky ka area chhota ho sakta hai */
+app-root {
+  display: block;
+}
+
+/* scroll ke baad shadow */
+app-site-header.scrolled .mainbar {
+  box-shadow: 0 4px 14px rgba(0, 0, 0, .18);
+}
+
+/* scroll par top bar collapse (header chhota ho jata hai, jagah bachti hai) */
+.site-header .topbar {
+  transition: max-height .3s ease, opacity .3s ease, padding .3s ease;
+  max-height: 200px;
+  overflow: hidden;
+}
+app-site-header.scrolled .topbar {
+  max-height: 0;
+  opacity: 0;
+  padding-top: 0;
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+/* mobile drawer ki height, header ke mutabiq */
+@media (max-width: 991px) {
+  .main-nav {
+    max-height: calc(100vh - 70px);
+  }
+}
 /* ================= RESPONSIVE HEADER ================= */
 
 /* desktop: submenu left me kholna jab right me jagah na ho */

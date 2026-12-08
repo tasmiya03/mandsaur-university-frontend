@@ -1,0 +1,199 @@
+<!-- Banner -->
+<section class="nd-hero" [style.--banner]="'url(' + post.cover + ')'">
+  <div class="container">
+    <div class="nd-eyebrow">{{ post.categories.join(' | ') }}</div>
+    <h1>{{ post.title }}</h1>
+    <div class="nd-meta">By {{ post.author }}<i></i>{{ post.date }}</div>
+  </div>
+</section>
+
+<!-- Article -->
+<article class="nd-article">
+  <div class="container">
+    <div class="row justify-content-center">
+
+      <!-- Share rail -->
+      <aside class="col-lg-1 d-none d-lg-block">
+        <div class="nd-rail">
+          <em>Share</em>
+          <button type="button" class="nd-sh" (click)="share('facebook')" aria-label="Share on Facebook"><i class="bi bi-facebook"></i></button>
+          <button type="button" class="nd-sh" (click)="share('twitter')" aria-label="Share on X"><i class="bi bi-twitter-x"></i></button>
+          <button type="button" class="nd-sh" (click)="share('linkedin')" aria-label="Share on LinkedIn"><i class="bi bi-linkedin"></i></button>
+          <button type="button" class="nd-sh" (click)="share('whatsapp')" aria-label="Share on WhatsApp"><i class="bi bi-whatsapp"></i></button>
+        </div>
+      </aside>
+
+      <div class="col-lg-9 col-xl-8">
+        <div class="nd-content">
+
+          <h3><span class="nd-num">1</span>About the Observance</h3>
+          <p>{{ post.about }}</p>
+          <div class="d-flex flex-wrap gap-3 my-3">
+            <div class="nd-dt"><b>Anti-Ragging Day</b>12th August 2026</div>
+            <div class="nd-dt"><b>Anti-Ragging Week</b>12th to 18th August 2026</div>
+          </div>
+
+          <h3><span class="nd-num">2</span>Activities During the Week</h3>
+          <div class="row g-3 my-2">
+            <div class="col-sm-6" *ngFor="let a of activities">
+              <div class="nd-card h-100"><b>{{ a.title }}</b><p>{{ a.text }}</p></div>
+            </div>
+          </div>
+          <div class="nd-tip">
+            <i class="bi bi-lightbulb"></i>
+            <div><strong>Zero tolerance:</strong> The university follows a zero-tolerance policy on ragging.</div>
+          </div>
+
+          <h3><span class="nd-num">3</span>Moments from the Week</h3>
+          <div class="nd-mos">
+            <button type="button" class="nd-t" *ngFor="let img of preview; let i = index"
+                    (click)="open(i)" [attr.aria-label]="'Open photo ' + (i + 1)">
+              <img [src]="img" [alt]="'Anti-Ragging Week photo ' + (i + 1)" loading="lazy">
+              <span class="nd-more" *ngIf="i === preview.length - 1">+{{ hiddenCount }} photos</span>
+            </button>
+          </div>
+          <p class="nd-cap">Select any photo to view the full set.</p>
+
+          <h3><span class="nd-num">4</span>Our Pledge</h3>
+          <p>{{ post.pledge }}</p>
+          <blockquote class="nd-quote">{{ post.quote }}</blockquote>
+
+          <div class="nd-cta">
+            <div>
+              <h5>Need help or want to report an incident?</h5>
+              <p class="mb-0">
+                Write to <a [href]="'mailto:' + post.helpEmail">{{ post.helpEmail }}</a> or call the national helpline
+                <a [href]="'tel:' + post.helpline">{{ post.helpline }}</a> (toll free).
+              </p>
+            </div>
+            <a routerLink="/contact" class="btn nd-btn-w">Contact Us</a>
+          </div>
+
+          <div class="nd-foot">
+            <div>
+              <strong class="me-2">Tags:</strong>
+              <a *ngFor="let t of post.tags" routerLink="/news" class="nd-tag">{{ t }}</a>
+            </div>
+            <div class="d-flex gap-2 d-lg-none">
+              <button type="button" class="nd-sh" (click)="share('facebook')" aria-label="Facebook"><i class="bi bi-facebook"></i></button>
+              <button type="button" class="nd-sh" (click)="share('twitter')" aria-label="X"><i class="bi bi-twitter-x"></i></button>
+              <button type="button" class="nd-sh" (click)="share('linkedin')" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></button>
+              <button type="button" class="nd-sh" (click)="share('whatsapp')" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></button>
+            </div>
+          </div>
+
+          <div class="nd-au">
+            <div class="nd-av">WS</div>
+            <div><b>{{ post.author }}</b><p class="mb-0">Announcements, events and achievements from across Mandsaur University.</p></div>
+          </div>
+
+          <div class="row nd-pn">
+            <a class="col-md-6" [routerLink]="prev.link"><small>&larr; Previous</small><b>{{ prev.title }}</b></a>
+            <a class="col-md-6 text-md-end" [routerLink]="next.link"><small>Next &rarr;</small><b>{{ next.title }}</b></a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</article>
+
+<!-- Similar posts -->
+<section class="nd-sec">
+  <div class="container">
+
+    <div class="nd-head">
+      <div>
+        <h2>Similar posts</h2>
+        <p class="nd-sub">More from campus.</p>
+      </div>
+
+      <div class="nd-swiper-controls">
+        <button class="nd-swiper-prev" type="button">
+          <i class="bi bi-arrow-left"></i>
+        </button>
+
+        <button class="nd-swiper-next" type="button">
+          <i class="bi bi-arrow-right"></i>
+        </button>
+      </div>
+    </div>
+
+    <swiper-container
+      *ngIf="showSlider"
+      class="similar-swiper"
+      slides-per-view="3"
+      space-between="24"
+      speed="700"
+      loop="true"
+      autoplay-delay="3500"
+      autoplay-disable-on-interaction="false"
+      navigation="true"
+      init="true"
+      breakpoints='{"0":{"slidesPerView":1,"spaceBetween":15},"576":{"slidesPerView":2,"spaceBetween":20},"992":{"slidesPerView":3,"spaceBetween":24}}'
+    >
+
+      <swiper-slide *ngFor="let s of similar">
+        <a class="nd-pc h-100" [routerLink]="s.link">
+          <img [src]="s.image" [alt]="s.title" loading="lazy">
+
+          <div class="nd-pc-b">
+            <h4>{{ s.title }}</h4>
+            <span>By {{ s.author }} &middot; {{ s.date }}</span>
+          </div>
+        </a>
+      </swiper-slide>
+
+    </swiper-container>
+
+  </div>
+</section>
+
+<!-- Leave a reply -->
+<section class="nd-sec nd-alt">
+  <div class="container nd-narrow">
+    <h2>Leave a reply</h2>
+    <p class="nd-sub">Your email address will not be published. Required fields are marked <span class="nd-req">*</span></p>
+
+    <form #f="ngForm" (ngSubmit)="submit(f)" novalidate *ngIf="!sent; else thanks">
+      <div class="mb-3">
+        <label for="c" class="form-label">Comment <span class="nd-req">*</span></label>
+        <textarea id="c" name="comment" rows="6" class="form-control" [(ngModel)]="reply.comment" required></textarea>
+      </div>
+      <div class="row g-3 mb-3">
+        <div class="col-md-4">
+          <label for="n" class="form-label">Name <span class="nd-req">*</span></label>
+          <input id="n" name="name" type="text" class="form-control" [(ngModel)]="reply.name" required>
+        </div>
+        <div class="col-md-4">
+          <label for="e" class="form-label">Email <span class="nd-req">*</span></label>
+          <input id="e" name="email" type="email" class="form-control" [(ngModel)]="reply.email" required email>
+        </div>
+        <div class="col-md-4">
+          <label for="w" class="form-label">Website</label>
+          <input id="w" name="website" type="text" class="form-control" [(ngModel)]="reply.website">
+        </div>
+      </div>
+      <div class="form-check mb-4">
+        <input id="r" name="remember" type="checkbox" class="form-check-input" [(ngModel)]="reply.remember">
+        <label for="r" class="form-check-label">Save my name, email, and website in this browser for the next time I comment.</label>
+      </div>
+      <button type="submit" class="btn nd-btn" [disabled]="f.invalid">Post Comment</button>
+    </form>
+    <ng-template #thanks><p class="nd-ok">Thanks. Your comment has been submitted for review.</p></ng-template>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div class="nd-lb" *ngIf="active !== null" (click)="close()" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <button type="button" class="nd-cb nd-x" (click)="close()" aria-label="Close">&#10005;</button>
+  <button type="button" class="nd-cb nd-p" (click)="step(-1); $event.stopPropagation()" aria-label="Previous photo">&lsaquo;</button>
+  <button type="button" class="nd-cb nd-n" (click)="step(1); $event.stopPropagation()" aria-label="Next photo">&rsaquo;</button>
+  <img [src]="gallery[active]" [alt]="'Photo ' + (active + 1) + ' of ' + gallery.length" (click)="$event.stopPropagation()">
+  <div class="nd-ct" (click)="$event.stopPropagation()">{{ active + 1 }} / {{ gallery.length }}</div>
+  <div class="nd-th" (click)="$event.stopPropagation()">
+    <button type="button" *ngFor="let g of gallery; let i = index" [class.on]="i === active" (click)="open(i)" [attr.aria-label]="'Photo ' + (i + 1)">
+      <img [src]="g" alt="">
+    </button>
+  </div>
+</div>

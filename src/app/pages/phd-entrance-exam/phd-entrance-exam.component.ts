@@ -15,7 +15,7 @@ export class PhdEntranceExamComponent {
   banner = {
     title: 'Take the first step towards doctoral research',
     subtitle: 'Applications are invited for admission in the Ph.D. program in the following departments for the session July 2026.',
-    image: 'assets/img/research-intro.jpg' // replace with a real image from the live site
+    image: 'assets/img/banner.jpg' // replace with a real image from the live site
   };
 
   // "Link course wise" -> The Syllabus

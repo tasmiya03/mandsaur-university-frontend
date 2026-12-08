@@ -10,8 +10,11 @@
 p { line-height: 1.8; }
 
 /* banner */
-.au-banner { padding: 80px 0 130px; background: linear-gradient(135deg, #801e2a, #c06b75); color: #fff; }
-.au-crumb { font-size: 12px; letter-spacing: .6px; text-transform: uppercase; opacity: .85; }
+.au-banner { padding: 80px 0 130px;
+       background : linear-gradient(90deg, #5b081b61, #7d0f273a, #6e0f2438),
+      url(/assets/img/about.jpg) center / cover no-repeat;
+  }
+.au-crumb { font-size: 12px; letter-spacing: .6px; text-transform: uppercase; opacity: .85; color: #fff; }
 .au-crumb a { color: #fff; text-decoration: none; }
 .au-crumb a:hover { text-decoration: underline; }
 .au-banner-title { font-size: clamp(32px, 5vw, 50px); font-weight: 700; line-height: 1.15; color: #fff; margin: 12px 0 0; }

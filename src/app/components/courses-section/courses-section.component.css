@@ -143,7 +143,7 @@
 }
 
 .mu-programmes{
-    background-image: url("https://ivy-school.thimpress.com/academic-university/wp-content/uploads/sites/32/2026/08/bg-new-programs.webp");
+    background-image: url("/assets/img/bg  -programs.webp");
     background-repeat: no-repeat;
     background-attachment: scroll;
     background-size: cover;
@@ -158,4 +158,76 @@ span.section-kicker{
   background: #941323;
   border-radius: 25px;
   padding: 0px 15px;
+}
+
+/* Swiper */
+.mu-programme-swiper {
+  padding: 8px 4px 52px;          /* neeche pagination ke liye jagah */
+  --swiper-theme-color: #941323;
+  --swiper-navigation-size: 18px;
+  --swiper-pagination-bullet-inactive-color: #941323;
+  --swiper-pagination-bullet-inactive-opacity: .25;
+}
+
+.mu-programme-swiper swiper-slide {
+  height: auto;                   /* sab cards barabar height ke */
+  display: flex;
+}
+
+.mu-programme-swiper .mu-programme-card {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.mu-programme-swiper .mu-programme-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.mu-programme-swiper .mu-programme-content p {
+  flex: 1;
+  min-height: 0;
+}
+
+.mu-programme-swiper .mu-programme-content h3 {
+  min-height: 56px;               /* 2-line titles (e.g. Journalism & Mass Communication) ke liye */
+}
+
+/* Arrows */
+.mu-programme-swiper::part(button-prev),
+.mu-programme-swiper::part(button-next) {
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 6px 18px rgba(80, 0, 15, .18);
+  top: 42%;
+  font-size: 25px;
+}
+
+.mu-programme-swiper::part(button-prev) { left: 6px; }
+.mu-programme-swiper::part(button-next) { right: 6px; }
+
+.mu-programme-swiper::part(button-prev),
+.mu-programme-swiper::part(button-next) {
+  width: 15px;
+  height: 15px;
+  padding: 10px;
+  border-radius: 50px;
+  background: #fff;
+  color: var(--mu-red);
+}
+
+.mu-programme-swiper::part(button-prev):after,
+.mu-programme-swiper::part(button-next):after {
+  font-size: 14px;
+  font-weight: bold;
+  color: #fff;
+}
+
+@media (max-width: 576px) {
+  .mu-programme-swiper::part(button-prev),
+  .mu-programme-swiper::part(button-next) { display: none; }
 }

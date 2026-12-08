@@ -4,7 +4,7 @@
 }
 .hero-slider {
   width: 100%;
-  height: 500px;
+  height: 550px;
   position: relative;
   overflow: hidden;
   background: #171a25;
@@ -147,3 +147,48 @@
 
 
 
+
+
+.hero-actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:6px; }
+
+.hero-btn-ghost {
+  background: transparent;
+  border: 2px solid #fff;
+  color: #fff;
+  cursor: pointer;
+  font-family: inherit;
+}
+.hero-btn-ghost:hover { background:#fff; color:#9b1c24; }
+
+/* Alumni stories (slide 3) */
+.hero-stories { display:flex; flex-wrap:wrap; gap:14px; margin:6px 0 22px; max-width:760px; }
+.story {
+  background: rgba(255,255,255,.14);
+  border: 1px solid rgba(255,255,255,.3);
+  backdrop-filter: blur(4px);
+  border-radius: 12px;
+  padding: 14px 16px;
+  width: 170px;
+  color: #fff;
+}
+.story b { display:block; font-size:.95rem; }
+.story small { opacity:.9; }
+.story-logos { display:flex; gap:6px; margin-bottom:10px; }
+.story-logo { height:26px; max-width:80px; object-fit:contain; background:#fff; padding:3px 8px; border-radius:6px; }
+
+@media (max-width: 576px) {
+  .story { width: calc(50% - 7px); }
+  .story:nth-child(n+3) { display:none; }   /* mobile par sirf 2 cards */
+}
+
+/* Brand film modal */
+.film-modal {
+  position: fixed; inset: 0; z-index: 2000;
+  background: rgba(0,0,0,.85);
+  display: grid; place-items: center;
+}
+.film-modal iframe { width: min(920px, 92vw); aspect-ratio: 16/9; border: 0; border-radius: 12px; }
+.film-close {
+  position: absolute; top: 16px; right: 22px;
+  background: none; border: 0; color: #fff; font-size: 2.2rem; line-height: 1; cursor: pointer;
+}

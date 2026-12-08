@@ -3,16 +3,25 @@ import {
   QueryList, ViewChildren, inject
 } from '@angular/core';
 import { CommonModule, isPlatformBrowser } from '@angular/common';
+import { RouterLink } from '@angular/router';
 import { NewsletterSectionComponent } from '../../components/newsletter-section/newsletter-section.component';
 @Component({
   selector: 'app-why-choose',
   standalone: true,
-  imports: [CommonModule,NewsletterSectionComponent],
+  imports: [CommonModule,NewsletterSectionComponent,RouterLink],
   templateUrl: './why-choose.component.html',
   styleUrls: ['./why-choose.component.css']
 })
 export class WhyChooseComponent implements AfterViewInit, OnDestroy {
-  applyUrl = '#';   // TODO: Apply Now ka link
+  applyUrl = '/admission/application-form';   // purana applyUrl = '#' hata do
+
+  img = {
+    banner: 'assets/img/banner5.jpg',
+    campus: 'assets/img/about.jpg',
+    students: 'assets/img/about2.jpg',
+    statsBg: 'assets/img/why/stats-bg.jpg',
+    cta: 'assets/img/cta.webp'
+  }; 
 
   stats = [
     { target: 32,    label: 'Years of legacy in educational sector' },
@@ -33,14 +42,36 @@ export class WhyChooseComponent implements AfterViewInit, OnDestroy {
     'Tie-Up with Various Industries for Placements'
   ];
 
-  features = [
-    { no: '01', title: 'Research Excellence',
-      text: '1500+ research papers, patents, journals, and faculty-authored books contributing to innovation.' },
-    { no: '02', title: 'Industry Collaboration',
-      text: 'Strong MoUs, live consultancy projects, and placement tie-ups with industries.' },
-    { no: '03', title: 'World-Class Infrastructure',
-      text: '100+ modern laboratories and a highly qualified faculty network supporting quality education.' }
+features = [
+  {
+    no: '01',
+    title: 'Research Excellence',
+    image: 'assets/img/why_choose.jpeg',
+    text: '1500+ research papers, patents, journals, and faculty-authored books contributing to innovation.'
+  },
+  {
+    no: '02',
+    title: 'Industry Collaboration',
+    image: 'assets/img/why_choose2.jpeg',
+    text: 'Strong MoUs, live consultancy projects, and placement tie-ups with industries.'
+  },
+  {
+    no: '03',
+    title: 'World-Class Infrastructure',
+   image: 'assets/img/why_choose3.jpg',
+    text: '100+ modern laboratories and a highly qualified faculty network supporting quality education.'
+  }
+];
+
+  intro = [
+    '50+ PhD Faculties and a 400+ Faculty Network',
+    '100+ Modern Labs and 1500+ Published Research Papers',
+    'Tie-Up with Various Industries for Placements'
   ];
+
+  bg(overlay: string, url: string): string {
+    return `${overlay}, url('${url}')`;
+  }
 
   /* ---------- Counter ---------- */
   private isBrowser = isPlatformBrowser(inject(PLATFORM_ID));

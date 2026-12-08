@@ -35,7 +35,7 @@ export class FooterComponent {
   quickLinks: FooterLink[] = [
     { label: 'Admissions',               routerLink: '/admission/admission-procedure' },
     { label: 'Placements',               routerLink: '/placements' },
-    { label: 'Examination Notifications', routerLink: '/examinations' },
+    { label: 'Examination Notifications', routerLink: '/examination-notification' },
     { label: 'RTI',                      routerLink: '/rti' },
     { label: 'Privacy Policy',           routerLink: '/privacy-policy' },
   ];

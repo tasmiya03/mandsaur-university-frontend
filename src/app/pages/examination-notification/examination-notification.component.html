@@ -1,0 +1,77 @@
+<!-- BANNER -->
+<section class="ex-banner">
+  <div class="container">
+    <nav class="ex-crumb" aria-label="breadcrumb">
+      <!-- <a routerLink="/">Home</a> / <span>Examination</span> / <span>Notification</span> -->
+    </nav>
+    <h1 class="ex-banner-title">Notification</h1>
+    <p class="ex-banner-sub">Examination time tables and result notifications.</p>
+  </div>
+</section>
+
+<div class="container">
+  <div class="ex-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="ex-side">
+      <h3>Notifications</h3>
+      <button *ngFor="let s of sections" type="button" class="ex-tab"
+              [class.active]="s === active" [attr.aria-pressed]="s === active"
+              (click)="select(s)">
+        <b>{{ s.label }}<small>{{ s.sub }}</small></b>
+        <em>{{ s.rows.length }}</em>
+      </button>
+    </aside>
+
+    <!-- PANEL -->
+    <section class="ex-panel">
+      <div class="ex-panel-head">
+        <h2>{{ active.title }}</h2>
+        <div class="ex-search">
+          <i class="bi bi-search"></i>
+          <input type="search" [(ngModel)]="query" placeholder="Search course e.g. BTech" aria-label="Search course">
+        </div>
+      </div>
+
+      <div class="ex-note" *ngIf="active.note">{{ active.note }}</div>
+
+      <div class="ex-table-wrap">
+        <table class="ex-table" *ngIf="filteredRows.length; else none">
+          <thead>
+            <tr *ngIf="active.kind === 'tt'">
+              <th>#</th><th>Course</th><th>Centre</th><th>Semester</th><th></th>
+            </tr>
+            <tr *ngIf="active.kind === 'rs'">
+              <th>#</th><th>Programme</th><th>Semester</th><th>Examination</th><th></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr *ngFor="let r of filteredRows; let i = index">
+              <td class="ex-no" data-l="#">{{ i + 1 }}</td>
+              <td class="ex-course" [attr.data-l]="active.kind === 'tt' ? 'Course' : 'Programme'">{{ r.course }}</td>
+
+              <ng-container *ngIf="active.kind === 'tt'; else resultCols">
+                <td data-l="Centre"><span class="ex-pill">{{ r.centre }}</span></td>
+                <td data-l="Semester"><span class="ex-pill">{{ r.sem }}</span></td>
+                <td data-l="">
+                  <a class="ex-dl" [href]="r.url" target="_blank" rel="noopener">Download PDF <i class="bi bi-download"></i></a>
+                </td>
+              </ng-container>
+
+              <ng-template #resultCols>
+                <td data-l="Semester"><span class="ex-pill">{{ r.sem }}</span></td>
+                <td data-l="Examination">{{ r.exam }}</td>
+                <td data-l="">
+                  <a class="ex-dl" [href]="r.url" target="_blank" rel="noopener">View Result <i class="bi bi-arrow-up-right"></i></a>
+                </td>
+              </ng-template>
+            </tr>
+          </tbody>
+        </table>
+
+        <ng-template #none><div class="ex-empty">No notifications match your search.</div></ng-template>
+      </div>
+    </section>
+
+  </div>
+</div>

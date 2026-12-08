@@ -1,4 +1,4 @@
-<section class="hero-slider"  *ngIf="showSlider">
+<section class="hero-slider" *ngIf="showSlider">
   <swiper-container
     class="hero-swiper"
     slides-per-view="1"
@@ -13,46 +13,54 @@
     grab-cursor="true">
 
     <swiper-slide *ngFor="let banner of banners">
-
-      <div
-        class="hero-slide"
-        [style.background-image]="'url(' + banner.image + ')'">
-
+      <div class="hero-slide" [style.background-image]="'url(' + banner.image + ')'">
         <div class="hero-overlay"></div>
 
         <div class="container hero-content">
-
           <div class="hero-copy">
 
-            <span class="hero-eyebrow">
-              {{ banner.eyebrow }}
-            </span>
-
+            <span class="hero-eyebrow">{{ banner.eyebrow }}</span>
             <h1>{{ banner.title }}</h1>
- 
 
-            <a 
+            <!-- Alumni stories (sirf slide 3) -->
+            <div class="hero-stories" *ngIf="banner.stories?.length">
+              <div class="story" *ngFor="let s of banner.stories">
+                <div class="story-logos">
+                  <img *ngFor="let l of s.logos" [src]="l" [alt]="s.placed" class="story-logo">
+                </div>
+                <b>{{ s.name }}</b>
+                <small>Placed in {{ s.placed }}</small>
+              </div>
+            </div>
 
-              [routerLink]="banner.link"
-              class="hero-btn">
+            <div class="hero-actions">
+              <!-- Internal link -->
+              <a *ngIf="banner.link && !banner.external" [routerLink]="banner.link" class="hero-btn">
+                {{ banner.button }} <i class="bi bi-arrow-right"></i>
+              </a>
 
-              {{ banner.button }}
-              <i class="bi bi-arrow-right"></i>
-            </a>
+              <!-- External link (virtual tour) -->
+              <a *ngIf="banner.link && banner.external" [href]="banner.link" target="_blank" rel="noopener" class="hero-btn">
+                {{ banner.button }} <i class="bi bi-arrow-right"></i>
+              </a>
 
-             
+              <!-- Brand film (sirf slide 1) -->
+              <button *ngIf="banner.film" type="button" class="hero-btn hero-btn-ghost" (click)="openFilm()">
+                <i class="bi bi-play-circle-fill"></i> Brand Film
+              </button>
+            </div>
 
           </div>
-
         </div>
-
       </div>
-
     </swiper-slide>
-
   </swiper-container>
-
 </section>
 
-
-
+<!-- Brand film modal -->
+<!-- <div class="film-modal" *ngIf="filmOpen" (click)="closeFilm()">
+  <button type="button" class="film-close" aria-label="Close video" (click)="closeFilm()">&times;</button>
+  <iframe [src]="filmUrl" title="Mandsaur University brand film"
+          allow="autoplay; encrypted-media; fullscreen" allowfullscreen
+          (click)="$event.stopPropagation()"></iframe> -->
+<!-- </div> -->

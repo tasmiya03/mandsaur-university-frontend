@@ -39,7 +39,7 @@
         autoplay-delay="3500"
         autoplay-disable-on-interaction="false"
         navigation="true"
-        pagination="true"
+        pagination="false"
         pagination-clickable="true"
         breakpoints='{
           "0": {
@@ -63,8 +63,7 @@
 
             <!-- Image -->
             <a
-              [href]="item.link"
-              target="_blank"
+              [routerLink]="item.link" 
               rel="noopener noreferrer"
               class="mu-news-image-link"
             >
@@ -97,8 +96,7 @@
 
               <h3>
                 <a
-                  [href]="item.link"
-                  target="_blank"
+                [routerLink]="item.link" 
                   rel="noopener noreferrer"
                 >
                   {{ item.title }}
@@ -106,8 +104,7 @@
               </h3>
 
               <a
-                [href]="item.link"
-                target="_blank"
+                [routerLink]="item.link" 
                 rel="noopener noreferrer"
                 class="mu-news-read-more"
               >

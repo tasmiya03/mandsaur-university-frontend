@@ -14,7 +14,8 @@ import { WhyChooseComponent } from './pages/why-choose/why-choose.component';
 import { LoginComponent } from './pages/account/login/login.component';
 import { RegisterComponent } from './pages/account/register/register.component';
 import { ForgotPasswordComponent } from './pages/account/forgot-password/forgot-password.component';
-
+import { NewsDetailComponent } from './pages/news-detail/news-detail.component';
+import { ExaminationNotificationComponent } from './pages/examination-notification/examination-notification.component';
 
 
 export const routes: Routes = [
@@ -33,5 +34,7 @@ export const routes: Routes = [
   { path: 'login', component: LoginComponent, pathMatch: 'full' },
   { path: 'register', component: RegisterComponent, pathMatch: 'full' },
   { path: 'forgot-password', component: ForgotPasswordComponent, pathMatch: 'full' },
+  { path: 'news-detail', component: NewsDetailComponent, pathMatch: 'full' },
+  { path: 'examination-notification', component: ExaminationNotificationComponent, pathMatch: 'full' },
 
 ];

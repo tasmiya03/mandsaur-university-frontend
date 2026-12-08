@@ -1,4 +1,4 @@
-import { Component, HostListener } from '@angular/core';
+import { Component, HostListener, HostBinding  } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { RouterLink } from '@angular/router';
 import { TopBarComponent } from '../top-bar/top-bar.component';
@@ -13,6 +13,19 @@ import { MegaMenuComponent, MenuItem } from '../mega-menu/mega-menu.component';
 }
 )
 export class SiteHeaderComponent {
+    @HostBinding('class.scrolled') scrolled = false;
+
+  @HostListener('window:scroll')
+  onWindowScroll() {
+    const y = window.scrollY || document.documentElement.scrollTop;
+
+    // hysteresis: top bar collapse hone par layout hilne se flicker na ho
+    if (!this.scrolled && y > 80) {
+      this.scrolled = true;
+    } else if (this.scrolled && y < 10) {
+      this.scrolled = false;
+    }
+  }
   activeMenu = ' '; mobileOpen = false; searchOpen = false; darkMode = false;
   menus: MenuItem[] = [
 

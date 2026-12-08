@@ -1,4 +1,11 @@
-.dept-hero { background: linear-gradient(120deg, #8c1020, #c8606c); padding: 56px 0 64px; }
+.dept-hero[_ngcontent-ng-c3273067389] {
+    background: linear-gradient(
+      120deg,
+      #8c1020,
+      #c8606c);
+    padding: 56px 0 64px;
+    background: linear-gradient(90deg, #5b081bbd, #7d0f2799, #6e0f2438),url('/assets/img/banner.jpg') center / cover no-repeat;
+}
 .btn { cursor: pointer; }
 a.btn.btn-light.fw-bold.me-2 {
     font-weight: 400;
