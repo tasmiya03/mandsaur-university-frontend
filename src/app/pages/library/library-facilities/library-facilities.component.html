@@ -1,0 +1,73 @@
+
+<section class="lb-section">
+  <div class="container">
+
+    <div class="lb-head">
+      <span class="lb-eyebrow">Facilities</span>
+      <h2 class="lb-title">Spaces and Services for Every Learner</h2>
+    </div>
+
+    <!-- Library Facilities Slider -->
+    <div class="lb-slider-wrapper">
+
+      <swiper-container
+        *ngIf="showSlider"
+        class="lb-swiper"
+        slides-per-view="3"
+        space-between="24"
+        speed="800"
+        loop="true"
+        autoplay-delay="3500"
+        autoplay-disable-on-interaction="false"
+        navigation="true"
+        pagination="false"
+        breakpoints='{
+          "0": {
+            "slidesPerView": 1,
+            "spaceBetween": 15
+          },
+          "576": {
+            "slidesPerView": 2,
+            "spaceBetween": 18
+          },
+          "992": {
+            "slidesPerView": 3,
+            "spaceBetween": 24
+          }
+        }'
+      >
+
+        <swiper-slide *ngFor="let f of facilities">
+
+          <article class="lb-sc h-100">
+
+            <div
+              class="lb-sc-img"
+              role="img"
+              [attr.aria-label]="f.title"
+              [style.backgroundImage]="'url(' + f.image + ')'">
+
+              <em>{{ f.no }}</em>
+
+            </div>
+
+            <div class="lb-sc-body">
+
+              <h4>{{ f.title }}</h4>
+
+              <p>{{ f.text }}</p>
+
+              <span class="lb-tag">{{ f.tag }}</span>
+
+            </div>
+
+          </article>
+
+        </swiper-slide>
+
+      </swiper-container>
+
+    </div>
+
+  </div>
+</section>

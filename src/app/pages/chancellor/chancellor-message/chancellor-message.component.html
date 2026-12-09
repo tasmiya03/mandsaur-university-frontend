@@ -1,0 +1,37 @@
+<section class="ch-section">
+  <div class="container">
+    <div class="row g-5 align-items-start">
+
+      <!-- portrait -->
+      <div class="col-lg-4">
+        <aside class="ch-portrait">
+          <div class="ch-photo" role="img" [attr.aria-label]="name"
+               [style.backgroundImage]="'url(' + photo + ')'"></div>
+          <div class="ch-name">
+            <b>{{ name }}</b>
+            <span>{{ designation }}</span>
+          </div>
+        </aside>
+      </div>
+
+      <!-- message -->
+      <div class="col-lg-8">
+        <article>
+          <span class="ch-eyebrow">Chancellor's Message</span>
+          <h2 class="ch-title">{{ heading }}</h2>
+
+          <p class="ch-lead">{{ lead }}</p>
+          <p *ngFor="let p of paragraphs">{{ p }}</p>
+
+          <div class="ch-quote"><b>{{ closing }}</b></div>
+
+          <div class="ch-sig">
+            <em>{{ signature }}</em>
+            <span>{{ designation }}</span>
+          </div>
+        </article>
+      </div>
+
+    </div>
+  </div>
+</section>

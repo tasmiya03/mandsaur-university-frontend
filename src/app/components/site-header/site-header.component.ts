@@ -465,7 +465,7 @@ export class SiteHeaderComponent {
             { label: 'Fees', path: '/admissions/fees' },
             { label: 'Admission Schedule', path: '/admissions/schedule' },
             { label: 'Cancellation Policy', path: '/admissions/cancellation-policy' },
-            { label: 'Admission CTA', path: '/admissions/apply' }
+            // { label: 'Admission CTA', path: '/admissions/apply' }
           ]
         }
       ]

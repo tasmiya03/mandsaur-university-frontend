@@ -1,0 +1,7 @@
+<div class="container">
+  <div class="row row-cols-2 row-cols-md-3 row-cols-lg-6 g-3 lb-stats">
+    <div class="col" *ngFor="let s of stats">
+      <div class="lb-stat"><b>{{ s.value }}</b><span>{{ s.label }}</span></div>
+    </div>
+  </div>
+</div>

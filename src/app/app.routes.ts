@@ -16,7 +16,9 @@ import { RegisterComponent } from './pages/account/register/register.component';
 import { ForgotPasswordComponent } from './pages/account/forgot-password/forgot-password.component';
 import { NewsDetailComponent } from './pages/news-detail/news-detail.component';
 import { ExaminationNotificationComponent } from './pages/examination-notification/examination-notification.component';
-
+import { LibraryComponent } from './pages/library/library/library.component';
+import { ChancellorComponent } from './pages/chancellor/chancellor/chancellor.component';
+import { ScholarshipsAidsComponent } from './pages/scholarship/scholarships-aids/scholarships-aids.component';
 
 export const routes: Routes = [
   { path: '', component: HomeComponent, pathMatch: 'full' },
@@ -36,5 +38,8 @@ export const routes: Routes = [
   { path: 'forgot-password', component: ForgotPasswordComponent, pathMatch: 'full' },
   { path: 'news-detail', component: NewsDetailComponent, pathMatch: 'full' },
   { path: 'examination-notification', component: ExaminationNotificationComponent, pathMatch: 'full' },
+  { path: 'life/library', component: LibraryComponent, pathMatch: 'full' },
+  { path: 'about/chancellor-message', component: ChancellorComponent, pathMatch: 'full' },
+  { path: 'admissions/scholarships', component: ScholarshipsAidsComponent, pathMatch: 'full' },
 
 ];

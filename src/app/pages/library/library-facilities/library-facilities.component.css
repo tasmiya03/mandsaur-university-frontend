@@ -1,0 +1,79 @@
+.lb-skel { min-height: 460px; border-radius: 18px; background: rgba(200, 25, 46, .05); }
+
+swiper-container {
+  display: block;               /* neeche dots ke liye jagah */
+  --swiper-navigation-size: 18px;
+  --swiper-pagination-color: #c8192e;
+  --swiper-pagination-bullet-inactive-color: #8f101b;
+  --swiper-pagination-bullet-inactive-opacity: .25;
+  --swiper-pagination-bullet-size: 10px;
+  --swiper-pagination-bullet-horizontal-gap: 5px;
+}
+swiper-slide { height: auto; }
+
+/* Swiper ke apne prev / next buttons ka design */
+swiper-container::part(button-prev),
+swiper-container::part(button-next) { 
+  margin-top: 0;
+  border-radius: 50%;
+  background: #fff;
+  color: #c8192e;
+  border: 1.5px solid #c8192e;
+  box-shadow: 0 8px 22px rgba(143, 16, 27, .2);
+  transition: background .2s ease, color .2s ease;
+}
+swiper-container::part(button-prev) { left: 14px; }
+swiper-container::part(button-next) { right: 14px; }
+swiper-container::part(button-prev):hover,
+swiper-container::part(button-next):hover { background: #c8192e; color: #fff; }
+
+.lb-swiper::part(button-prev),
+.lb-swiper::part(button-next) {
+  width: 15px;
+  height: 15px;
+  padding: 10px;
+  border-radius: 50px;
+  background: var(--mu-red);
+  color: #fff;
+}
+
+.lb-swiper::part(button-prev):after,
+.lb-swiper::part(button-next):after {
+  font-size: 14px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.lb-swiper::part(pagination) {
+  bottom: 5px;
+}
+
+.lb-swiper::part(bullet-active) {
+  background: var(--mu-red);
+}
+/* active dot lamba pill */
+swiper-container::part(bullet-active) { width: 26px; border-radius: 6px; background: #c8192e; opacity: 1; }
+
+@media (max-width: 640px) {
+  swiper-container::part(button-prev),
+  swiper-container::part(button-next) { width: 38px; height: 38px; }
+}
+
+/* card */
+.lb-sc {
+  height: 100%; display: flex; flex-direction: column;
+  background: #fff; border: 1px solid var(--lb-border);
+  border-radius: 18px; overflow: hidden;
+  box-shadow: 0 8px 30px rgba(143, 16, 27, .1);
+  transition: box-shadow .25s ease;
+}
+.lb-sc:hover { box-shadow: 0 18px 44px rgba(143, 16, 27, .15); }
+.lb-sc-img { position: relative; flex: 0 0 auto; aspect-ratio: 16 / 10; background-color: #7a1420; background-size: cover; background-position: center; }
+.lb-sc-img em {
+  position: absolute; left: 16px; top: 16px;
+  font-style: normal; font-weight: 700; font-size: 14px;
+  background: var(--lb-primary); color: #fff; border-radius: 50px; padding: 5px 14px;
+}
+.lb-sc-body { flex: 1; display: flex; flex-direction: column; align-items: flex-start; padding: 24px 26px 28px; }
+.lb-sc-body h4 { font-size: 19px; font-weight: 600; color: var(--lb-dark); margin-bottom: 12px; }
+.lb-sc-body p { flex: 1; font-size: 14px; margin: 0 0 16px; }

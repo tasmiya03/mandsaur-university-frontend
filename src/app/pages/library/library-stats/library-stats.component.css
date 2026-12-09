@@ -1,0 +1,8 @@
+.lb-stats { margin-top: -52px; position: relative; z-index: 4; }   /* banner par overlap */
+.lb-stat {
+  height: 100%; background: #fff; border: 1px solid var(--lb-border);
+  border-radius: 14px; padding: 20px 14px; text-align: center;
+  box-shadow: 0 14px 34px rgba(143, 16, 27, .1);
+}
+.lb-stat b { display: block; font-size: 26px; font-weight: 700; color: var(--lb-dark); line-height: 1.2; }
+.lb-stat span { display: block; margin-top: 6px; font-size: 12px; line-height: 1.4; }

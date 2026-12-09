@@ -1,0 +1,20 @@
+<section class="lb-hero" (mouseenter)="pause()" (mouseleave)="play()">
+  <div class="lb-slide" *ngFor="let s of slides; let i = index"
+       [class.active]="i === index"
+       [style.backgroundImage]="'url(' + s.image + ')'"
+       role="img" [attr.aria-label]="s.alt" [attr.aria-hidden]="i !== index"></div>
+  <div class="lb-overlay"></div>
+
+  <div class="container lb-hero-content">
+    <!-- <nav class="lb-crumb" aria-label="breadcrumb"><a routerLink="/">Home</a> / <span>Central Library</span></nav> -->
+    <h1 class="lb-hero-title">Central Library</h1>
+    <p class="lb-hero-quote">“Seek Knowledge, Seek truth”</p>
+  </div>
+
+  <button type="button" class="lb-arrow lb-prev" (click)="prev()" aria-label="Previous slide"><i class="bi bi-chevron-left"></i></button>
+  <button type="button" class="lb-arrow lb-next" (click)="next()" aria-label="Next slide"><i class="bi bi-chevron-right"></i></button>
+  <div class="lb-dots">
+    <button *ngFor="let s of slides; let i = index" type="button"
+            [class.active]="i === index" (click)="go(i)" [attr.aria-label]="'Go to slide ' + (i + 1)"></button>
+  </div>
+</section>

@@ -1,0 +1,306 @@
+<!-- SCHOLARSHIP HERO -->
+<section class="sa-hero">
+    <div class="container sa-hero-container">
+        <div class="sa-hero-content">
+            <span class="sa-eyebrow">STUDENT SUPPORT · MANDSAUR UNIVERSITY</span>
+            <h1>
+                Your Dreams.
+                <span>Our Support.</span>
+                A Brighter Future.
+            </h1>
+            <p>
+                Discover scholarship opportunities and financial assistance
+                options that can support your educational journey at
+                Mandsaur University.
+            </p>
+            <div class="sa-hero-actions">
+                <a href="#scholarship-support" class="sa-btn sa-btn-white">
+                    EXPLORE OPPORTUNITIES
+                    <i class="bi bi-arrow-up-right"></i>
+                </a>
+                <a href="#scholarship-guidance" class="sa-btn sa-btn-outline">
+                    KNOW MORE
+                    <i class="bi bi-arrow-down"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="sa-hero-visual">
+            <div class="sa-hero-circle"></div>
+
+            <div class="sa-hero-card">
+                <span class="sa-hero-card-icon">
+                    <i class="bi bi-mortarboard"></i>
+                </span>
+
+                <span class="sa-hero-card-label">INVEST IN YOUR FUTURE</span>
+
+                <h3>
+                    Every dream
+                    deserves an
+                    opportunity.
+                </h3>
+                <span class="sa-hero-card-line"></span>
+                <span class="sa-hero-card-bottom">DREAM · LEARN · LEAD</span>
+            </div>
+            <span class="sa-hero-decoration sa-decoration-one"></span>
+            <span class="sa-hero-decoration sa-decoration-two"></span>
+        </div>
+        <div class="sa-hero-bottom">
+            <span>01 — STUDENT FINANCIAL SUPPORT</span>
+            <span>MANDSAUR UNIVERSITY</span>
+        </div>
+    </div>
+</section>
+
+
+<!-- INTRODUCTION -->
+<section class="sa-intro section-space">
+    <div class="container">
+
+        <div class="row align-items-center g-5">
+
+            <div class="col-lg-5">
+
+                <span class="sa-kicker">SCHOLARSHIPS & AIDS</span>
+
+                <h2 class="sa-heading">
+                    Education opens doors.
+                    <span>Support helps you walk through them.</span>
+                </h2>
+            </div>
+
+            <div class="col-lg-7">
+
+                <p class="sa-intro-text">
+                    At Mandsaur University, we believe that access to education
+                    creates opportunities for a better future. Scholarship
+                    programmes and financial assistance schemes can help
+                    eligible students continue their academic journey with
+                    greater confidence.
+                </p>
+
+                <p class="sa-intro-text">
+                    Students are encouraged to explore applicable scholarship
+                    opportunities, understand the eligibility requirements
+                    and refer to the respective official portals for complete
+                    information.
+                </p>
+
+                <a routerLink="/admissions" class="sa-text-link">
+                    Explore Admissions
+                    <i class="bi bi-arrow-up-right"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- SCHOLARSHIP SUPPORT -->
+<section class="sa-support section-space" id="scholarship-support">
+    <div class="container">
+
+        <div class="sa-section-heading">
+
+            <div>
+                <span class="sa-kicker">OPPORTUNITIES THAT MATTER</span>
+
+                <h2 class="sa-heading">
+                    Find the support
+                    <span>that moves you forward.</span>
+                </h2>
+            </div>
+
+            <p>
+                Explore different avenues of scholarship support
+                and discover opportunities relevant to your academic journey.
+            </p>
+
+        </div>
+
+
+        <div class="row g-4">
+
+            <div class="col-md-6 col-lg-4" *ngFor="let item of supportAreas">
+
+                <article class="sa-support-card">
+
+                    <div class="sa-card-top">
+                        <span class="sa-card-number">{{ item.no }}</span>
+
+                        <span class="sa-card-icon">
+                            <i class="bi" [ngClass]="item.icon"></i>
+                        </span>
+                    </div>
+
+                    <div class="sa-card-content">
+
+                        <h3>{{ item.title }}</h3>
+
+                        <p>{{ item.text }}</p>
+
+                        <a href="#scholarship-guidance" class="sa-card-link">
+                            KNOW MORE
+                            <i class="bi bi-arrow-up-right"></i>
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- MAROON FEATURE SECTION -->
+<section class="sa-feature">
+
+    <div class="container">
+
+        <div class="row align-items-center g-5">
+
+            <div class="col-lg-6">
+
+                <span class="sa-feature-kicker">
+                    YOUR FUTURE MATTERS
+                </span>
+
+                <h2>
+                    Focus on learning.
+                    <span>We'll help you find the way.</span>
+                </h2>
+
+                <p>
+                    Understanding scholarship options is an important step
+                    towards planning your education. Explore the available
+                    schemes and check the official eligibility conditions
+                    before submitting an application.
+                </p>
+
+                <a href="http://scholarshipportal.mp.nic.in" target="_blank" rel="noopener noreferrer"
+                    class="sa-btn sa-btn-white">
+
+                    EXPLORE MP SCHOLARSHIP PORTAL
+                    <i class="bi bi-arrow-up-right"></i>
+
+                </a>
+
+            </div>
+
+            <div class="col-lg-6">
+
+                <div class="sa-feature-visual">
+
+                    <div class="sa-feature-circle"></div>
+
+                    <div class="sa-feature-symbol">
+                        <i class="bi bi-mortarboard"></i>
+                    </div>
+
+                    <div class="sa-feature-caption">
+                        <span>YOUR JOURNEY</span>
+                        <strong>STARTS WITH AN OPPORTUNITY.</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- HOW TO EXPLORE -->
+<section class="sa-guidance section-space" id="scholarship-guidance">
+
+    <div class="container">
+
+        <div class="sa-section-heading">
+
+            <div>
+                <span class="sa-kicker">GETTING STARTED</span>
+
+                <h2 class="sa-heading">
+                    Explore. Understand.
+                    <span>Take the next step.</span>
+                </h2>
+            </div>
+
+            <p>
+                A few simple steps can help you identify scholarship
+                opportunities and understand the application process.
+            </p>
+
+        </div>
+
+
+        <div class="sa-guidance-list">
+
+            <div class="sa-guidance-item" *ngFor="let item of benefits; let i = index">
+
+                <span class="sa-guidance-number">
+                    0{{ i + 1 }}
+                </span>
+
+                <p>{{ item }}</p>
+
+                <i class="bi bi-arrow-up-right"></i>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FINAL CTA -->
+<section class="sa-cta">
+
+    <div class="container">
+
+        <div class="sa-cta-inner">
+
+            <div class="sa-cta-content">
+
+                <span>TAKE YOUR NEXT STEP</span>
+
+                <h2>
+                    Dream. Learn. Lead.
+                </h2>
+
+                <p>
+                    Your educational journey begins with an opportunity.
+                    Explore admissions and take the next step towards your future.
+                </p>
+
+                <a routerLink="/admissions" class="sa-btn sa-btn-white">
+                    EXPLORE ADMISSIONS
+                    <i class="bi bi-arrow-up-right"></i>
+                </a>
+
+            </div>
+
+            <div class="sa-cta-mark">
+                <i class="bi bi-mortarboard"></i>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>

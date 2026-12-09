@@ -1,0 +1,26 @@
+<section class="lb-section">
+  <div class="container">
+    <div class="row g-5 align-items-center">
+      <div class="col-lg-7">
+        <span class="lb-eyebrow">About the Library</span>
+        <h2 class="lb-title">The Soul of Academics at Mandsaur University</h2>
+        <p>
+          The University has a well stocked Central Library, fully automated and computerized, and
+          linked with national and international networks through internet and LAN.
+        </p>
+        <p>
+          It is designed to meet the information needs of users with an aim of providing “Anytime,
+          Anywhere Access” to information, and supports the university in building excellence in
+          academics and research as an established knowledge hub.
+        </p>
+        <ul class="lb-points">
+          <li *ngFor="let h of highlights"><i class="bi bi-check-lg"></i>{{ h }}</li>
+        </ul>
+      </div>
+      <div class="col-lg-5">
+        <div class="lb-photo" role="img" aria-label="Central Library interior"
+             [style.backgroundImage]="'url(' + image + ')'"></div>
+      </div>
+    </div>
+  </div>
+</section>

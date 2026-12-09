@@ -1,0 +1,7 @@
+.lb-chips { display: flex; flex-wrap: wrap; gap: 10px; }
+.lb-chip {
+  padding: 9px 18px; border-radius: 50px;
+  border: 1px solid var(--lb-border); background: #fff; color: var(--lb-dark);
+  font-size: 14px; font-weight: 500; transition: all .2s ease;
+}
+.lb-chip:hover { background: var(--lb-primary); color: #fff; border-color: var(--lb-primary); }

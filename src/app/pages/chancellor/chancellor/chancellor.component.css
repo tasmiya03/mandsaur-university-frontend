@@ -1,0 +1,18 @@
+:host {
+  --ch-primary: #c8192e;
+  --ch-dark: #8f101b;
+  --ch-light: #fff4f5;
+  --ch-text: #5b5b64;
+  --ch-border: rgba(200, 25, 46, .28);
+  display: block;
+  color: var(--ch-text);
+  font-family: 'Poppins', system-ui, sans-serif;
+}
+p { line-height: 1.85; }
+
+.ch-section { padding: 90px 0; }
+.ch-light { background: var(--ch-light); }
+.ch-eyebrow { display: inline-block; font-size: 13px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--ch-primary); margin-bottom: 14px; }
+.ch-title { font-size: clamp(26px, 4vw, 38px); font-weight: 600; line-height: 1.25; color: var(--ch-dark); margin: 0 0 14px; }
+
+@media (max-width: 575px) { .ch-section { padding: 60px 0; } }

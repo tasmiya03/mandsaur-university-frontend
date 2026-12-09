@@ -1,0 +1,6 @@
+.lb-quote {
+  padding: 90px 0; text-align: center; color: #fff;
+  background: linear-gradient(rgba(143, 16, 27, .93), rgba(110, 10, 22, .95)), #5a0a12;
+}
+.lb-quote blockquote { margin: 0 auto; max-width: 760px; font-size: clamp(24px, 4vw, 38px); font-weight: 600; line-height: 1.35; }
+.lb-quote p { max-width: 640px; margin: 18px auto 0; opacity: .9; font-size: 15px; }
