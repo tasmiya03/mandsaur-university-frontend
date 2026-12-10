@@ -1,43 +1,22 @@
 
-import { Component } from '@angular/core';
-import { CommonModule } from '@angular/common';
-import { RouterLink } from '@angular/router';
-
+import { Component } from '@angular/core';  
+import { ScholarshipHeroComponent } from '../scholarship-hero/scholarship-hero.component';
+import { ScholarshipSupportComponent } from '../scholarship-support/scholarship-support.component';
+import { ScholarshipDownloadComponent } from '../scholarship-download/scholarship-download.component';
+import { ScholarshipStepsComponent } from '../scholarship-steps/scholarship-steps.component';
+import { ScholarshipCtaComponent } from '../scholarship-cta/scholarship-cta.component';
+import { NewsletterSectionComponent } from '../../../components/newsletter-section/newsletter-section.component';
 @Component({
   selector: 'app-scholarships-aids',
   standalone: true,
-  imports: [CommonModule, RouterLink],
+  imports: [ScholarshipHeroComponent, ScholarshipSupportComponent, ScholarshipDownloadComponent,
+    ScholarshipStepsComponent,ScholarshipCtaComponent,NewsletterSectionComponent
+  ],
   templateUrl: './scholarships-aids.component.html',
   styleUrls: ['./scholarships-aids.component.css']
 })
 export class ScholarshipsAidsComponent {
 
-  supportAreas = [
-    {
-      no: '01',
-      icon: 'bi-award',
-      title: 'Merit-Based Opportunities',
-      text: 'Explore scholarship opportunities that recognise academic achievement and encourage students to pursue their educational goals.'
-    },
-    {
-      no: '02',
-      icon: 'bi-bank',
-      title: 'Government Scholarship Schemes',
-      text: 'Students can explore applicable government scholarship schemes and review their eligibility through the respective official portals.'
-    },
-    {
-      no: '03',
-      icon: 'bi-person-check',
-      title: 'Scholarship Guidance',
-      text: 'Get guidance on available scholarship opportunities, eligibility requirements and the application process.'
-    }
-  ];
 
-  benefits = [
-    'Explore scholarship opportunities relevant to your education.',
-    'Understand the eligibility requirements before applying.',
-    'Refer to official scholarship portals for scheme details.',
-    'Seek guidance when you need help with the application process.'
-  ];
-
+  
 }

@@ -32,6 +32,10 @@ a {
     text-decoration: none;
     color: inherit;
 }
+app-site-header.scrolled {
+    z-index: 9999;
+    position: relative;
+}
 .site-header {
     position: relative;
     z-index: 100;

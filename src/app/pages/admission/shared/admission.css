@@ -107,7 +107,7 @@ min-height: 400px;
   background: var(--mu-brand); color: #fff; font: 700 15px Georgia, serif;
   display: flex; align-items: center; justify-content: center;
 }
-.form-head h3 { font: 700 19px Georgia, serif; color: var(--mu-brand); margin: 0; }
+.form-head h3 { font: 700 19px sans-serif; color: var(--mu-brand); margin: 0; }
 .form-head small { display: block; color: #6b6b76; font-size: 12px; }
 .form-body { padding: 24px; }
 .form-card .form-label { font-size: 13px; font-weight: 600; margin-bottom: 4px; }

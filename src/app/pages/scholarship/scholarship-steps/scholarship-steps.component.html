@@ -1,0 +1,32 @@
+<section class="sc-section" id="apply">
+  <div class="container">
+    <div class="sc-head">
+      <span class="sc-eyebrow">How to Apply?</span>
+      <h2 class="sc-title">Applying for a scholarship is simple.</h2>
+    </div>
+
+    <div class="row g-4 sc-steps">
+      <div class="col-md-4" *ngFor="let s of steps; let i = index">
+        <div class="sc-step">
+          <i>{{ i + 1 }}</i>
+          <h4>{{ s.title }}</h4>
+          <p>{{ s.text }}</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="sc-help">
+      <div>
+        <b>Need guidance?</b>
+        <p>
+          Our admissions and support teams are always available to help you identify the
+          opportunities best suited to your profile.
+        </p>
+      </div>
+      <div class="sc-contact">
+        <a [href]="'tel:' + phone">Admission Cell: {{ phone }}</a>
+        <a [href]="'mailto:' + email">{{ email }}</a>
+      </div>
+    </div>
+  </div>
+</section>

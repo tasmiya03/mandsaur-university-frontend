@@ -1,0 +1,24 @@
+<section class="sc-hero" [style.backgroundImage]="background">
+  <div class="container position-relative">
+    <div class="row g-5 align-items-center">
+      <div class="col-lg-7">
+        <nav class="sc-crumb" aria-label="breadcrumb">
+          <!-- <a routerLink="/">Home</a> / <span>Admissions</span> / <span>Scholarships &amp; Aids</span> -->
+        </nav>
+        <h1 class="sc-hero-title">Worried about fees?</h1>
+        <p class="sc-hero-sub">Apply for a Scholarship and succeed with confidence.</p>
+        <div class="d-flex flex-wrap gap-3">
+          <a href="https://meu.edu.in/wp-content/uploads/2026/05/MU-Scholarship-2026-27_0001.pdf" target="_blank" class="sc-btn-white">Download Scholarship Details</a>
+          <a routerLink="/admission/admission-procedure" class="sc-btn-ghost">How to Apply</a>
+        </div>
+        <div class="sc-chips">
+          <span *ngFor="let c of chips">{{ c }}</span>
+        </div>
+      </div>
+      <div class="col-lg-5">
+        <div class="sc-hero-img" role="img" aria-label="Students at Mandsaur University"
+             [style.backgroundImage]="'url(' + image + ')'"></div>
+      </div>
+    </div>
+  </div>
+</section>

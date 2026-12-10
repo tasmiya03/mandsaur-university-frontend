@@ -1,0 +1,19 @@
+.sc-collage { position: relative; padding-bottom: 36px; }
+.sc-photo {
+  aspect-ratio: 4 / 4.3; border-radius: 24px;
+  background-color: #7a1420; background-size: cover; background-position: center;
+  box-shadow: 0 28px 64px rgba(143, 16, 27, .18);
+}
+.sc-badge {
+  position: absolute; right: -22px; bottom: 0; max-width: 260px;
+  background: var(--sc-primary); color: #fff; border-radius: 18px; padding: 20px 22px;
+  font-weight: 500; font-size: 14px; line-height: 1.55;
+  box-shadow: 0 16px 40px rgba(143, 16, 27, .35);
+}
+.sc-pull {
+  margin: 26px 0 0; padding: 20px 24px;
+  border-left: 4px solid var(--sc-primary); background: var(--sc-light);
+  border-radius: 0 14px 14px 0; color: var(--sc-dark); font-weight: 500; font-size: 17px; line-height: 1.6;
+}
+@media (max-width: 991px) { .sc-collage { max-width: 440px; margin: 0 auto; } }
+@media (max-width: 575px) { .sc-badge { right: -6px; max-width: 220px; } }
