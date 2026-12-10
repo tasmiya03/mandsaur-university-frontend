@@ -12,7 +12,7 @@ p { line-height: 1.8; }
 
 /* banner */
 .ct-banner {
-     padding: 120px 0 160px;
+     padding: 195px 0 210px;
      /* background: linear-gradient(135deg, #801e2a, #c06b75); color: #fff; */
      background : linear-gradient(90deg, #5b081b61, #7d0f273a, #6e0f2438),
       url(/assets/img/research-intro.png) center / cover no-repeat;
