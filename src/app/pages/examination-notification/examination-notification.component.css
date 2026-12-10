@@ -12,7 +12,7 @@ p { line-height: 1.7; margin: 0; }
 
 /* banner */
 .ex-banner { padding: 120px 0 120px; 
-    background:  linear-gradient( 90deg, #5b081b7d, #7d0f2770, #6e0f2496), url(/assets/img/research-intro.jpg) center / cover no-repeat;
+    background:  linear-gradient( 90deg, #5b081b7d, #7d0f2770, #6e0f2496), url(/assets/img/research-intro.png) center / cover no-repeat;
     color: #fff;
  }
 .ex-crumb { font-size: 12px; letter-spacing: .6px; text-transform: uppercase; opacity: .85; }

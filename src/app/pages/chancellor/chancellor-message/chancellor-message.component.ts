@@ -9,7 +9,7 @@ import { CommonModule } from '@angular/common';
   styleUrls: ['../chancellor/chancellor.component.css', './chancellor-message.component.css']
 })
 export class ChancellorMessageComponent {
-  @Input() photo = 'assets/img/narendra-nahata.jpg';   // TODO: Chancellor ki photo
+  @Input() photo = 'assets/img/narendra-nahata2.jpeg';  
 
   name = 'Mr. Narendra Nahata';
   designation = "Hon'ble Chancellor, Mandsaur University";

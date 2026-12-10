@@ -12,10 +12,10 @@ p { line-height: 1.8; }
 
 /* banner */
 .ct-banner {
-     padding: 96px 0 160px;
+     padding: 120px 0 160px;
      /* background: linear-gradient(135deg, #801e2a, #c06b75); color: #fff; */
      background : linear-gradient(90deg, #5b081b61, #7d0f273a, #6e0f2438),
-      url(/assets/img/research-intro.jpg) center / cover no-repeat;
+      url(/assets/img/research-intro.png) center / cover no-repeat;
      }
 .ct-crumb { font-size: 12px; letter-spacing: .6px; text-transform: uppercase; opacity: .85; }
 .ct-crumb a { color: #fff; text-decoration: none; }

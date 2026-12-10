@@ -2,7 +2,7 @@
 .mu-final-cta {
     padding: 120px 0;
     color: #fff;
-    background-image: url(https://ivy-school.thimpress.com/academic-university/wp-content/uploads/sites/32/2026/08/bg11.webp);
+  background: linear-gradient( 90deg, rgb(75 8 29 / 0%) 0%, rgb(75 8 29 / 23%) 40%, rgba(75, 8, 29, 0.20) 100%), url(/assets/img/cta.png);
     background-size: cover;
     background-position: center;
 
@@ -32,4 +32,5 @@
   margin: 0;
   color: rgba(255,255,255,.82);
   font-size: 13px;
+  margin-bottom: 15px;
 }
