@@ -1,0 +1,13 @@
+.ee-tabs { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 22px; padding: 0; list-style: none; }
+.ee-tab { border: 1px solid var(--mu-border); background: #fff; color: var(--mu-maroon); font-weight: 600; font-size: 14px; padding: 10px 20px; border-radius: 999px; transition: .2s; }
+.ee-tab i { margin-right: 6px; }
+.ee-tab:hover { border-color: var(--mu-red); }
+.ee-tab.active { background: var(--mu-maroon); color: #fff; border-color: var(--mu-maroon); }
+
+.ee-table-wrap { background: #fff; border: 1px solid var(--mu-border); border-radius: 8px; overflow: hidden; box-shadow: 0 6px 20px rgba(0,0,0,.04); }
+.ee-table thead th { background: var(--mu-maroon); color: #fff; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; font-weight: 600; padding: 14px 18px; border: 0; white-space: nowrap; }
+.ee-table td { padding: 16px 18px; font-size: 14.5px; border-color: var(--mu-border); min-width: 140px; }
+.ee-table tbody tr:hover { background: var(--mu-tint); }
+.ee-pill { display: inline-block; background: var(--mu-pill); color: var(--mu-red); font-size: 12px; font-weight: 700; padding: 4px 12px; border-radius: 999px; white-space: nowrap; }
+.ee-note { margin: 14px 0 0; font-size: 13px; color: var(--mu-muted); }
+.ee-note i { color: var(--mu-red); margin-right: 4px; }

@@ -1,0 +1,18 @@
+<section class="ee-section">
+  <div class="container">
+    <span class="ee-label">Accepted Exams</span>
+    <h2 class="ee-title">Entrance Exams We Consider</h2>
+    <p class="ee-sub">Valid scores of these exams are accepted for the relevant programmes.</p>
+
+    <div class="row g-4 mt-1">
+      <div class="col-md-6 col-lg-4" *ngFor="let e of exams">
+        <div class="ee-exam-card h-100">
+          <div class="ee-exam-icon"><i class="bi" [ngClass]="e.icon"></i></div>
+          <span class="ee-tag">{{ e.tag }}</span>
+          <h3>{{ e.name }}</h3>
+          <p>{{ e.desc }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

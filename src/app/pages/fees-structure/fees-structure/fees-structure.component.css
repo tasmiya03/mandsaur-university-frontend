@@ -1,0 +1,31 @@
+/* ===== MU theme tokens (shared) ===== */
+:host {
+  --mu-maroon: #8a0d1b;
+  --mu-maroon-dark: #6b0a15;
+  --mu-red: #c8102e;
+  --mu-tint: #fff5f5;
+  --mu-text: #2b2b33;
+  --mu-muted: #6b6b76;
+  --mu-border: #ecdcde;
+  --mu-pill: #fde8ea;
+}
+
+/* ===== Shared page-section helpers ===== */
+.ee-section { padding: 60px 0; }
+.ee-section-tint { background: var(--mu-tint); }
+.ee-label { display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: var(--mu-red); margin-bottom: 10px; }
+.ee-label-light { color: #ffd2d7; }
+.ee-title { font-size: clamp(26px, 3.4vw, 38px); font-weight: 700; color: var(--mu-maroon); line-height: 1.2; margin-bottom: 10px; }
+.ee-title-sm { font-size: 26px; }
+.ee-title-light { color: #fff; }
+.ee-sub { color: var(--mu-muted); margin-bottom: 28px; }
+.ee-text { color: var(--mu-muted); line-height: 1.7; }
+
+.ee-btn-light { background: #fff; color: var(--mu-maroon); font-weight: 700; font-size: 13px; letter-spacing: .04em; text-transform: uppercase; border-radius: 3px; padding: 12px 22px; border: 2px solid #fff; }
+.ee-btn-light:hover { background: transparent; color: #fff; }
+.ee-btn-outline-light { border: 2px solid #fff; color: #fff; font-weight: 700; font-size: 13px; letter-spacing: .04em; text-transform: uppercase; border-radius: 3px; padding: 12px 22px; }
+.ee-btn-outline-light:hover { background: #fff; color: var(--mu-maroon); }
+
+@media (max-width: 767.98px) {
+  .ee-section { padding: 56px 0; }
+}

@@ -1,11 +1,12 @@
 import { Component, Input } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { ADMISSION } from '../shared/admission.config';
+import { RouterLink } from '@angular/router';
 
 @Component({
   selector: 'app-adm-hero',
   standalone: true,
-  imports: [CommonModule],
+  imports: [CommonModule, RouterLink],
   templateUrl: './adm-hero.component.html',
   styleUrl: './adm-hero.component.css'
 })

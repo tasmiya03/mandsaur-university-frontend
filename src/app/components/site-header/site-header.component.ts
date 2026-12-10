@@ -462,7 +462,7 @@ export class SiteHeaderComponent {
             { label: 'Application Form', path: 'admission/application-form' },
             { label: 'Eligibility & Entrance Exams', path: '/admissions/eligibility' },
             { label: 'Scholarships & Financial Aid', path: '/admissions/scholarships' },
-            { label: 'Fees', path: '/admissions/fees' },
+            { label: 'Fees', path: '/admissions/fees-structure' },
             { label: 'Admission Schedule', path: '/admissions/schedule' },
             { label: 'Cancellation Policy', path: '/admissions/cancellation-policy' },
             // { label: 'Admission CTA', path: '/admissions/apply' }

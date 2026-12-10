@@ -73,7 +73,7 @@ app-site-header.scrolled .topbar {
   max-height: 52px;
   width: auto;
 }
-
+  /* .app-site-header.scrolled { position: sticky; top: 0; } */
 /* ---------- Tablet + Mobile ---------- */
 @media (max-width: 991px) {
 

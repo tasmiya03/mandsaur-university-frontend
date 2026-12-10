@@ -1,0 +1,40 @@
+<section class="ee-section ee-section-tint">
+  <div class="container">
+    <span class="ee-label">Programme-wise Eligibility</span>
+    <h2 class="ee-title">Find Your Programme</h2>
+    <p class="ee-sub">Select a level to view duration, eligibility and selection basis.</p>
+
+    <ul class="ee-tabs" role="tablist">
+      <li *ngFor="let l of levels">
+        <button type="button" class="ee-tab" role="tab"
+                [class.active]="activeLevel === l.key"
+                [attr.aria-selected]="activeLevel === l.key"
+                (click)="setLevel(l.key)">
+          <i class="bi" [ngClass]="l.icon"></i> {{ l.label }}
+        </button>
+      </li>
+    </ul>
+
+    <div class="ee-table-wrap">
+      <div class="table-responsive">
+        <table class="table ee-table align-middle mb-0">
+          <thead>
+            <tr><th>Programme</th><th>Duration</th><th>Eligibility</th><th>Selection Basis</th></tr>
+          </thead>
+          <tbody>
+            <tr *ngFor="let r of activeData.rows">
+              <td class="fw-semibold">{{ r.programme }}</td>
+              <td><span class="ee-pill">{{ r.duration }}</span></td>
+              <td>{{ r.eligibility }}</td>
+              <td>{{ r.selection }}</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <p class="ee-note">
+      <i class="bi bi-info-circle"></i>
+      Minimum marks follow UGC / AICTE / PCI / NCISM norms and the latest university notification.
+    </p>
+  </div>
+</section>

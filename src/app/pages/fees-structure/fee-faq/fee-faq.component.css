@@ -1,0 +1,6 @@
+.fee-faq-wrap { max-width: 860px; }
+.fee-accordion .accordion-item { border: 1px solid var(--mu-border); border-radius: 8px !important; margin-bottom: 10px; overflow: hidden; }
+.fee-accordion .accordion-button { font-weight: 600; color: var(--mu-maroon); background: #fff; }
+.fee-accordion .accordion-button:not(.collapsed) { background: var(--mu-pill); color: var(--mu-maroon); box-shadow: none; }
+.fee-accordion .accordion-button:focus { box-shadow: 0 0 0 .2rem rgba(200,16,46,.2); }
+.fee-accordion .accordion-body { color: var(--mu-muted); font-size: 14.5px; }

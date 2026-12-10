@@ -89,7 +89,7 @@ p {
 
 /* HERO */
 
-.life-hero[_ngcontent-ng-c343599433] {
+.life-hero {
     position: relative;
     min-height: 540px;
     display: flex;

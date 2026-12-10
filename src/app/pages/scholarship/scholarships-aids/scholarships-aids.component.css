@@ -5,8 +5,7 @@
   --sc-text: #5b5b64;
   --sc-border: rgba(200, 25, 46, .28);
   display: block;
-  color: var(--sc-text);
-  font-family: 'Poppins', system-ui, sans-serif;
+  color: var(--sc-text); 
 }
 p { line-height: 1.85; }
 

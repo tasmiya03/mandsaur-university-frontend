@@ -1,0 +1,16 @@
+<section class="ee-section">
+  <div class="container">
+    <span class="ee-label">How To Pay</span>
+    <h2 class="ee-title">Payment Options</h2>
+    <p class="ee-sub">Pay the admission fee within the deadline in your offer letter to confirm your seat.</p>
+    <div class="row g-4">
+      <div class="col-md-4" *ngFor="let m of modes">
+        <div class="fee-pay h-100">
+          <div class="fee-pay-icon"><i class="bi {{ m.icon }}"></i></div>
+          <h3>{{ m.title }}</h3>
+          <p>{{ m.desc }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

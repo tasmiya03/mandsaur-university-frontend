@@ -1,0 +1,5 @@
+.fee-pay { background: #fff; border: 1px solid var(--mu-border); border-radius: 8px; padding: 28px 24px; transition: .25s; }
+.fee-pay:hover { transform: translateY(-4px); box-shadow: 0 14px 30px rgba(138,13,27,.12); border-color: var(--mu-red); }
+.fee-pay-icon { width: 52px; height: 52px; border-radius: 12px; background: var(--mu-pill); color: var(--mu-red); display: grid; place-items: center; font-size: 24px; margin-bottom: 16px; }
+.fee-pay h3 { font-size: 19px; font-weight: 700; color: var(--mu-maroon); margin-bottom: 6px; }
+.fee-pay p { font-size: 14px; color: var(--mu-muted); margin: 0; }

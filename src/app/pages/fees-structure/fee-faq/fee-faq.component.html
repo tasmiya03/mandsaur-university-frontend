@@ -1,0 +1,18 @@
+<section class="ee-section ee-section-tint">
+  <div class="container fee-faq-wrap">
+    <span class="ee-label">Good To Know</span>
+    <h2 class="ee-title">Fee Notes</h2>
+    <div class="accordion fee-accordion" id="feeFaq">
+      <div class="accordion-item" *ngFor="let f of faqs; let i = index">
+        <h3 class="accordion-header">
+          <button class="accordion-button" [class.collapsed]="i !== 0" type="button"
+                  data-bs-toggle="collapse" [attr.data-bs-target]="'#faq' + i"
+                  [attr.aria-expanded]="i === 0">{{ f.q }}</button>
+        </h3>
+        <div [id]="'faq' + i" class="accordion-collapse collapse" [class.show]="i === 0" data-bs-parent="#feeFaq">
+          <div class="accordion-body">{{ f.a }}</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

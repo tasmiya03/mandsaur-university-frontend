@@ -19,6 +19,8 @@ import { ExaminationNotificationComponent } from './pages/examination-notificati
 import { LibraryComponent } from './pages/library/library/library.component';
 import { ChancellorComponent } from './pages/chancellor/chancellor/chancellor.component';
 import { ScholarshipsAidsComponent } from './pages/scholarship/scholarships-aids/scholarships-aids.component';
+import { EligibilityEntranceExamsComponent } from './pages/eligibility-entrance-exams/eligibility-entrance-exams/eligibility-entrance-exams.component';
+import { FeesStructureComponent } from './pages/fees-structure/fees-structure/fees-structure.component';
 
 export const routes: Routes = [
   { path: '', component: HomeComponent, pathMatch: 'full' },
@@ -41,5 +43,7 @@ export const routes: Routes = [
   { path: 'life/library', component: LibraryComponent, pathMatch: 'full' },
   { path: 'about/chancellor-message', component: ChancellorComponent, pathMatch: 'full' },
   { path: 'admissions/scholarships', component: ScholarshipsAidsComponent, pathMatch: 'full' },
+  { path: 'admissions/eligibility', component: EligibilityEntranceExamsComponent, pathMatch: 'full' },
+  { path: 'admissions/fees-structure', component: FeesStructureComponent, pathMatch: 'full' },
 
 ];

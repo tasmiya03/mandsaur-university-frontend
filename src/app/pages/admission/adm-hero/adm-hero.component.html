@@ -4,8 +4,8 @@
     <h1>{{ title }}</h1>
     <p>{{ subtitle }}</p>
     <ng-container *ngIf="showApply">
-      <a class="btn btn-light fw-bold me-2" [href]="cfg.applyUrl">Apply Now</a>
-      <a class="btn btn-outline-light fw-bold" [href]="cfg.brochureUrl">Download Brochure</a>
+      <a class="btn btn-light fw-bold me-2" routerLink="/admission/application-form">Apply Now</a>
+      <a class="btn btn-outline-light fw-bold" href="https://meu.edu.in/wp-content/uploads/2026/05/MU013026_Admission-Brochure-Print-File-PDF-For-Reference-Only-not-for-Print.pdf" target="_blank">Download Brochure</a>
       <div><span class="adm-pill">Applications for {{ cfg.session }} are open</span></div>
     </ng-container>
   </div>
