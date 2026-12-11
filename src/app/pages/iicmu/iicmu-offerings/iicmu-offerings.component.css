@@ -1,0 +1,5 @@
+.ic-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 16px; }
+.ic-oc { background: #fff; border: 1px solid var(--mu-border); border-radius: 10px; padding: 22px; transition: .25s; }
+.ic-oc:hover { transform: translateY(-4px); border-color: var(--mu-red); box-shadow: 0 14px 30px rgba(138, 13, 27, .12); }
+.ic-oc b { display: block; font-size: 30px; color: var(--mu-red); opacity: .35; line-height: 1; margin-bottom: 10px; }
+.ic-oc p { margin: 0; font-size: 14.5px; }

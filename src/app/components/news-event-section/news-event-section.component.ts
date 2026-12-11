@@ -1,14 +1,18 @@
+
 import {
   Component,
   afterNextRender,
-  CUSTOM_ELEMENTS_SCHEMA
+  CUSTOM_ELEMENTS_SCHEMA,
+  ChangeDetectorRef
 } from '@angular/core';
-import { CommonModule } from '@angular/common'; 
+
+import { CommonModule } from '@angular/common';
 import { RouterLink } from '@angular/router';
+
 @Component({
   selector: 'app-news-event-section',
-   standalone: true,
-  imports: [CommonModule,RouterLink],
+  standalone: true,
+  imports: [CommonModule, RouterLink],
   schemas: [CUSTOM_ELEMENTS_SCHEMA],
   templateUrl: './news-event-section.component.html',
   styleUrl: './news-event-section.component.css'
@@ -17,9 +21,10 @@ export class NewsEventSectionComponent {
 
   showSlider = false;
 
-  constructor() {
+  constructor(private cdr: ChangeDetectorRef) {
     afterNextRender(() => {
       this.showSlider = true;
+      this.cdr.detectChanges();
     });
   }
 
@@ -54,5 +59,4 @@ export class NewsEventSectionComponent {
     }
   ];
 
- 
 }

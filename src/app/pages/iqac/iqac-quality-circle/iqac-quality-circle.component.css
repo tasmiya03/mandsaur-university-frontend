@@ -1,0 +1,3 @@
+:host { display: block; }
+.iq-aim { background: var(--mu-maroon); color: #fff; border-radius: 8px; padding: 22px 24px; margin-bottom: 18px; font-size: 15px; }
+.iq-scope { border: 1px solid var(--mu-border); border-radius: 8px; padding: 14px; font-size: 13.5px; color: var(--mu-muted); background: var(--mu-tint); }

@@ -1,0 +1,5 @@
+.ic-pn { background: #fff; border: 1px solid var(--mu-border); border-radius: 10px; padding: 34px; }
+.ic-pn p { color: var(--mu-muted); margin: 0 0 20px; }
+.ic-pn-accent { background: linear-gradient(135deg, var(--mu-maroon), var(--mu-red)); border: 0; color: #fff; }
+.ic-ct { display: block; margin-top: 12px; font-weight: 600; font-size: 18px; color: #fff; text-decoration: none; }
+.ic-ct small { display: block; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; opacity: .8; font-weight: 500; }

@@ -1,0 +1,13 @@
+.ic-text { color: var(--mu-muted); line-height: 1.8; margin: 0; }
+.ic-chipbox { background: #fff; border: 1px solid var(--mu-border); border-radius: 10px; padding: 26px; }
+.ic-chipbox b { display: block; color: var(--mu-maroon); margin-bottom: 14px; font-size: 14px; letter-spacing: .06em; text-transform: uppercase; }
+.ic-chips { display: flex; flex-wrap: wrap; gap: 10px; }
+.ic-chips span { background: var(--mu-pill); color: var(--mu-red); font-weight: 600; font-size: 13px; padding: 8px 16px; border-radius: 999px; }
+.ic-more { margin: 14px 0 0; font-size: 13.5px; color: var(--mu-muted); }
+
+.ic-vc { background: #fff; border: 1px solid var(--mu-border); border-top: 4px solid var(--mu-red); border-radius: 10px; padding: 30px; }
+.ic-vc h3 { color: var(--mu-maroon); font-size: 22px; font-weight: 700; margin-bottom: 10px; }
+.ic-vc p { margin: 0; font-size: 15.5px; color: var(--mu-muted); }
+.ic-vc-dark { background: var(--mu-maroon); border-color: var(--mu-maroon); color: #fff; }
+.ic-vc-dark h3 { color: #fff; }
+.ic-vc-dark p { color: #fff; opacity: .92; }

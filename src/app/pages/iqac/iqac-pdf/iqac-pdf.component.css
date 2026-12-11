@@ -1,0 +1,5 @@
+:host { display: block; }
+.iq-card { text-align: center; border: 2px dashed var(--mu-border); border-radius: 10px; padding: 54px 24px; background: var(--mu-tint); }
+.iq-ic { width: 60px; height: 72px; margin: 0 auto 14px; border-radius: 8px; background: var(--mu-pill); color: var(--mu-red); display: grid; place-items: center; font-weight: 700; }
+h3 { color: var(--mu-maroon); font-size: 20px; font-weight: 700; margin-bottom: 6px; }
+p { color: var(--mu-muted); font-size: 14px; margin: 0 0 20px; }

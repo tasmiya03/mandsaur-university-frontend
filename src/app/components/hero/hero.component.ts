@@ -1,44 +1,52 @@
 import {
-  Component,HostListener,
+  Component,
+  HostListener,
   afterNextRender,
-  CUSTOM_ELEMENTS_SCHEMA
+  CUSTOM_ELEMENTS_SCHEMA,
+  ChangeDetectorRef
 } from '@angular/core';
+
 import { CommonModule } from '@angular/common';
-import { RouterLink } from '@angular/router'; 
-import { DomSanitizer, SafeResourceUrl } from '@angular/platform-browser';
+import { RouterLink } from '@angular/router';
+
 @Component({
-  selector: 'app-hero', 
-    standalone: true,
+  selector: 'app-hero',
+  standalone: true,
   imports: [CommonModule, RouterLink],
-   schemas: [CUSTOM_ELEMENTS_SCHEMA],
+  schemas: [CUSTOM_ELEMENTS_SCHEMA],
   templateUrl: './hero.component.html',
-  styleUrl: './hero.component.css', 
-    host: {
+  styleUrl: './hero.component.css',
+  host: {
     ngSkipHydration: 'true'
   }
 })
 export class HeroComponent {
 
-    showSlider = false;
+  showSlider = false;
 
-  constructor() {
+  constructor(private cdr: ChangeDetectorRef) {
     afterNextRender(() => {
       this.showSlider = true;
+      this.cdr.detectChanges();
     });
   }
-  // TODO: apni virtual tour URL yahan daalein
+
   virtualTourUrl = 'https://YOUR-VIRTUAL-TOUR-URL';
 
-  // TODO: brand film ka YouTube video ID daalein
   filmOpen = false;
-  // filmUrl: SafeResourceUrl;
 
- 
-  openFilm()  { this.filmOpen = true; }
-  closeFilm() { this.filmOpen = false; }
+  openFilm() {
+    this.filmOpen = true;
+  }
+
+  closeFilm() {
+    this.filmOpen = false;
+  }
 
   @HostListener('document:keydown.escape')
-  onEsc() { this.closeFilm(); }
+  onEsc() {
+    this.closeFilm();
+  }
 
   banners: any[] = [
     {
@@ -64,10 +72,10 @@ export class HeroComponent {
       link: '/about/',
       image: 'https://meu.edu.in/wp-content/uploads/elementor/thumbs/DSC_3308-scaled-qxdlsevx6f0u9ly7kj63vg6k0od5ewbmbrx94mx85k.jpg',
       stories: [
-        { name: 'Nandini Jain', placed: 'Amazon',      logos: ['assets/img/recruiter8.png'] },
-        { name: 'Nitesh Jain',  placed: 'TCS & Wipro', logos: ['assets/img/recruiter17.png', 'assets/img/recruiter15.png'] },
-        { name: 'Stuti Jain',   placed: 'Radix Web',   logos: ['assets/img/recruiter14.png'] },
-        { name: 'Aarti Khatri', placed: 'TCS',         logos: ['assets/img/recruiter17.png'] }
+        { name: 'Nandini Jain', placed: 'Amazon', logos: ['assets/img/recruiter8.png'] },
+        { name: 'Nitesh Jain', placed: 'TCS & Wipro', logos: ['assets/img/recruiter17.png', 'assets/img/recruiter15.png'] },
+        { name: 'Stuti Jain', placed: 'Radix Web', logos: ['assets/img/recruiter14.png'] },
+        { name: 'Aarti Khatri', placed: 'TCS', logos: ['assets/img/recruiter17.png'] }
       ]
     }
   ];

@@ -1,0 +1,16 @@
+<section class="ic-section ic-tint">
+  <div class="container">
+    <span class="ic-lab">Eligibility</span>
+    <h2 class="ic-h2">Who can apply?</h2>
+    <p class="ic-sub">Check these criteria before you apply.</p>
+
+    <div class="row g-3">
+      <div [class]="i === 0 ? 'col-12' : 'col-md-6'" *ngFor="let x of items; let i = index">
+        <div class="ic-ec h-100" [class.ic-ec-first]="i === 0">
+          <i>✓</i>
+          <p>{{ x }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

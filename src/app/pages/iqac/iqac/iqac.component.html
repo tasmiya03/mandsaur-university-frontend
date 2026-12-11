@@ -1,0 +1,38 @@
+<app-iqac-banner></app-iqac-banner>
+
+<main class="container iq-layout">
+    <!-- Sidebar tabs -->
+    <nav class="iq-nav" aria-label="IQAC sections">
+        <ng-container *ngFor="let t of tabs; let i = index">
+            <div class="iq-sep" *ngIf="t.pdf && !tabs[i - 1].pdf"></div>
+            <button type="button" [class.on]="active === t.key" [class.pdf]="t.pdf"
+                [attr.aria-current]="active === t.key ? 'page' : null" (click)="select(t.key)">
+                <i>{{ t.pdf ? 'PDF' : i + 1 }}</i>
+                <span>{{ t.label }}</span>
+            </button>
+        </ng-container>
+    </nav>
+
+    <!-- Active tab content -->
+    <section class="iq-panel" [ngSwitch]="active" aria-live="polite">
+        <app-iqac-about *ngSwitchCase="'about'"></app-iqac-about>
+        <app-iqac-list-panel *ngSwitchCase="'goals'" label="Goals" title="Goals of IQAC"
+            intro="The primary aim of IQAC is" [items]="d.goals"></app-iqac-list-panel>
+        <app-iqac-composition *ngSwitchCase="'composition'"></app-iqac-composition>
+        <app-iqac-list-panel *ngSwitchCase="'role'" label="Responsibilities" title="Role of the Coordinator"
+            intro="The following are the roles and responsibilities carried by coordinator IQAC:"
+            [items]="d.coordinatorRoles"></app-iqac-list-panel>
+        <app-iqac-list-panel *ngSwitchCase="'features'" label="Functions" title="Operational Features of the IQAC"
+            intro="Some of the functions expected of the IQAC are:" [items]="d.functions"></app-iqac-list-panel>
+        <app-iqac-list-panel *ngSwitchCase="'contribute'" label="Contribution" title="IQAC will facilitate / contribute"
+            [items]="d.facilitates"></app-iqac-list-panel>
+        <app-iqac-quality-circle *ngSwitchCase="'circle'"></app-iqac-quality-circle>
+        <app-iqac-minutes *ngSwitchCase="'minutes'"></app-iqac-minutes>
+        <app-iqac-initiatives *ngSwitchCase="'initiatives'"></app-iqac-initiatives>
+        <app-iqac-assurance *ngSwitchCase="'assurance'"></app-iqac-assurance>
+        <app-iqac-pdf *ngSwitchCase="'circle-pdf'" [doc]="d.pdfs.qualityCircle"></app-iqac-pdf>
+        <app-iqac-pdf *ngSwitchCase="'policy-pdf'" [doc]="d.pdfs.qualityPolicy"></app-iqac-pdf>
+    </section>
+</main>
+
+<app-newsletter-section></app-newsletter-section>

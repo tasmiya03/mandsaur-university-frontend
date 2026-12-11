@@ -1,0 +1,7 @@
+:host { display: block; }
+.iq-box { border: 1px solid var(--mu-border); border-radius: 8px; padding: 18px; }
+.iq-box h3 { font-size: 12.5px; letter-spacing: .06em; text-transform: uppercase; color: var(--mu-red); font-weight: 700; margin-bottom: 10px; line-height: 1.4; }
+.iq-m { padding: 8px 0; border-top: 1px solid var(--mu-border); }
+.iq-m:first-of-type { border-top: 0; }
+.iq-m b { display: block; color: var(--mu-maroon); font-size: 15px; }
+.iq-m span { font-size: 13px; color: var(--mu-muted); }

@@ -1,0 +1,29 @@
+:host {
+  --mu-maroon: #8a0d1b;
+  --mu-maroon-dark: #6b0a15;
+  --mu-red: #c8102e;
+  --mu-tint: #fff5f5;
+  --mu-text: #2b2b33;
+  --mu-muted: #6b6b76;
+  --mu-border: #ecdcde;
+  --mu-pill: #fde8ea;
+  color: var(--mu-text); 
+} 
+.ic-section { padding: 50px 0; }
+.ic-tint { background: var(--mu-tint); }
+.ic-lab { display: block; font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--mu-red); margin-bottom: 8px; }
+.ic-lab-light { color: #ffd2d7; }
+.ic-h2 { font-size: clamp(26px, 3.4vw, 36px); font-weight: 700; color: var(--mu-maroon); line-height: 1.2; margin-bottom: 10px; }
+.ic-h2-light { color: #fff; }
+.ic-sub { color: var(--mu-muted); margin: 0 0 26px; }
+.ic-btn { display: inline-block; font-weight: 700; font-size: 13px; letter-spacing: .04em; text-transform: uppercase; padding: 12px 22px; border-radius: 3px; border: 2px solid transparent; text-decoration: none; margin: 0 10px 8px 0; transition: .2s; }
+.ic-btn:focus-visible { outline: 3px solid var(--mu-red); outline-offset: 2px; }
+.ic-btn-white { background: #fff; color: var(--mu-maroon); border-color: #fff; }
+.ic-btn-white:hover { background: transparent; color: #fff; }
+.ic-btn-ghost { color: #fff; border-color: #fff; }
+.ic-btn-ghost:hover { background: #fff; color: var(--mu-maroon); }
+.ic-btn-fill { background: var(--mu-maroon); color: #fff; border-color: var(--mu-maroon); }
+.ic-btn-fill:hover { background: var(--mu-red); border-color: var(--mu-red); color: #fff; }
+.ic-btn-line { color: var(--mu-maroon); border-color: var(--mu-maroon); }
+.ic-btn-line:hover { background: var(--mu-maroon); color: #fff; }
+@media (max-width: 900px) { .ic-section { padding: 52px 0; } }

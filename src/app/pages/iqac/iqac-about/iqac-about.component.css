@@ -1,0 +1,6 @@
+:host { display: block; }
+.iq-tm { border: 1px solid var(--mu-border); border-radius: 8px; padding: 18px; text-align: center; background: var(--mu-tint); height: 100%; }
+.iq-av { width: 56px; height: 56px; border-radius: 50%; background: linear-gradient(135deg, var(--mu-maroon), var(--mu-red)); color: #fff; display: grid; place-items: center; font-weight: 700; margin: 0 auto 10px; }
+.iq-tm b { display: block; color: var(--mu-maroon); }
+.iq-tm span { font-size: 13px; color: var(--mu-muted); }
+.iq-mail { display: inline-flex; gap: 8px; align-items: center; background: var(--mu-pill); color: var(--mu-red); font-weight: 600; font-size: 14px; border-radius: 999px; padding: 8px 16px; text-decoration: none; margin-bottom: 8px; }

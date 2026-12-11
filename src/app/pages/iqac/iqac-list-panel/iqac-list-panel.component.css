@@ -1,0 +1,2 @@
+/* Uses the shared .iq-lab / .iq-h2 / .iq-t / .iq-nl classes from the global stylesheet. */
+:host { display: block; }

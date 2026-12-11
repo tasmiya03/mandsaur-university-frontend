@@ -1,0 +1,5 @@
+:host { display: block; }
+.iq-list { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; counter-reset: q; }
+.iq-list li { counter-increment: q; display: flex; gap: 12px; font-size: 14px; color: var(--mu-muted); background: var(--mu-tint); border: 1px solid var(--mu-border); border-radius: 8px; padding: 12px 14px; }
+.iq-list li::before { content: counter(q); flex: none; color: var(--mu-red); font-weight: 700; min-width: 22px; }
+@media (max-width: 767.98px) { .iq-list { grid-template-columns: 1fr; } }

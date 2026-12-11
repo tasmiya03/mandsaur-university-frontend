@@ -1,0 +1,10 @@
+:host { display: block; }
+.iq-yrs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.iq-chip { font-weight: 600; font-size: 14px; padding: 9px 18px; border-radius: 999px; border: 1px solid var(--mu-border); background: #fff; color: var(--mu-maroon); }
+.iq-chip:hover { border-color: var(--mu-red); }
+.iq-chip.on { background: var(--mu-maroon); color: #fff; border-color: var(--mu-maroon); }
+.iq-chip:focus-visible { outline: 3px solid var(--mu-red); outline-offset: 2px; }
+.iq-dates { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 10px; }
+.iq-dates a { display: flex; gap: 10px; align-items: center; border: 1px solid var(--mu-border); border-radius: 8px; padding: 12px 14px; font-size: 14px; color: var(--mu-text); text-decoration: none; }
+.iq-dates a:hover { border-color: var(--mu-red); background: var(--mu-tint); }
+.iq-dates em { font-style: normal; font-size: 10px; font-weight: 700; background: var(--mu-pill); color: var(--mu-red); padding: 3px 7px; border-radius: 4px; }

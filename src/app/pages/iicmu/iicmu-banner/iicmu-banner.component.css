@@ -1,0 +1,9 @@
+.ic-banner { padding: 84px 0 96px; color: #fff; background: linear-gradient(100deg, var(--mu-maroon-dark) 0%, var(--mu-maroon) 48%, #d9a0a6 100%); }
+.ic-crumb { --bs-breadcrumb-divider-color: rgba(255, 255, 255, .6); font-size: 13px; margin-bottom: 16px; }
+.ic-crumb a { color: #fff; text-decoration: none; opacity: .85; }
+.ic-crumb .active { color: #fff; }
+.ic-eyebrow { display: block; font-size: 12px; letter-spacing: .2em; text-transform: uppercase; font-weight: 700; margin-bottom: 10px; }
+h1 { font-size: clamp(32px, 5vw, 54px); font-weight: 700; line-height: 1.08; margin-bottom: 8px; }
+h1 small { display: block; font-size: .5em; font-weight: 500; opacity: .9; margin-top: 6px; }
+p { max-width: 560px; font-size: 17px; opacity: .93; margin: 14px 0 26px; }
+@media (max-width: 900px) { .ic-banner { padding: 56px 0 70px; } }

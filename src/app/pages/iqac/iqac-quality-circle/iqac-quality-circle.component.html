@@ -1,0 +1,18 @@
+<span class="iq-lab">Quality Circle</span>
+<h2 class="iq-h2">Aims &amp; Objectives of Quality Circle</h2>
+
+<div class="iq-aim">{{ d.qcAim }}</div>
+
+<div class="row g-3 mb-4">
+  <div class="col-md-4" *ngFor="let s of d.qcScope">
+    <div class="iq-scope h-100">{{ s }}</div>
+  </div>
+</div>
+
+<span class="iq-lab">Working of Quality Circle</span>
+<ng-container *ngFor="let g of d.qcWorking">
+  <h3 class="iq-h4">{{ g.title }}</h3>
+  <ol class="iq-nl">
+    <li *ngFor="let x of g.items">{{ x }}</li>
+  </ol>
+</ng-container>

@@ -1,0 +1,10 @@
+<span class="iq-lab">Document</span>
+<h2 class="iq-h2">{{ doc.title }}</h2>
+
+<div class="iq-card">
+  <div class="iq-ic">PDF</div>
+  <h3>{{ doc.title }}</h3>
+  <p>Open the official document in a new tab or download a copy.</p>
+  <a class="iq-btn iq-btn-fill" [href]="doc.url" target="_blank" rel="noopener">View PDF</a>
+  <a class="iq-btn iq-btn-line" [href]="doc.url" download>Download</a>
+</div>

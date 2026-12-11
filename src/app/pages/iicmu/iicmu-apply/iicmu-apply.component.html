@@ -1,0 +1,23 @@
+<section class="ic-section" id="apply">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-7">
+        <div class="ic-pn h-100">
+          <span class="ic-lab">How to Apply</span>
+          <h2 class="ic-h2">Apply online</h2>
+          <p>{{ a.text }}</p>
+          <a *ngIf="a.email" class="ic-btn ic-btn-fill" [href]="'mailto:' + a.email">Send your query</a>
+          <!-- <a class="ic-btn ic-btn-line" [href]="a.faqUrl" target="_blank" rel="noopener">View FAQs</a> -->
+        </div>
+      </div>
+      <div class="col-lg-5">
+        <div class="ic-pn ic-pn-accent h-100">
+          <span class="ic-lab ic-lab-light">Contact Us</span>
+          <h2 class="ic-h2 ic-h2-light">Talk to IICMU</h2>
+          <a class="ic-ct" [href]="phoneHref"><small>Phone</small>{{ a.phone }}</a>
+          <a *ngIf="a.email" class="ic-ct" [href]="'mailto:' + a.email"><small>Email</small>{{ a.email }}</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,16 @@
+<section class="ic-fac">
+  <div class="container">
+    <span class="ic-lab ic-lab-light">Facilities &amp; Infrastructure</span>
+    <h2 class="ic-h2 ic-h2-light">IICMU provides</h2>
+
+    <div class="row g-3 mt-2">
+      <div class="col-sm-6 col-lg-3" *ngFor="let f of items; let i = index">
+        <div class="ic-fc h-100">
+          <b>{{ i + 1 }}</b>
+          <h3>{{ f.title }}</h3>
+          <p>{{ f.desc }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

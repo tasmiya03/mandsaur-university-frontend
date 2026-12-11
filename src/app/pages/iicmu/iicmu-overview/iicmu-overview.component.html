@@ -1,0 +1,37 @@
+<section class="ic-section">
+  <div class="container">
+    <div class="row g-4 align-items-center">
+      <div class="col-lg-7">
+        <span class="ic-lab">About IICMU</span>
+        <h2 class="ic-h2">An ecosystem built for innovation</h2>
+        <p class="ic-text">{{ d.intro }}</p>
+      </div>
+      <div class="col-lg-5">
+        <div class="ic-chipbox">
+          <b>Domains we support</b>
+          <div class="ic-chips">
+            <span *ngFor="let x of d.domains">{{ x }}</span>
+          </div>
+          <p class="ic-more">…and many more.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="row g-4 mt-1">
+      <div class="col-md-6">
+        <div class="ic-vc h-100">
+          <span class="ic-lab">Our Vision</span>
+          <h3>Research translation</h3>
+          <p>{{ d.vision }}</p>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="ic-vc ic-vc-dark h-100">
+          <span class="ic-lab ic-lab-light">Our Mission</span>
+          <h3>Faster to market</h3>
+          <p>{{ d.mission }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

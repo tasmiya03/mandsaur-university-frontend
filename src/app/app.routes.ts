@@ -21,6 +21,9 @@ import { ChancellorComponent } from './pages/chancellor/chancellor/chancellor.co
 import { ScholarshipsAidsComponent } from './pages/scholarship/scholarships-aids/scholarships-aids.component';
 import { EligibilityEntranceExamsComponent } from './pages/eligibility-entrance-exams/eligibility-entrance-exams/eligibility-entrance-exams.component';
 import { FeesStructureComponent } from './pages/fees-structure/fees-structure/fees-structure.component';
+import { IqacComponent } from './pages/iqac/iqac/iqac.component';
+import { IicmuComponent } from './pages/iicmu/iicmu/iicmu.component';
+import { VisionMissionComponent } from './pages/vision-mission/vision-mission/vision-mission.component';
 
 export const routes: Routes = [
   { path: '', component: HomeComponent, pathMatch: 'full' },
@@ -28,6 +31,9 @@ export const routes: Routes = [
   { path: 'department', component: DepartmentComponent, pathMatch: 'full' },
   { path: 'admission/admission-procedure', component: AdmissionComponent, pathMatch: 'full' },
   { path: 'admission/application-form', component: ApplicationFormComponent, pathMatch: 'full' },
+  { path: 'admissions/scholarships', component: ScholarshipsAidsComponent, pathMatch: 'full' },
+  { path: 'admissions/eligibility', component: EligibilityEntranceExamsComponent, pathMatch: 'full' },
+  { path: 'admissions/fees-structure', component: FeesStructureComponent, pathMatch: 'full' },
   { path: 'placements', component: PlacementsComponent, pathMatch: 'full' },
   { path: 'life-at-mu', component: LifeAtMuComponent, pathMatch: 'full' },
   { path: 'research/phd-programs', component: PhdEntranceExamComponent, pathMatch: 'full' },
@@ -42,8 +48,8 @@ export const routes: Routes = [
   { path: 'examination-notification', component: ExaminationNotificationComponent, pathMatch: 'full' },
   { path: 'life/library', component: LibraryComponent, pathMatch: 'full' },
   { path: 'about/chancellor-message', component: ChancellorComponent, pathMatch: 'full' },
-  { path: 'admissions/scholarships', component: ScholarshipsAidsComponent, pathMatch: 'full' },
-  { path: 'admissions/eligibility', component: EligibilityEntranceExamsComponent, pathMatch: 'full' },
-  { path: 'admissions/fees-structure', component: FeesStructureComponent, pathMatch: 'full' },
+  { path: 'about/vision-mission', component: VisionMissionComponent, pathMatch: 'full' },
+  { path: 'internal-quality-assurance-cell-iqac', component: IqacComponent, pathMatch: 'full' },
+  { path: 'IicmuComponent', component: IicmuComponent, pathMatch: 'full' },
 
 ];

@@ -1,0 +1,14 @@
+<section class="ic-section" id="offerings">
+  <div class="container">
+    <span class="ic-lab">Our Offerings</span>
+    <h2 class="ic-h2">What startups get</h2>
+    <p class="ic-sub">Everything an early-stage team needs to move from idea to market.</p>
+
+    <div class="ic-grid">
+      <div class="ic-oc" *ngFor="let x of items; let i = index">
+        <b>{{ i < 9 ? '0' : '' }}{{ i + 1 }}</b>
+        <p>{{ x }}</p>
+      </div>
+    </div>
+  </div>
+</section>

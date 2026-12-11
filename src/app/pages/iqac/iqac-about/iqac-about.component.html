@@ -1,0 +1,17 @@
+<span class="iq-lab">About IQAC</span>
+<h2 class="iq-h2">Internal Quality Assurance Cell (IQAC)</h2>
+
+<div class="row g-3 mb-3">
+  <div class="col-md-4" *ngFor="let m of d.team">
+    <div class="iq-tm">
+      <div class="iq-av">{{ initials(m.name) }}</div>
+      <b>{{ m.name }}</b>
+      <span>{{ m.role }}</span>
+    </div>
+  </div>
+</div>
+
+<a class="iq-mail" [href]="'mailto:' + d.email">✉ {{ d.email }}</a>
+
+<h3 class="iq-h4">Aims &amp; Objectives of the IQAC</h3>
+<p class="iq-t" *ngFor="let p of d.about">{{ p }}</p>

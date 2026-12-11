@@ -1,0 +1,15 @@
+<span class="iq-lab">Members</span>
+<h2 class="iq-h2">Composition of the IQAC</h2>
+<p class="iq-t">The following are members of IQAC:</p>
+
+<div class="row g-3">
+  <div class="col-md-6" *ngFor="let g of groups">
+    <div class="iq-box h-100">
+      <h3>{{ g.title }}</h3>
+      <div class="iq-m" *ngFor="let m of g.members">
+        <b>{{ m.name }}</b>
+        <span>{{ m.role }}</span>
+      </div>
+    </div>
+  </div>
+</div>

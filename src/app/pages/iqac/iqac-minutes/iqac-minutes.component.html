@@ -1,0 +1,14 @@
+<span class="iq-lab">Records</span>
+<h2 class="iq-h2">Minutes Of Meetings</h2>
+
+<div class="iq-yrs">
+  <button type="button" class="iq-chip" *ngFor="let m of years"
+          [class.on]="year === m.year" [attr.aria-pressed]="year === m.year"
+          (click)="year = m.year">Year {{ m.year }}</button>
+</div>
+
+<div class="iq-dates">
+  <a *ngFor="let d of dates" [href]="pdfUrl(year, d)" target="_blank" rel="noopener">
+    <em>PDF</em>Minutes of IQAC Meeting – Date – {{ d }}
+  </a>
+</div>

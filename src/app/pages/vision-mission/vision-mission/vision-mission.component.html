@@ -1,0 +1,137 @@
+
+<!-- Hero Section -->
+<section class="vm-hero">
+  <div class="vm-hero-overlay"></div>
+
+  <div class="container vm-hero-content">
+    <span class="vm-eyebrow">MANDSAUR UNIVERSITY</span>
+    <h1>Vision <span>&</span> Mission</h1>
+    <p>
+      Inspiring minds, empowering knowledge and shaping
+      responsible leaders for tomorrow.
+    </p>
+    <!-- <div class="vm-breadcrumb">
+      <span>Home</span>
+      <i class="bi bi-chevron-right"></i>
+      <span>About Us</span>
+      <i class="bi bi-chevron-right"></i>
+      <strong>Vision & Mission</strong>
+    </div> -->
+  </div>
+</section>
+
+<!-- Vision & Mission Section -->
+<section class="vm-main section-space">
+  <div class="container">
+
+    <div class="vm-heading text-center">
+      <span class="section-label">OUR PURPOSE</span>
+      <h2>What Drives <span>Us Forward</span></h2>
+      <p>
+        Our vision and mission define our commitment to education,
+        research, innovation and national development.
+      </p>
+    </div>
+
+    <div class="row g-4 align-items-stretch vm-content">
+
+      <!-- Vision -->
+      <div class="col-lg-6">
+        <div class="vm-card vision-card">
+          <div class="vm-card-top">
+            <div class="vm-icon">
+              <i class="bi bi-eye"></i>
+            </div>
+            <span>01 / OUR VISION</span>
+          </div>
+
+          <h3>Our Vision</h3>
+
+          <p>
+            Harness the power of education to play a transformational
+            role in the development of the nation. To nurture
+            intellectual capital with a vision and purpose to create
+            leaders of change.
+          </p>
+
+          <div class="vm-card-line"></div>
+        </div>
+      </div>
+
+      <!-- Mission -->
+      <div class="col-lg-6">
+        <div class="vm-card mission-card">
+          <div class="vm-card-top">
+            <div class="vm-icon">
+              <i class="bi bi-bullseye"></i>
+            </div>
+            <span>02 / OUR MISSION</span>
+          </div>
+
+          <h3>Our Mission</h3>
+
+          <p>
+            Emerge as a leading center of academic excellence involving
+            research and consultancy while adopting innovative strategies
+            of industrial integration to create value-driven, responsible
+            and future-ready professionals, entrepreneurs and innovators.
+          </p>
+
+          <div class="vm-card-line"></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Goals Section -->
+<section class="vm-goals section-space">
+  <div class="container">
+
+    <div class="vm-heading text-center">
+      <span class="section-label">OUR COMMITMENT</span>
+      <h2>Goals That Shape <span>Our Future</span></h2>
+      <p>
+        Our goals guide the university towards meaningful learning,
+        innovation and a positive impact on society.
+      </p>
+    </div>
+
+    <div class="row g-4">
+
+      <div class="col-md-6 col-lg-4"
+           *ngFor="let goal of goals; let i = index">
+
+        <div class="goal-card">
+          <div class="goal-number">{{ goal.number }}</div>
+
+          <div class="goal-icon">
+            <i class="bi" [ngClass]="goal.icon"></i>
+          </div>
+
+          <h4>{{ goal.title }}</h4>
+          <p>{{ goal.description }}</p>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Closing Banner -->
+<section class="vm-closing">
+  <div class="container">
+    <div class="closing-content">
+      <span> DREAM. LEARN. LEAD.</span>
+      <h2>Creating Leaders of Change</h2>
+      <p>
+        At Mandsaur University, education is a journey towards
+        knowledge, opportunity and a better future.
+      </p>
+    </div>
+  </div>
+</section>
+
+<app-newsletter-section></app-newsletter-section>

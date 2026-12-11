@@ -1,0 +1,13 @@
+:host { display: block; }
+.iq-count { font-size: 13px; color: var(--mu-muted); }
+.iq-search { max-width: 280px; border-radius: 999px; padding: 10px 16px; border-color: var(--mu-border); }
+.iq-search:focus { border-color: var(--mu-red); box-shadow: 0 0 0 .2rem rgba(200, 16, 46, .15); }
+.iq-wrap { border: 1px solid var(--mu-border); border-radius: 8px; }
+.iq-table { min-width: 620px; }
+.iq-table thead th { background: var(--mu-maroon); color: #fff; font-size: 12.5px; letter-spacing: .06em; text-transform: uppercase; font-weight: 600; padding: 13px 16px; border: 0; }
+.iq-table td { padding: 13px 16px; font-size: 14px; border-color: var(--mu-border); }
+.iq-table tbody tr:hover { background: var(--mu-tint); }
+.iq-no { width: 60px; color: var(--mu-red); font-weight: 700; }
+.iq-ini { font-weight: 600; color: var(--mu-maroon); }
+.iq-qa { color: var(--mu-muted); }
+@media (max-width: 767.98px) { .iq-search { max-width: 100%; } }

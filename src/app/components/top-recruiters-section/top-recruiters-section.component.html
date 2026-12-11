@@ -71,7 +71,10 @@
       <div class="col-lg-8">
         <ul class="recruiters__grid row row-cols-2 row-cols-sm-3 row-cols-xl-6 g-3 list-unstyled mb-0"
             aria-live="polite">
-          <li *ngFor="let r of visible; trackBy: trackByName" class="col">
+          <li
+  *ngFor="let r of visibleRecruiters; trackBy: trackByName"
+  class="col"
+>
             <div class="recruiters__card" [attr.title]="r.name + ' · ' + r.sector">
               <img *ngIf="!r.broken"
                    [src]="'assets/img/' + r.logo"

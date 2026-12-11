@@ -60,7 +60,21 @@
   padding: 4.5rem 0;
   color: var(--ink);
 }
+.recruiters {
+  position: relative;
+  z-index: 10;
+}
 
+.recruiters__filters {
+  position: relative;
+  z-index: 11;
+}
+
+.recruiters__filter {
+  position: relative;
+  pointer-events: auto;
+  cursor: pointer;
+}
 /* ---------- intro column ---------- */
 .recruiters__intro {
   position: sticky;
