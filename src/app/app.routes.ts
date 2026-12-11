@@ -24,7 +24,7 @@ import { FeesStructureComponent } from './pages/fees-structure/fees-structure/fe
 import { IqacComponent } from './pages/iqac/iqac/iqac.component';
 import { IicmuComponent } from './pages/iicmu/iicmu/iicmu.component';
 import { VisionMissionComponent } from './pages/vision-mission/vision-mission/vision-mission.component';
-
+import { SwayamComponent } from './pages/swayam/swayam/swayam.component';
 export const routes: Routes = [
   { path: '', component: HomeComponent, pathMatch: 'full' },
   { path: 'about', component: AboutUsComponent, pathMatch: 'full' },
@@ -51,5 +51,8 @@ export const routes: Routes = [
   { path: 'about/vision-mission', component: VisionMissionComponent, pathMatch: 'full' },
   { path: 'internal-quality-assurance-cell-iqac', component: IqacComponent, pathMatch: 'full' },
   { path: 'IicmuComponent', component: IicmuComponent, pathMatch: 'full' },
+  { path: 'swayam', component: SwayamComponent, pathMatch: 'full' },
+
+  
 
 ];

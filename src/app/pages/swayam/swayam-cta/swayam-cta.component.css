@@ -1,0 +1,13 @@
+.sw-cta { padding: 80px 0; color: #fff; background: linear-gradient(100deg, #8f3040 0%, #c8707e 100%); }
+.sw-cta-title { font-size: clamp(2rem, 4vw, 2.8rem); font-weight: 700; }
+.sw-cta-text { margin-bottom: 24px; opacity: .92; }
+.sw-btn-light {
+  background: #fff; color: var(--mu-maroon); border: 1px solid #fff;
+  border-radius: 2px; padding: 12px 26px;
+  font-size: .85rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase;
+}
+.sw-btn-light:hover { background: transparent; color: #fff; }
+
+@media (max-width: 767px) {
+  .sw-cta { padding: 56px 0; }
+}

@@ -14,18 +14,14 @@
 /* =====================================
    COMMON STYLES
 ===================================== */
-
-* {
-  box-sizing: border-box;
-}
-
+ 
 .section-space {
   padding: 60px 0;
 }
 
 .vm-heading {
   max-width: 720px;
-  margin: 0 auto 48px;
+  margin: 0 auto 0px;
 }
 
 .section-label {

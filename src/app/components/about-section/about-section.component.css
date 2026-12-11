@@ -29,8 +29,7 @@
   margin-bottom: 17px;
 }
 
-.mu-section-heading h2{
-  /* font-family: Georgia, 'Times New Roman', sans-serif; */
+.mu-section-heading h2{ 
   font-size: clamp(32px, 4vw, 49px);
   line-height: 1.13;
   font-weight: 700;

@@ -10,12 +10,10 @@ import { RouterLink } from '@angular/router';
 export class AboutDisclosureComponent {
  links = [
     { label: 'Public Self-Disclosures', url: '#' },
-    { label: 'SWAYAM', url: '#' },
+    { label: 'SWAYAM', url: '/swayam' },
     { label: 'IQAC', url: '/internal-quality-assurance-cell-iqac' },
     { label: 'IICMU', url: '/IicmuComponent' },
     { label: 'CIKS', url: '#' },
     { label: 'Regulatory Approvals', url: '#' },
-    { label: 'RTI', url: '#' },
-    { label: 'Examination Notifications', url: '#' }
   ];
 }

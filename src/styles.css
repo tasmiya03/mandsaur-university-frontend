@@ -35,7 +35,7 @@ a {
 }
 app-site-header.scrolled {
     z-index: 9999;
-    position: sticky;
+    position: relative;
     top: 0;
 }
 .site-header {

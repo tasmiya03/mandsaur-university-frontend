@@ -3,8 +3,8 @@
   "version": "0.0.0",
   "scripts": {
     "ng": "ng",
-    "start": "ng serve",
-    "build": "ng build",
+    "start": "node init && ng serve",
+    "build": "node init && ng build",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
     "serve:ssr:mandsaur-university": "node dist/mandsaur-university/server/server.mjs"
@@ -22,7 +22,9 @@
     "@angular/ssr": "^19.2.27",
     "bootstrap": "^5.3.9",
     "bootstrap-icons": "^1.13.2",
+    "dotenv": "^8.2.0",
     "express": "^4.18.2",
+    "node-fetch": "^3.3.2",
     "rxjs": "~7.8.0",
     "swiper": "^14.5.0",
     "tslib": "^2.3.0",

@@ -1,6 +1,21 @@
-.iq-banner { padding: 56px 0 64px; color: #fff; background: linear-gradient(100deg, var(--mu-maroon-dark) 0%, var(--mu-maroon) 45%, #d9a0a6 100%); }
+.iq-banner{
+    /* padding: 136px 0 140px; */
+    color: #fff;
+    background-image: linear-gradient(
+      135deg,
+      rgb(128 30 42 / 59%),
+      rgba(192, 107, 117, 0.8)),
+    url(/assets/img/banner6.png);
+    background-position: center;
+    min-height: 500px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
 .iq-crumb { --bs-breadcrumb-divider-color: rgba(255, 255, 255, .6); font-size: 13px; margin-bottom: 12px; }
 .iq-crumb a { color: #fff; text-decoration: none; opacity: .85; }
 .iq-crumb .active { color: #fff; }
-h1 { font-size: clamp(30px, 4.6vw, 46px); font-weight: 700; line-height: 1.1; margin-bottom: 10px; }
+h1 { font-size: clamp(30px, 4.6vw, 50px); font-weight: 700; line-height: 1.1; margin-bottom: 10px; }
 p { max-width: 560px; font-size: 16px; opacity: .93; margin: 0; }

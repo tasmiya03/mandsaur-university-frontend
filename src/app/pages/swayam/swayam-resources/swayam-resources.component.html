@@ -1,0 +1,19 @@
+<section class="sw-section sw-tint">
+  <div class="container">
+    <span class="sw-eyebrow">Quick Links</span>
+    <h2 class="sw-title mb-4">Everything You Need to Enrol</h2>
+
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4" *ngFor="let r of resources">
+        <div class="sw-card h-100">
+          <div class="sw-card-icon"><i class="bi" [ngClass]="r.icon"></i></div>
+          <h4 class="sw-card-title">{{ r.title }}</h4>
+          <p class="sw-card-text">{{ r.text }}</p>
+          <a [href]="r.link" target="_blank" rel="noopener" class="sw-card-link">
+            {{ r.cta }} <i class="bi bi-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
